@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1795877322,
+    "title": "Fix iCloud Windows Photos Stuck or Error 0x80070005",
+    "slug": "icloud-windows-photos-stuck-error-0x80070005",
+    "language": "Windows",
+    "code": "0x80070005",
+    "date": "2026-11-28",
+    "path": "data/posts/2026-11/icloud-windows-photos-stuck-error-0x80070005.js",
+    "tags": [
+      "Windows",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795877323,
+    "title": "Fix Git Octal Escape Sequences for Unicode Filenames",
+    "slug": "git-unicode-filenames-octal-escape-sequences",
+    "language": "Git",
+    "code": "OCTAL_ESCAPE",
+    "date": "2026-11-28",
+    "path": "data/posts/2026-11/git-unicode-filenames-octal-escape-sequences.js",
+    "tags": [
+      "Git",
+      "CLI",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795877324,
+    "title": "ProjectLeonida/mandy: GTA VI Xbox to PC Port Interface",
+    "slug": "projectleonida-mandy-xbox-pc-port-interface",
+    "language": "C++",
+    "code": "Trend",
+    "date": "2026-11-28",
+    "path": "data/posts/2026-11/projectleonida-mandy-xbox-pc-port-interface.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Gaming"
+    ]
+  },
+  {
     "id": 1795844039,
     "title": "Excel 'We found a problem...' Corrupted File Fix",
     "slug": "excel-corrupted-file-recovery-fix",
@@ -861,52 +903,6 @@ var postsLatest = [
       "Windows",
       "Hardware",
       "Gaming"
-    ]
-  },
-  {
-    "id": 1794928858,
-    "title": "DXGI_ERROR_DEVICE_REMOVED/HUNG Game Crash Fix (NVIDIA/AMD)",
-    "slug": "dxgi-error-device-removed-hung-game-crash-fix-nvidia-amd",
-    "language": "Gaming",
-    "code": "DXGI_ERROR_DEVICE_REMOVED, DXGI_ERROR_DEVICE_HUNG",
-    "date": "2026-11-17",
-    "path": "data/posts/2026-11/dxgi-error-device-removed-hung-game-crash-fix-nvidia-amd.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Gaming",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1794928859,
-    "title": "OneDrive Stuck on 'Processing changes' or Red X Sync Error",
-    "slug": "onedrive-stuck-processing-changes-red-x-sync-error",
-    "language": "Windows",
-    "code": "Processing changes, Red X sync error",
-    "date": "2026-11-17",
-    "path": "data/posts/2026-11/onedrive-stuck-processing-changes-red-x-sync-error.js",
-    "tags": [
-      "Windows",
-      "Office",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1794928860,
-    "title": "Abyssal Garden: WebGPU's Minimalist Procedural Art Trend",
-    "slug": "abyssal-garden-webgpu-minimalist-procedural-art-trend",
-    "language": "Browser",
-    "code": "Trend",
-    "date": "2026-11-17",
-    "path": "data/posts/2026-11/abyssal-garden-webgpu-minimalist-procedural-art-trend.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Browser",
-      "WebGPU",
-      "JavaScript",
-      "HTML"
     ]
   }
 ];

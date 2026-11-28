@@ -1,5 +1,47 @@
 [
   {
+    "id": 1795877322,
+    "title": "Fix iCloud Windows Photos Stuck or Error 0x80070005",
+    "slug": "icloud-windows-photos-stuck-error-0x80070005",
+    "language": "Windows",
+    "code": "0x80070005",
+    "date": "2026-11-28",
+    "path": "data/posts/2026-11/icloud-windows-photos-stuck-error-0x80070005.js",
+    "tags": [
+      "Windows",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795877323,
+    "title": "Fix Git Octal Escape Sequences for Unicode Filenames",
+    "slug": "git-unicode-filenames-octal-escape-sequences",
+    "language": "Git",
+    "code": "OCTAL_ESCAPE",
+    "date": "2026-11-28",
+    "path": "data/posts/2026-11/git-unicode-filenames-octal-escape-sequences.js",
+    "tags": [
+      "Git",
+      "CLI",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795877324,
+    "title": "ProjectLeonida/mandy: GTA VI Xbox to PC Port Interface",
+    "slug": "projectleonida-mandy-xbox-pc-port-interface",
+    "language": "C++",
+    "code": "Trend",
+    "date": "2026-11-28",
+    "path": "data/posts/2026-11/projectleonida-mandy-xbox-pc-port-interface.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Gaming"
+    ]
+  },
+  {
     "id": 1795844039,
     "title": "Excel 'We found a problem...' Corrupted File Fix",
     "slug": "excel-corrupted-file-recovery-fix",
