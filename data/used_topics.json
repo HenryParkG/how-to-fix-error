@@ -49,5 +49,7 @@
   "Excel \"We found a problem with some content in workbook.xlsx\" corrupted file recovery",
   "Steam stuck on \"App Running\" even after exiting game (Zombie process & overlay fix)",
   "iCloud for Windows photos stuck downloading or throwing error 0x80070005",
-  "Git displaying Korean or Unicode filenames as octal escape sequences like \\355\\225 (core.quotepath false)"
+  "Git displaying Korean or Unicode filenames as octal escape sequences like \\355\\225 (core.quotepath false)",
+  "Python \"ModuleNotFoundError: No module named\" even though package is installed via pip",
+  "Node.js \"FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory\""
 ]

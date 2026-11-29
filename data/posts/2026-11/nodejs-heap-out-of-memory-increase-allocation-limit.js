@@ -1,0 +1,22 @@
+window.onPostDataLoaded({
+    "title": "Node.js Heap Out Of Memory: Increase Allocation Limit",
+    "slug": "nodejs-heap-out-of-memory-increase-allocation-limit",
+    "language": "Node.js",
+    "code": "FATAL ERROR: Ineffective mark-compacts",
+    "tags": [
+        "Node.js",
+        "Linux",
+        "macOS",
+        "Windows",
+        "Error Fix"
+    ],
+    "analysis": "<p>You're encountering a <code>FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory</code> error in your Node.js application. This means that the V8 JavaScript engine, which powers Node.js, has reached its default memory limit and can no longer allocate additional memory for your program's data.</p><p>This often happens when your application is processing large datasets, performing complex operations that consume significant memory (e.g., large array manipulations, image processing, extensive caching), or if there's an unintentional memory leak causing memory to accumulate over time. The 'mark-compacts' part refers to the garbage collection process trying to free up memory, but failing because it's already at or near the heap's boundary.</p>",
+    "root_cause": "The Node.js V8 engine's JavaScript heap has a default memory limit (typically around 1.5GB to 2GB on 64-bit systems). When an application's memory requirements exceed this limit, the garbage collector attempts to reclaim memory. If it fails to free enough space, the allocation fails, leading to the 'out of memory' fatal error.",
+    "bad_code": "<code>$ node my_memory_intensive_app.js</code><br><code>&lt;--- Last few GCs ---&gt;</code><br><code>[... some GC logs ...]</code><br><code>&lt;--- JS stacktrace ---&gt;</code><br><code>[... stacktrace ...]</code><br><code>FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory</code>",
+    "solution_desc": "<p>The primary solution is to increase the maximum heap size available to the Node.js process. This is done using the <code>--max-old-space-size</code> V8 flag. The value is specified in megabytes (MB).</p><ol><li><b>Increase Heap Size for a Single Execution:</b> Add the <code>--max-old-space-size</code> flag when invoking <code>node</code> directly.</li><li><b>Set Globally (or per session) via Environment Variable:</b> For convenience, you can set the <code>NODE_OPTIONS</code> environment variable, which will apply the flag to all subsequent Node.js executions in that terminal session.</li><li><b>Investigate Memory Leaks:</b> While increasing the heap size can provide a quick fix, it's crucial to investigate if your application truly requires that much memory or if there's a memory leak. Tools like the Node.js built-in profiler or third-party modules can help identify leaks.</li></ol>",
+    "good_code": "<code># 1. Increase heap size for a single execution (e.g., to 4GB)</code><br><code>$ node --max-old-space-size=4096 my_memory_intensive_app.js</code><br><br><code># 2. Set NODE_OPTIONS environment variable (Linux/macOS)</code><br><code>$ export NODE_OPTIONS='--max-old-space-size=4096'</code><br><code>$ node my_memory_intensive_app.js</code><br><br><code># 3. Set NODE_OPTIONS environment variable (Windows CMD)</code><br><code>$ set NODE_OPTIONS=--max-old-space-size=4096</code><br><code>$ node my_memory_intensive_app.js</code><br><br><code># 4. Set NODE_OPTIONS environment variable (Windows PowerShell)</code><br><code>$ $env:NODE_OPTIONS='--max-old-space-size=4096'</code><br><code>$ node my_memory_intensive_app.js</code><br><br><code># Note: 4096 is 4GB. Adjust the value (in MB) according to your system's available RAM and application needs.</code>",
+    "verification": "<p>Re-run your Node.js application or script with the increased <code>--max-old-space-size</code> flag. If the 'heap out of memory' error no longer appears and the application completes its task successfully, the issue is resolved.</p><p>For more rigorous verification, especially if you suspect a memory leak, consider using monitoring tools (e.g., <code>top</code>/<code>htop</code> on Linux/macOS, Task Manager on Windows) or Node.js profiling tools (like <code>node --inspect</code> with Chrome DevTools) to observe the application's actual memory consumption and ensure it stays within reasonable limits after the increase, or to pinpoint potential leaks for future optimization.</p>",
+    "date": "2026-11-29",
+    "id": 1795927812,
+    "type": "error"
+});

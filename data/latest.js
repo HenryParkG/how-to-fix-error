@@ -1,5 +1,52 @@
 var postsLatest = [
   {
+    "id": 1795927811,
+    "title": "Python: ModuleNotFoundError Despite Pip Install",
+    "slug": "python-modulenotfounderror-despite-pip-install",
+    "language": "Python",
+    "code": "ModuleNotFoundError",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/python-modulenotfounderror-despite-pip-install.js",
+    "tags": [
+      "Python",
+      "Linux",
+      "macOS",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795927812,
+    "title": "Node.js Heap Out Of Memory: Increase Allocation Limit",
+    "slug": "nodejs-heap-out-of-memory-increase-allocation-limit",
+    "language": "Node.js",
+    "code": "FATAL ERROR: Ineffective mark-compacts",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/nodejs-heap-out-of-memory-increase-allocation-limit.js",
+    "tags": [
+      "Node.js",
+      "Linux",
+      "macOS",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795927813,
+    "title": "llm.asm: Pure x86-64 Assembly LLM, OS, and Trainer",
+    "slug": "llm-asm-pure-assembly-llm-os-trainer",
+    "language": "Assembly",
+    "code": "Trend",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/llm-asm-pure-assembly-llm-os-trainer.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Linux",
+      "Hardware"
+    ]
+  },
+  {
     "id": 1795877322,
     "title": "Fix iCloud Windows Photos Stuck or Error 0x80070005",
     "slug": "icloud-windows-photos-stuck-error-0x80070005",
@@ -854,55 +901,6 @@ var postsLatest = [
       "Java",
       "TypeScript",
       "C"
-    ]
-  },
-  {
-    "id": 1794978749,
-    "title": "Git: Merge Unrelated Histories Error Fix",
-    "slug": "git-merge-unrelated-histories-fix",
-    "language": "Git",
-    "code": "fatal: refusing to merge unrelated histories",
-    "date": "2026-11-18",
-    "path": "data/posts/2026-11/git-merge-unrelated-histories-fix.js",
-    "tags": [
-      "Git",
-      "CMD",
-      "PowerShell",
-      "Linux",
-      "macOS",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1794978750,
-    "title": "Python: 'pip' Not Recognized Fix",
-    "slug": "python-pip-not-recognized-fix",
-    "language": "Python",
-    "code": "'pip' is not recognized",
-    "date": "2026-11-18",
-    "path": "data/posts/2026-11/python-pip-not-recognized-fix.js",
-    "tags": [
-      "Python",
-      "Windows",
-      "CMD",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1794978751,
-    "title": "Wireless Device Battery Monitor: Taskbar Levels, No Vendor Software",
-    "slug": "wireless-device-battery-monitor-github-trend",
-    "language": "Windows",
-    "code": "Trend",
-    "date": "2026-11-18",
-    "path": "data/posts/2026-11/wireless-device-battery-monitor-github-trend.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Windows",
-      "Hardware",
-      "Gaming"
     ]
   }
 ];
