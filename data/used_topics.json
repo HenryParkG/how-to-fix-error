@@ -51,5 +51,7 @@
   "iCloud for Windows photos stuck downloading or throwing error 0x80070005",
   "Git displaying Korean or Unicode filenames as octal escape sequences like \\355\\225 (core.quotepath false)",
   "Python \"ModuleNotFoundError: No module named\" even though package is installed via pip",
-  "Node.js \"FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory\""
+  "Node.js \"FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory\"",
+  "Docker \"Bind for 0.0.0.0:8080 failed: port is already allocated\" troubleshooting",
+  "Windows key (Win) stopped working on keyboard (Gaming mode lock & Scancode Map registry fix)"
 ]

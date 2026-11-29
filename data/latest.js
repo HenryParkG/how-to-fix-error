@@ -1,5 +1,53 @@
 var postsLatest = [
   {
+    "id": 1795964166,
+    "title": "Docker Port 8080 Already Allocated: EADDRINUSE Fix",
+    "slug": "docker-port-8080-already-allocated-eaddrinuse-fix",
+    "language": "Docker",
+    "code": "EADDRINUSE",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/docker-port-8080-already-allocated-eaddrinuse-fix.js",
+    "tags": [
+      "Docker",
+      "Linux",
+      "Windows",
+      "macOS",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795964167,
+    "title": "Windows Key Not Working: Gaming Mode & Scancode Map Fix",
+    "slug": "windows-key-not-working-gaming-mode-scancode-map-fix",
+    "language": "Windows",
+    "code": "WinKeyDisable",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/windows-key-not-working-gaming-mode-scancode-map-fix.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795964168,
+    "title": "OpenGame: The AI Agent Game Studio Trend",
+    "slug": "opengame-ai-agent-game-studio-trend",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/opengame-ai-agent-game-studio-trend.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "AI",
+      "Gaming",
+      "Python"
+    ]
+  },
+  {
     "id": 1795927811,
     "title": "Python: ModuleNotFoundError Despite Pip Install",
     "slug": "python-modulenotfounderror-despite-pip-install",
@@ -845,62 +893,6 @@ var postsLatest = [
       "GitHub",
       "Python",
       "Network"
-    ]
-  },
-  {
-    "id": 1795013770,
-    "title": "Node.js EADDRINUSE: Address Already in Use (Port 3000)",
-    "slug": "nodejs-eaddrinuse-address-already-in-use-port-3000",
-    "language": "Node.js",
-    "code": "EADDRINUSE",
-    "date": "2026-11-18",
-    "path": "data/posts/2026-11/nodejs-eaddrinuse-address-already-in-use-port-3000.js",
-    "tags": [
-      "Node.js",
-      "Windows",
-      "macOS",
-      "Linux",
-      "CMD",
-      "PowerShell",
-      "Network",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795013771,
-    "title": "Docker Desktop: Engine Stopped/Stuck on Starting (WSL Fix)",
-    "slug": "docker-desktop-engine-stopped-stuck-wsl-fix",
-    "language": "Docker",
-    "code": "Docker Engine Stopped",
-    "date": "2026-11-18",
-    "path": "data/posts/2026-11/docker-desktop-engine-stopped-stuck-wsl-fix.js",
-    "tags": [
-      "Docker",
-      "Windows",
-      "WSL",
-      "PowerShell",
-      "CMD",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795013772,
-    "title": "Rust-Anything: Gradual Rewrite to Rust with Behavioral Tests",
-    "slug": "rust-anything-gradual-rewrite-behavioral-tests",
-    "language": "Rust",
-    "code": "Trend",
-    "date": "2026-11-18",
-    "path": "data/posts/2026-11/rust-anything-gradual-rewrite-behavioral-tests.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Rust",
-      "Python",
-      "Node.js",
-      "Go",
-      "Java",
-      "TypeScript",
-      "C"
     ]
   }
 ];

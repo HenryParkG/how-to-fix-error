@@ -1,5 +1,53 @@
 [
   {
+    "id": 1795964166,
+    "title": "Docker Port 8080 Already Allocated: EADDRINUSE Fix",
+    "slug": "docker-port-8080-already-allocated-eaddrinuse-fix",
+    "language": "Docker",
+    "code": "EADDRINUSE",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/docker-port-8080-already-allocated-eaddrinuse-fix.js",
+    "tags": [
+      "Docker",
+      "Linux",
+      "Windows",
+      "macOS",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795964167,
+    "title": "Windows Key Not Working: Gaming Mode & Scancode Map Fix",
+    "slug": "windows-key-not-working-gaming-mode-scancode-map-fix",
+    "language": "Windows",
+    "code": "WinKeyDisable",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/windows-key-not-working-gaming-mode-scancode-map-fix.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1795964168,
+    "title": "OpenGame: The AI Agent Game Studio Trend",
+    "slug": "opengame-ai-agent-game-studio-trend",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-11-29",
+    "path": "data/posts/2026-11/opengame-ai-agent-game-studio-trend.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "AI",
+      "Gaming",
+      "Python"
+    ]
+  },
+  {
     "id": 1795927811,
     "title": "Python: ModuleNotFoundError Despite Pip Install",
     "slug": "python-modulenotfounderror-despite-pip-install",
