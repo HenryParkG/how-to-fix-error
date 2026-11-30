@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1796061536,
+    "title": "Fix: Microphone Not Picking Up Voice or Muted in Windows Apps",
+    "slug": "windows-microphone-not-working-fix",
+    "language": "Windows",
+    "code": "Microphone Muted",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/windows-microphone-not-working-fix.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796061537,
+    "title": "Fixing Linux systemd unit status=203/EXEC or Unit not found",
+    "slug": "linux-systemd-203-exec-unit-not-found",
+    "language": "Linux",
+    "code": "203/EXEC, Unit not found",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/linux-systemd-203-exec-unit-not-found.js",
+    "tags": [
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796061538,
+    "title": "GitHub Trend: f-ck_data_brokers - Automated Data Opt-Out",
+    "slug": "github-trend-fck-data-brokers-privacy",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/github-trend-fck-data-brokers-privacy.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python",
+      "Network"
+    ]
+  },
+  {
     "id": 1796017047,
     "title": "Fix: File Explorer Crashing/Hanging, Green Loading Bar",
     "slug": "fix-file-explorer-crashing-hanging-green-loading-bar",
@@ -852,48 +896,6 @@ var postsLatest = [
       "Python",
       "Network",
       "Hardware"
-    ]
-  },
-  {
-    "id": 1795100462,
-    "title": "Fix PowerShell Running Scripts Is Disabled on This System",
-    "slug": "fix-powershell-running-scripts-is-disabled",
-    "language": "PowerShell",
-    "code": "PSSecurityException",
-    "date": "2026-11-19",
-    "path": "data/posts/2026-11/fix-powershell-running-scripts-is-disabled.js",
-    "tags": [
-      "PowerShell",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795100463,
-    "title": "Fix Bluetooth Headphones Stuck in Muffled Hands-Free Mode",
-    "slug": "fix-windows-bluetooth-muffled-hands-free-audio",
-    "language": "Windows",
-    "code": "BTH_HANDSFREE_STUCK",
-    "date": "2026-11-19",
-    "path": "data/posts/2026-11/fix-windows-bluetooth-muffled-hands-free-audio.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795100464,
-    "title": "Exploring gylive/google-ultra: Unified Google AI Dev Tool",
-    "slug": "gylive-google-ultra-developer-tool-guide",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-19",
-    "path": "data/posts/2026-11/gylive-google-ultra-developer-tool-guide.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
     ]
   }
 ];

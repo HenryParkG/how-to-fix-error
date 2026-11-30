@@ -1,5 +1,49 @@
 [
   {
+    "id": 1796061536,
+    "title": "Fix: Microphone Not Picking Up Voice or Muted in Windows Apps",
+    "slug": "windows-microphone-not-working-fix",
+    "language": "Windows",
+    "code": "Microphone Muted",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/windows-microphone-not-working-fix.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796061537,
+    "title": "Fixing Linux systemd unit status=203/EXEC or Unit not found",
+    "slug": "linux-systemd-203-exec-unit-not-found",
+    "language": "Linux",
+    "code": "203/EXEC, Unit not found",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/linux-systemd-203-exec-unit-not-found.js",
+    "tags": [
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796061538,
+    "title": "GitHub Trend: f-ck_data_brokers - Automated Data Opt-Out",
+    "slug": "github-trend-fck-data-brokers-privacy",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/github-trend-fck-data-brokers-privacy.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python",
+      "Network"
+    ]
+  },
+  {
     "id": 1796017047,
     "title": "Fix: File Explorer Crashing/Hanging, Green Loading Bar",
     "slug": "fix-file-explorer-crashing-hanging-green-loading-bar",

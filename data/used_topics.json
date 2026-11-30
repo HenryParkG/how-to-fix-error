@@ -55,5 +55,7 @@
   "Docker \"Bind for 0.0.0.0:8080 failed: port is already allocated\" troubleshooting",
   "Windows key (Win) stopped working on keyboard (Gaming mode lock & Scancode Map registry fix)",
   "Windows File Explorer keeps crashing or hanging with endless green loading bar fix",
-  "Complete Windows network stack reset in CMD for internet and DNS issues (ipconfig /flushdns & netsh winsock reset)"
+  "Complete Windows network stack reset in CMD for internet and DNS issues (ipconfig /flushdns & netsh winsock reset)",
+  "Microphone not picking up voice or muted across apps despite being connected on Windows",
+  "Linux systemd unit failing with status=203/EXEC or Unit not found error fix"
 ]
