@@ -53,5 +53,7 @@
   "Python \"ModuleNotFoundError: No module named\" even though package is installed via pip",
   "Node.js \"FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory\"",
   "Docker \"Bind for 0.0.0.0:8080 failed: port is already allocated\" troubleshooting",
-  "Windows key (Win) stopped working on keyboard (Gaming mode lock & Scancode Map registry fix)"
+  "Windows key (Win) stopped working on keyboard (Gaming mode lock & Scancode Map registry fix)",
+  "Windows File Explorer keeps crashing or hanging with endless green loading bar fix",
+  "Complete Windows network stack reset in CMD for internet and DNS issues (ipconfig /flushdns & netsh winsock reset)"
 ]

@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1796017047,
+    "title": "Fix: File Explorer Crashing/Hanging, Green Loading Bar",
+    "slug": "fix-file-explorer-crashing-hanging-green-loading-bar",
+    "language": "Windows",
+    "code": "EXPLORER_HANG",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/fix-file-explorer-crashing-hanging-green-loading-bar.js",
+    "tags": [
+      "Windows",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796017048,
+    "title": "Reset Windows Network Stack: Fix Internet & DNS Issues",
+    "slug": "reset-windows-network-stack-fix-internet-dns-issues",
+    "language": "CMD",
+    "code": "NETWORK_RESET",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/reset-windows-network-stack-fix-internet-dns-issues.js",
+    "tags": [
+      "Windows",
+      "CMD",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796017049,
+    "title": "Reukix/Reloc: iOS Accessory Location Simulator Trending",
+    "slug": "reukix-reloc-ios-accessory-location-simulator-trending",
+    "language": "iOS",
+    "code": "Trend",
+    "date": "2026-11-30",
+    "path": "data/posts/2026-11/reukix-reloc-ios-accessory-location-simulator-trending.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "iOS",
+      "Hardware"
+    ]
+  },
+  {
     "id": 1795964166,
     "title": "Docker Port 8080 Already Allocated: EADDRINUSE Fix",
     "slug": "docker-port-8080-already-allocated-eaddrinuse-fix",
@@ -850,49 +894,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python"
-    ]
-  },
-  {
-    "id": 1795064670,
-    "title": "Fix: Keyboard Arrows Swapped with WASD on Windows",
-    "slug": "fix-keyboard-arrows-wasd-swap-windows",
-    "language": "Windows",
-    "code": "WASD_SWAP",
-    "date": "2026-11-19",
-    "path": "data/posts/2026-11/fix-keyboard-arrows-wasd-swap-windows.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Gaming",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795064671,
-    "title": "Fix: Windows Application Error 0xc000007b (Unable to Start)",
-    "slug": "fix-windows-application-error-0xc000007b-unable-to-start",
-    "language": "Windows",
-    "code": "0xc000007b",
-    "date": "2026-11-19",
-    "path": "data/posts/2026-11/fix-windows-application-error-0xc000007b-unable-to-start.js",
-    "tags": [
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795064672,
-    "title": "Trending: Muse.ai Protocol Research (HTTP Python)",
-    "slug": "trending-muse-ai-protocol-research-python",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-19",
-    "path": "data/posts/2026-11/trending-muse-ai-protocol-research-python.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "Network"
     ]
   }
 ];
