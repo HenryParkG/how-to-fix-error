@@ -57,5 +57,7 @@
   "Windows File Explorer keeps crashing or hanging with endless green loading bar fix",
   "Complete Windows network stack reset in CMD for internet and DNS issues (ipconfig /flushdns & netsh winsock reset)",
   "Microphone not picking up voice or muted across apps despite being connected on Windows",
-  "Linux systemd unit failing with status=203/EXEC or Unit not found error fix"
+  "Linux systemd unit failing with status=203/EXEC or Unit not found error fix",
+  "Windows hosts file (C:\\Windows\\System32\\drivers\\etc\\hosts) changes not saving or not taking effect",
+  "Excel #VALUE!, #REF!, #NAME?, and #N/A formula errors debugging guide"
 ]

@@ -1,5 +1,46 @@
 var postsLatest = [
   {
+    "id": 1796130724,
+    "title": "Windows Hosts File Edits Not Saving or Taking Effect",
+    "slug": "windows-hosts-file-edits-not-saving-taking-effect",
+    "language": "Windows",
+    "code": "HOSTS_EDIT_FAIL",
+    "date": "2026-12-01",
+    "path": "data/posts/2026-12/windows-hosts-file-edits-not-saving-taking-effect.js",
+    "tags": [
+      "Windows",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796130725,
+    "title": "Debugging Excel Formula Errors: #VALUE!, #REF!, #NAME?, #N/A",
+    "slug": "excel-formula-errors-debugging-guide",
+    "language": "Office",
+    "code": "EXCEL_FORMULA_ERROR",
+    "date": "2026-12-01",
+    "path": "data/posts/2026-12/excel-formula-errors-debugging-guide.js",
+    "tags": [
+      "Office",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796130726,
+    "title": "QuixiAI/nvdriver: Streamlining NVIDIA GPU Dev Workflows",
+    "slug": "quixiai-nvdriver-github-trend-analysis",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-01",
+    "path": "data/posts/2026-12/quixiai-nvdriver-github-trend-analysis.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1796061536,
     "title": "Fix: Microphone Not Picking Up Voice or Muted in Windows Apps",
     "slug": "windows-microphone-not-working-fix",
@@ -854,48 +895,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python"
-    ]
-  },
-  {
-    "id": 1795150490,
-    "title": "Fix macOS \"Developer Cannot Be Verified\" Gatekeeper Alert",
-    "slug": "macos-developer-cannot-be-verified-gatekeeper-bypass",
-    "language": "macOS",
-    "code": "OSX_GATEKEEPER_BLOCKED",
-    "date": "2026-11-20",
-    "path": "data/posts/2026-11/macos-developer-cannot-be-verified-gatekeeper-bypass.js",
-    "tags": [
-      "macOS",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795150491,
-    "title": "Fix \"sudo: command not found\" or \"not in sudoers file\"",
-    "slug": "linux-fix-sudo-command-not-found-sudoers-recovery",
-    "language": "Linux",
-    "code": "ERR_SUDOERS_AUTH",
-    "date": "2026-11-20",
-    "path": "data/posts/2026-11/linux-fix-sudo-command-not-found-sudoers-recovery.js",
-    "tags": [
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795150492,
-    "title": "Hut-hzf/ung220z-tool: Optical Modem Credential Extractor",
-    "slug": "hut-hzf-ung220z-tool-optical-modem-credential-extractor",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-20",
-    "path": "data/posts/2026-11/hut-hzf-ung220z-tool-optical-modem-credential-extractor.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "Network",
-      "Hardware"
     ]
   }
 ];
