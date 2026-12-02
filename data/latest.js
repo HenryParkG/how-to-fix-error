@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1796239372,
+    "title": "Fix Steam Disk Write Error and Content File Locked",
+    "slug": "steam-disk-write-error-content-file-locked",
+    "language": "Gaming",
+    "code": "DISK_WRITE_ERROR",
+    "date": "2026-12-02",
+    "path": "data/posts/2026-12/steam-disk-write-error-content-file-locked.js",
+    "tags": [
+      "Windows",
+      "Gaming",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796239373,
+    "title": "Fix iPhone Photo Transfer Device Not Functioning Error",
+    "slug": "iphone-transfer-device-not-functioning",
+    "language": "Windows",
+    "code": "0x8007001F",
+    "date": "2026-12-02",
+    "path": "data/posts/2026-12/iphone-transfer-device-not-functioning.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796239374,
+    "title": "foxhound: Xbox Series GDK Compatibility Layer on Windows",
+    "slug": "foxhound-xbox-series-gdk-compatibility-layer-windows",
+    "language": "C++",
+    "code": "Trend",
+    "date": "2026-12-02",
+    "path": "data/posts/2026-12/foxhound-xbox-series-gdk-compatibility-layer-windows.js",
+    "tags": [
+      "Windows",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1796130724,
     "title": "Windows Hosts File Edits Not Saving or Taking Effect",
     "slug": "windows-hosts-file-edits-not-saving-taking-effect",
@@ -845,52 +887,6 @@ var postsLatest = [
     "code": "Trend",
     "date": "2026-11-21",
     "path": "data/posts/2026-11/llm-inference-optimisation-skill.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
-    ]
-  },
-  {
-    "id": 1795187001,
-    "title": "Fix ERR_CONNECTION_REFUSED/TIMED_OUT in Chrome/Edge",
-    "slug": "fix-err-connection-refused-timed-out-browser",
-    "language": "Browser, Network",
-    "code": "ERR_CONNECTION_REFUSED",
-    "date": "2026-11-20",
-    "path": "data/posts/2026-11/fix-err-connection-refused-timed-out-browser.js",
-    "tags": [
-      "Browser",
-      "Network",
-      "Windows",
-      "macOS",
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795187002,
-    "title": "Excel CSV: Preserve Leading Zeros & Long IDs",
-    "slug": "excel-csv-preserve-leading-zeros-long-ids",
-    "language": "Office",
-    "code": "Data Corruption, Scientific Notation",
-    "date": "2026-11-20",
-    "path": "data/posts/2026-11/excel-csv-preserve-leading-zeros-long-ids.js",
-    "tags": [
-      "Office",
-      "Windows",
-      "macOS",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795187003,
-    "title": "mdldm-maitian: Multi-Platform Media Content Hub",
-    "slug": "mdldm-maitian-multi-platform-media-content-hub",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-20",
-    "path": "data/posts/2026-11/mdldm-maitian-multi-platform-media-content-hub.js",
     "tags": [
       "Tech Trend",
       "GitHub",

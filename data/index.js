@@ -1,5 +1,47 @@
 var postsIndex = [
     {
+        "id": 1796239372,
+        "title": "Fix Steam Disk Write Error and Content File Locked",
+        "slug": "steam-disk-write-error-content-file-locked",
+        "language": "Gaming",
+        "code": "DISK_WRITE_ERROR",
+        "date": "2026-12-02",
+        "path": "data/posts/2026-12/steam-disk-write-error-content-file-locked.js",
+        "tags": [
+            "Windows",
+            "Gaming",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796239373,
+        "title": "Fix iPhone Photo Transfer Device Not Functioning Error",
+        "slug": "iphone-transfer-device-not-functioning",
+        "language": "Windows",
+        "code": "0x8007001F",
+        "date": "2026-12-02",
+        "path": "data/posts/2026-12/iphone-transfer-device-not-functioning.js",
+        "tags": [
+            "Windows",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796239374,
+        "title": "foxhound: Xbox Series GDK Compatibility Layer on Windows",
+        "slug": "foxhound-xbox-series-gdk-compatibility-layer-windows",
+        "language": "C++",
+        "code": "Trend",
+        "date": "2026-12-02",
+        "path": "data/posts/2026-12/foxhound-xbox-series-gdk-compatibility-layer-windows.js",
+        "tags": [
+            "Windows",
+            "Tech Trend",
+            "GitHub"
+        ]
+    },
+    {
         "id": 1796130724,
         "title": "Windows Hosts File Edits Not Saving or Taking Effect",
         "slug": "windows-hosts-file-edits-not-saving-taking-effect",
