@@ -1,5 +1,52 @@
 var postsIndex = [
     {
+        "id": 1796338813,
+        "title": "Fix Git Permission Denied Publickey SSH Error",
+        "slug": "git-permission-denied-publickey-ssh-error",
+        "language": "Git",
+        "code": "Permission denied (publickey)",
+        "date": "2026-12-03",
+        "path": "data/posts/2026-12/git-permission-denied-publickey-ssh-error.js",
+        "tags": [
+            "Git",
+            "Windows",
+            "macOS",
+            "Linux",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796338814,
+        "title": "Fix Browser CORS Policy Fetch Blocked Error",
+        "slug": "fix-browser-cors-policy-fetch-blocked-error",
+        "language": "Browser",
+        "code": "Access-Control-Allow-Origin",
+        "date": "2026-12-03",
+        "path": "data/posts/2026-12/fix-browser-cors-policy-fetch-blocked-error.js",
+        "tags": [
+            "Browser",
+            "Node.js",
+            "React",
+            "TypeScript",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796338815,
+        "title": "Analyze wrong-nebula/forma: Pure-Rust Headless Blender",
+        "slug": "analyze-forma-pure-rust-headless-blender-ai-agents",
+        "language": "Rust",
+        "code": "Trend",
+        "date": "2026-12-03",
+        "path": "data/posts/2026-12/analyze-forma-pure-rust-headless-blender-ai-agents.js",
+        "tags": [
+            "Rust",
+            "GitHub",
+            "Tech Trend",
+            "AWS"
+        ]
+    },
+    {
         "id": 1796239372,
         "title": "Fix Steam Disk Write Error and Content File Locked",
         "slug": "steam-disk-write-error-content-file-locked",

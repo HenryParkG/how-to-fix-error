@@ -1,5 +1,52 @@
 var postsLatest = [
   {
+    "id": 1796338813,
+    "title": "Fix Git Permission Denied Publickey SSH Error",
+    "slug": "git-permission-denied-publickey-ssh-error",
+    "language": "Git",
+    "code": "Permission denied (publickey)",
+    "date": "2026-12-03",
+    "path": "data/posts/2026-12/git-permission-denied-publickey-ssh-error.js",
+    "tags": [
+      "Git",
+      "Windows",
+      "macOS",
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796338814,
+    "title": "Fix Browser CORS Policy Fetch Blocked Error",
+    "slug": "fix-browser-cors-policy-fetch-blocked-error",
+    "language": "Browser",
+    "code": "Access-Control-Allow-Origin",
+    "date": "2026-12-03",
+    "path": "data/posts/2026-12/fix-browser-cors-policy-fetch-blocked-error.js",
+    "tags": [
+      "Browser",
+      "Node.js",
+      "React",
+      "TypeScript",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796338815,
+    "title": "Analyze wrong-nebula/forma: Pure-Rust Headless Blender",
+    "slug": "analyze-forma-pure-rust-headless-blender-ai-agents",
+    "language": "Rust",
+    "code": "Trend",
+    "date": "2026-12-03",
+    "path": "data/posts/2026-12/analyze-forma-pure-rust-headless-blender-ai-agents.js",
+    "tags": [
+      "Rust",
+      "GitHub",
+      "Tech Trend",
+      "AWS"
+    ]
+  },
+  {
     "id": 1796239372,
     "title": "Fix Steam Disk Write Error and Content File Locked",
     "slug": "steam-disk-write-error-content-file-locked",
@@ -849,48 +896,6 @@ var postsLatest = [
       "GitHub",
       "Python",
       "LLM"
-    ]
-  },
-  {
-    "id": 1795237221,
-    "title": "Unlink OneDrive Desktop/Documents from Sync (Keep Local Files)",
-    "slug": "unlink-onedrive-desktop-documents-keep-local-files",
-    "language": "Windows",
-    "code": "OneDrive Sync Issue",
-    "date": "2026-11-21",
-    "path": "data/posts/2026-11/unlink-onedrive-desktop-documents-keep-local-files.js",
-    "tags": [
-      "Windows",
-      "Office",
-      "Network",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795237222,
-    "title": "Git .gitignore Not Ignoring Already Tracked Files Fix",
-    "slug": "git-gitignore-not-ignoring-tracked-files-fix",
-    "language": "Git",
-    "code": "GIT_IGNORED_TRACKED",
-    "date": "2026-11-21",
-    "path": "data/posts/2026-11/git-gitignore-not-ignoring-tracked-files-fix.js",
-    "tags": [
-      "Git",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795237223,
-    "title": "LLM Inference Optimisation Skill: Speed Up Local LLMs",
-    "slug": "llm-inference-optimisation-skill",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-21",
-    "path": "data/posts/2026-11/llm-inference-optimisation-skill.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
     ]
   }
 ];
