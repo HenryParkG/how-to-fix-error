@@ -63,5 +63,7 @@
   "Steam \"Disk Write Error\" or \"Content File Locked\" during game download or update",
   "iPhone to Windows PC photo transfer fails with \"A device attached to the system is not functioning\"",
   "Git \"Permission denied (publickey)\" SSH authentication troubleshooting on Windows & macOS",
-  "Browser \"Access to fetch has been blocked by CORS policy: No 'Access-Control-Allow-Origin'\" fix"
+  "Browser \"Access to fetch has been blocked by CORS policy: No 'Access-Control-Allow-Origin'\" fix",
+  "Docker container \"exec format error\" running ARM64 images on x86_64 (--platform linux/amd64)",
+  "Mechanical keyboard double typing or key chatter issue on Windows 10/11"
 ]

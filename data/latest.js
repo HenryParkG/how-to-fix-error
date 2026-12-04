@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1796386069,
+    "title": "Fix Docker exec format error Running ARM64 on x86_64",
+    "slug": "docker-exec-format-error-arm64-x86-platform",
+    "language": "Docker",
+    "code": "EXEC_FORMAT_ERROR",
+    "date": "2026-12-04",
+    "path": "data/posts/2026-12/docker-exec-format-error-arm64-x86-platform.js",
+    "tags": [
+      "Docker",
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796386070,
+    "title": "Fix Mechanical Keyboard Double Typing Chatter on Windows",
+    "slug": "fix-keyboard-double-typing-chatter-windows",
+    "language": "Windows",
+    "code": "KEY_CHATTER",
+    "date": "2026-12-04",
+    "path": "data/posts/2026-12/fix-keyboard-double-typing-chatter-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796386071,
+    "title": "WSM: Run macOS Applications on Windows Desktop",
+    "slug": "wsm-run-macos-apps-on-windows-desktop",
+    "language": "Windows",
+    "code": "Trend",
+    "date": "2026-12-04",
+    "path": "data/posts/2026-12/wsm-run-macos-apps-on-windows-desktop.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Windows"
+    ]
+  },
+  {
     "id": 1796338813,
     "title": "Fix Git Permission Denied Publickey SSH Error",
     "slug": "git-permission-denied-publickey-ssh-error",
@@ -854,48 +896,6 @@ var postsLatest = [
       "Windows",
       "Gaming",
       "Error Fix"
-    ]
-  },
-  {
-    "id": 1795269878,
-    "title": "Python UnicodeDecodeError on Windows File Read",
-    "slug": "python-unicodedecodeerror-cp949-windows-file-read",
-    "language": "Python",
-    "code": "UnicodeDecodeError",
-    "date": "2026-11-21",
-    "path": "data/posts/2026-11/python-unicodedecodeerror-cp949-windows-file-read.js",
-    "tags": [
-      "Python",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795269879,
-    "title": "npm ERESOLVE: Unable to Resolve Dependency Tree Conflict",
-    "slug": "npm-eresolve-unable-to-resolve-dependency-tree-conflict",
-    "language": "Node.js",
-    "code": "ERESOLVE",
-    "date": "2026-11-21",
-    "path": "data/posts/2026-11/npm-eresolve-unable-to-resolve-dependency-tree-conflict.js",
-    "tags": [
-      "Node.js",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795269880,
-    "title": "NeonClipping: Local, Open-Source Video Clipping with LLMs",
-    "slug": "neonclipping-local-open-source-video-clipping-llm",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-21",
-    "path": "data/posts/2026-11/neonclipping-local-open-source-video-clipping-llm.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "LLM"
     ]
   }
 ];
