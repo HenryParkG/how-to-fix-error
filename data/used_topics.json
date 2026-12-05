@@ -65,5 +65,7 @@
   "Git \"Permission denied (publickey)\" SSH authentication troubleshooting on Windows & macOS",
   "Browser \"Access to fetch has been blocked by CORS policy: No 'Access-Control-Allow-Origin'\" fix",
   "Docker container \"exec format error\" running ARM64 images on x86_64 (--platform linux/amd64)",
-  "Mechanical keyboard double typing or key chatter issue on Windows 10/11"
+  "Mechanical keyboard double typing or key chatter issue on Windows 10/11",
+  "Windows Update error 0x80070005 or 0x80070002 (SoftwareDistribution cache reset)",
+  "Fix broken Korean and UTF-8 characters in Windows CMD and PowerShell terminal (chcp 65001)"
 ]

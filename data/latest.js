@@ -1,5 +1,50 @@
 var postsLatest = [
   {
+    "id": 1796447773,
+    "title": "Fix Windows Update Errors 0x80070005 and 0x80070002",
+    "slug": "fix-windows-update-error-0x80070005-0x80070002",
+    "language": "Windows",
+    "code": "0x80070005",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/fix-windows-update-error-0x80070005-0x80070002.js",
+    "tags": [
+      "Windows",
+      "PowerShell",
+      "CMD",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796447774,
+    "title": "Fix Broken Korean and UTF-8 Text in CMD and PowerShell",
+    "slug": "fix-broken-korean-utf8-cmd-powershell",
+    "language": "PowerShell",
+    "code": "CHCP_UTF8",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/fix-broken-korean-utf8-cmd-powershell.js",
+    "tags": [
+      "Windows",
+      "PowerShell",
+      "CMD",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796447775,
+    "title": "Lyra: Training a 326M LLM from Scratch on an RTX 3060 Ti",
+    "slug": "lyra-326m-transformer-rtx-3060-ti",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/lyra-326m-transformer-rtx-3060-ti.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python",
+      "Hardware"
+    ]
+  },
+  {
     "id": 1796386069,
     "title": "Fix Docker exec format error Running ARM64 on x86_64",
     "slug": "docker-exec-format-error-arm64-x86-platform",
@@ -853,49 +898,6 @@ var postsLatest = [
       "GitHub",
       "Gaming",
       "C++"
-    ]
-  },
-  {
-    "id": 1795320676,
-    "title": "Fix Docker Mounts Denied or Path Errors in Git Bash",
-    "slug": "docker-git-bash-mounts-denied-path-conversion",
-    "language": "Docker",
-    "code": "MSYS_PATH_CONV_ERR",
-    "date": "2026-11-22",
-    "path": "data/posts/2026-11/docker-git-bash-mounts-denied-path-conversion.js",
-    "tags": [
-      "Docker",
-      "Windows",
-      "Git",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795320677,
-    "title": "Fix Laptop Keyboard Numpad or Keys Not Typing on Windows",
-    "slug": "fix-laptop-keyboard-numpad-keys-not-typing",
-    "language": "Windows",
-    "code": "KEYBOARD_INPUT_HALT",
-    "date": "2026-11-22",
-    "path": "data/posts/2026-11/fix-laptop-keyboard-numpad-keys-not-typing.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795320678,
-    "title": "Fix Missing d3dcompiler_47.dll or api-ms-win-crt-runtime",
-    "slug": "fix-missing-d3dcompiler-47-api-ms-win-crt-runtime",
-    "language": "Windows",
-    "code": "ERR_MOD_NOT_FOUND_DLL",
-    "date": "2026-11-22",
-    "path": "data/posts/2026-11/fix-missing-d3dcompiler-47-api-ms-win-crt-runtime.js",
-    "tags": [
-      "Windows",
-      "Gaming",
-      "Error Fix"
     ]
   }
 ];
