@@ -1,5 +1,46 @@
 [
   {
+    "id": 1796482721,
+    "title": "Fix Realtek Audio Manager Missing or Front Jack Not Working",
+    "slug": "fix-realtek-audio-manager-missing-front-panel-jack",
+    "language": "Windows",
+    "code": "AUDIO_JACK_NOT_DETECTED",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/fix-realtek-audio-manager-missing-front-panel-jack.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796482722,
+    "title": "Fix macOS Caps Lock Language Toggle Delay and Input Freeze",
+    "slug": "fix-macos-caps-lock-language-toggle-delay-freeze",
+    "language": "macOS",
+    "code": "IME_SWITCH_LAG",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/fix-macos-caps-lock-language-toggle-delay-freeze.js",
+    "tags": [
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796482723,
+    "title": "Inside uncensored-nsfw-ai-zh: Open Generative AI Directory",
+    "slug": "uncensored-nsfw-ai-zh-directory-analysis",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/uncensored-nsfw-ai-zh-directory-analysis.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1796447773,
     "title": "Fix Windows Update Errors 0x80070005 and 0x80070002",
     "slug": "fix-windows-update-error-0x80070005-0x80070002",

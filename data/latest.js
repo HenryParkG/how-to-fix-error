@@ -1,5 +1,46 @@
 var postsLatest = [
   {
+    "id": 1796482721,
+    "title": "Fix Realtek Audio Manager Missing or Front Jack Not Working",
+    "slug": "fix-realtek-audio-manager-missing-front-panel-jack",
+    "language": "Windows",
+    "code": "AUDIO_JACK_NOT_DETECTED",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/fix-realtek-audio-manager-missing-front-panel-jack.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796482722,
+    "title": "Fix macOS Caps Lock Language Toggle Delay and Input Freeze",
+    "slug": "fix-macos-caps-lock-language-toggle-delay-freeze",
+    "language": "macOS",
+    "code": "IME_SWITCH_LAG",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/fix-macos-caps-lock-language-toggle-delay-freeze.js",
+    "tags": [
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796482723,
+    "title": "Inside uncensored-nsfw-ai-zh: Open Generative AI Directory",
+    "slug": "uncensored-nsfw-ai-zh-directory-analysis",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-05",
+    "path": "data/posts/2026-12/uncensored-nsfw-ai-zh-directory-analysis.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1796447773,
     "title": "Fix Windows Update Errors 0x80070005 and 0x80070002",
     "slug": "fix-windows-update-error-0x80070005-0x80070002",
@@ -853,51 +894,6 @@ var postsLatest = [
       "GitHub",
       "Python",
       "Node.js"
-    ]
-  },
-  {
-    "id": 1795355852,
-    "title": "Kill Process on Port (8080, 3000) in Windows CMD & PowerShell",
-    "slug": "kill-process-port-windows-cmd-powershell",
-    "language": "Windows",
-    "code": "EADDRINUSE",
-    "date": "2026-11-22",
-    "path": "data/posts/2026-11/kill-process-port-windows-cmd-powershell.js",
-    "tags": [
-      "Windows",
-      "CMD",
-      "PowerShell",
-      "Network",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795355853,
-    "title": "Bluetooth Toggle Missing in Windows Settings & Device Manager",
-    "slug": "bluetooth-toggle-missing-windows-settings-device-manager",
-    "language": "Windows",
-    "code": "BLUETOOTH_GONE",
-    "date": "2026-11-22",
-    "path": "data/posts/2026-11/bluetooth-toggle-missing-windows-settings-device-manager.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795355854,
-    "title": "Leonida: GTA 6 PC Recompilation Trend on GitHub",
-    "slug": "leonida-gta6-pc-recompilation-github-trend",
-    "language": "C++",
-    "code": "Trend",
-    "date": "2026-11-22",
-    "path": "data/posts/2026-11/leonida-gta6-pc-recompilation-github-trend.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming",
-      "C++"
     ]
   }
 ];
