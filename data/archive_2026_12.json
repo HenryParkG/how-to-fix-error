@@ -1,5 +1,49 @@
 [
   {
+    "id": 1796568964,
+    "title": "Fix Excel Circular References Warning and Locate Errors",
+    "slug": "fix-excel-circular-references-warning",
+    "language": "Office",
+    "code": "CIRCULAR_REF",
+    "date": "2026-12-06",
+    "path": "data/posts/2026-12/fix-excel-circular-references-warning.js",
+    "tags": [
+      "Office",
+      "Windows",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796568965,
+    "title": "Fix Steam Missing File Privileges and 0 MB/s Download",
+    "slug": "steam-missing-file-privileges-download-0-mbs",
+    "language": "Gaming",
+    "code": "MISSING_PRIVILEGES",
+    "date": "2026-12-06",
+    "path": "data/posts/2026-12/steam-missing-file-privileges-download-0-mbs.js",
+    "tags": [
+      "Gaming",
+      "Windows",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796568966,
+    "title": "Exploring MCPFS: OpenAI's MCP Filesystem Server",
+    "slug": "openai-mcpfs-mcp-filesystem-tools-guide",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-06",
+    "path": "data/posts/2026-12/openai-mcpfs-mcp-filesystem-tools-guide.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1796532879,
     "title": "Fix Linux Permission Denied with chmod and chown",
     "slug": "fix-linux-permission-denied-chmod-chown",
