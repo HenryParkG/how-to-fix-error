@@ -69,5 +69,7 @@
   "Windows Update error 0x80070005 or 0x80070002 (SoftwareDistribution cache reset)",
   "Fix broken Korean and UTF-8 characters in Windows CMD and PowerShell terminal (chcp 65001)",
   "Realtek HD Audio Manager missing or front panel 3.5mm headphone jack not detecting",
-  "macOS Caps Lock Hangul/ABC language toggle delay and input source freeze fix"
+  "macOS Caps Lock Hangul/ABC language toggle delay and input source freeze fix",
+  "Linux chmod and chown \"Permission denied\" fixing script execution and web root ownership",
+  "Chrome \"ERR_TOO_MANY_REDIRECTS\" redirect loop error troubleshooting"
 ]

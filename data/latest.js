@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1796532879,
+    "title": "Fix Linux Permission Denied with chmod and chown",
+    "slug": "fix-linux-permission-denied-chmod-chown",
+    "language": "Linux",
+    "code": "EACCES",
+    "date": "2026-12-06",
+    "path": "data/posts/2026-12/fix-linux-permission-denied-chmod-chown.js",
+    "tags": [
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796532880,
+    "title": "Fix Chrome ERR_TOO_MANY_REDIRECTS Loop Error",
+    "slug": "fix-chrome-err-too-many-redirects",
+    "language": "Browser",
+    "code": "ERR_TOO_MANY_REDIRECTS",
+    "date": "2026-12-06",
+    "path": "data/posts/2026-12/fix-chrome-err-too-many-redirects.js",
+    "tags": [
+      "Browser",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796532881,
+    "title": "Inside larp: Xbox Series to Windows D3D12 Layer",
+    "slug": "trending-larp-xbox-series-d3d12-translation-layer",
+    "language": "C++",
+    "code": "Trend",
+    "date": "2026-12-06",
+    "path": "data/posts/2026-12/trending-larp-xbox-series-d3d12-translation-layer.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Gaming",
+      "Windows"
+    ]
+  },
+  {
     "id": 1796482721,
     "title": "Fix Realtek Audio Manager Missing or Front Jack Not Working",
     "slug": "fix-realtek-audio-manager-missing-front-panel-jack",
@@ -848,52 +890,6 @@ var postsLatest = [
       "Python",
       "Windows",
       "Linux"
-    ]
-  },
-  {
-    "id": 1795409311,
-    "title": "Homebrew 'command not found: brew' on Apple Silicon macOS",
-    "slug": "homebrew-command-not-found-apple-silicon-path-fix",
-    "language": "macOS",
-    "code": "ERR_CMD_NOT_FOUND",
-    "date": "2026-11-23",
-    "path": "data/posts/2026-11/homebrew-command-not-found-apple-silicon-path-fix.js",
-    "tags": [
-      "macOS",
-      "CLI",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795409312,
-    "title": "SSH \"WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED\" Fix",
-    "slug": "ssh-remote-host-identification-changed-fix",
-    "language": "Linux",
-    "code": "SSH_HOST_KEY_MISMATCH",
-    "date": "2026-11-23",
-    "path": "data/posts/2026-11/ssh-remote-host-identification-changed-fix.js",
-    "tags": [
-      "macOS",
-      "Linux",
-      "Network",
-      "CLI",
-      "Git",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795409313,
-    "title": "Fast-Anything: Boost Python/Node/Ruby with Native Code",
-    "slug": "fast-anything-github-trend-performance",
-    "language": "Python, Node.js, Ruby",
-    "code": "Trend",
-    "date": "2026-11-23",
-    "path": "data/posts/2026-11/fast-anything-github-trend-performance.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "Node.js"
     ]
   }
 ];
