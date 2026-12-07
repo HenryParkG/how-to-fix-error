@@ -73,5 +73,7 @@
   "Linux chmod and chown \"Permission denied\" fixing script execution and web root ownership",
   "Chrome \"ERR_TOO_MANY_REDIRECTS\" redirect loop error troubleshooting",
   "Excel \"There are one or more circular references\" warning locating and fixing",
-  "Steam \"Missing File Privileges\" and download speed dropping to 0 MB/s on Windows"
+  "Steam \"Missing File Privileges\" and download speed dropping to 0 MB/s on Windows",
+  "Windows cannot open iPhone .HEIC photos or .MOV videos natively (Free codec & conversion fix)",
+  "Git \"You are in 'detached HEAD' state\" how to safely recover commits without losing work"
 ]

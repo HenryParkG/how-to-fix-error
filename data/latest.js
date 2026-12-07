@@ -1,5 +1,46 @@
 var postsLatest = [
   {
+    "id": 1796622072,
+    "title": "Fix Windows Cannot Open HEIC Photos and MOV Videos",
+    "slug": "fix-windows-cannot-open-heic-mov-files",
+    "language": "Windows",
+    "code": "CODEC_MISSING",
+    "date": "2026-12-07",
+    "path": "data/posts/2026-12/fix-windows-cannot-open-heic-mov-files.js",
+    "tags": [
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796622073,
+    "title": "Git Detached HEAD State Recovery Without Losing Work",
+    "slug": "git-detached-head-state-recovery-commits",
+    "language": "Git",
+    "code": "DETACHED_HEAD",
+    "date": "2026-12-07",
+    "path": "data/posts/2026-12/git-detached-head-state-recovery-commits.js",
+    "tags": [
+      "Git",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796622074,
+    "title": "Analyze seeARMS/keystone for UniFi Protect AI Search",
+    "slug": "analyze-see-arms-keystone-unifi-protect",
+    "language": "Go",
+    "code": "Trend",
+    "date": "2026-12-07",
+    "path": "data/posts/2026-12/analyze-see-arms-keystone-unifi-protect.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Docker",
+      "Go"
+    ]
+  },
+  {
     "id": 1796568964,
     "title": "Fix Excel Circular References Warning and Locate Errors",
     "slug": "fix-excel-circular-references-warning",
@@ -842,49 +883,6 @@ var postsLatest = [
       "Linux",
       "macOS",
       "Hardware"
-    ]
-  },
-  {
-    "id": 1795550301,
-    "title": "Fix Missing XINPUT/DirectX DLLs in PC Games",
-    "slug": "fix-missing-xinput-directx-dlls-pc-games",
-    "language": "Gaming",
-    "code": "XINPUT1_3.dll",
-    "date": "2026-11-24",
-    "path": "data/posts/2026-11/fix-missing-xinput-directx-dlls-pc-games.js",
-    "tags": [
-      "Windows",
-      "Gaming",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795550302,
-    "title": "Fix Google Drive Desktop Missing G: Drive or Sync",
-    "slug": "fix-google-drive-desktop-missing-g-drive-sync",
-    "language": "Windows",
-    "code": "Drive Letter Missing",
-    "date": "2026-11-24",
-    "path": "data/posts/2026-11/fix-google-drive-desktop-missing-g-drive-sync.js",
-    "tags": [
-      "Windows",
-      "Browser",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795550303,
-    "title": "xcl-dev/xcl: Xbox Series Compatibility Layer Trending",
-    "slug": "xcl-dev-xcl-xbox-series-compatibility-layer-trending",
-    "language": "Gaming",
-    "code": "Trend",
-    "date": "2026-11-24",
-    "path": "data/posts/2026-11/xcl-dev-xcl-xbox-series-compatibility-layer-trending.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming",
-      "Windows"
     ]
   }
 ];

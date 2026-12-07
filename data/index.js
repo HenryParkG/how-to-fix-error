@@ -1,5 +1,46 @@
 var postsIndex = [
     {
+        "id": 1796622072,
+        "title": "Fix Windows Cannot Open HEIC Photos and MOV Videos",
+        "slug": "fix-windows-cannot-open-heic-mov-files",
+        "language": "Windows",
+        "code": "CODEC_MISSING",
+        "date": "2026-12-07",
+        "path": "data/posts/2026-12/fix-windows-cannot-open-heic-mov-files.js",
+        "tags": [
+            "Windows",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796622073,
+        "title": "Git Detached HEAD State Recovery Without Losing Work",
+        "slug": "git-detached-head-state-recovery-commits",
+        "language": "Git",
+        "code": "DETACHED_HEAD",
+        "date": "2026-12-07",
+        "path": "data/posts/2026-12/git-detached-head-state-recovery-commits.js",
+        "tags": [
+            "Git",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796622074,
+        "title": "Analyze seeARMS/keystone for UniFi Protect AI Search",
+        "slug": "analyze-see-arms-keystone-unifi-protect",
+        "language": "Go",
+        "code": "Trend",
+        "date": "2026-12-07",
+        "path": "data/posts/2026-12/analyze-see-arms-keystone-unifi-protect.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Docker",
+            "Go"
+        ]
+    },
+    {
         "id": 1796568964,
         "title": "Fix Excel Circular References Warning and Locate Errors",
         "slug": "fix-excel-circular-references-warning",
