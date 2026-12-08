@@ -1,5 +1,48 @@
 var postsLatest = [
   {
+    "id": 1796722091,
+    "title": "Fix Python MS Visual C++ 14.0 Error",
+    "slug": "python-visual-cpp-14-error-fix",
+    "language": "Python",
+    "code": "MSVC140_REQUIRED",
+    "date": "2026-12-08",
+    "path": "data/posts/2026-12/python-visual-cpp-14-error-fix.js",
+    "tags": [
+      "Python",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796722092,
+    "title": "Fix React Hydration Failed UI Mismatch Error",
+    "slug": "react-hydration-failed-ui-mismatch-fix",
+    "language": "React",
+    "code": "HYDRATION_MISMATCH",
+    "date": "2026-12-08",
+    "path": "data/posts/2026-12/react-hydration-failed-ui-mismatch-fix.js",
+    "tags": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796722093,
+    "title": "Analyze HKUDS Game-Anything Trending Repo",
+    "slug": "analyze-hkuds-game-anything-trending-repo",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-08",
+    "path": "data/posts/2026-12/analyze-hkuds-game-anything-trending-repo.js",
+    "tags": [
+      "Python",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1796622072,
     "title": "Fix Windows Cannot Open HEIC Photos and MOV Videos",
     "slug": "fix-windows-cannot-open-heic-mov-files",
@@ -836,53 +879,6 @@ var postsLatest = [
       "GitHub",
       "Gaming",
       "Python"
-    ]
-  },
-  {
-    "id": 1795632883,
-    "title": "Git LF will be replaced by CRLF Warning Fix",
-    "slug": "git-lf-crlf-line-ending-warning-fix",
-    "language": "Git",
-    "code": "LF_CRLF_WARNING",
-    "date": "2026-11-25",
-    "path": "data/posts/2026-11/git-lf-crlf-line-ending-warning-fix.js",
-    "tags": [
-      "Git",
-      "Windows",
-      "macOS",
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795632884,
-    "title": "Python venv Activate.ps1 Blocked or Wrong Pip Fix",
-    "slug": "python-venv-activate-ps1-blocked-wrong-pip-fix",
-    "language": "PowerShell",
-    "code": "VENV_ACTIVATE_BLOCKED",
-    "date": "2026-11-25",
-    "path": "data/posts/2026-11/python-venv-activate-ps1-blocked-wrong-pip-fix.js",
-    "tags": [
-      "Python",
-      "PowerShell",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795632885,
-    "title": "XNULinux: macOS Personality on ARM64 Linux Trend",
-    "slug": "xnulinux-macos-personality-arm64-linux-trend",
-    "language": "Linux",
-    "code": "Trend",
-    "date": "2026-11-25",
-    "path": "data/posts/2026-11/xnulinux-macos-personality-arm64-linux-trend.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Linux",
-      "macOS",
-      "Hardware"
     ]
   }
 ];

@@ -1,5 +1,48 @@
 [
   {
+    "id": 1796722091,
+    "title": "Fix Python MS Visual C++ 14.0 Error",
+    "slug": "python-visual-cpp-14-error-fix",
+    "language": "Python",
+    "code": "MSVC140_REQUIRED",
+    "date": "2026-12-08",
+    "path": "data/posts/2026-12/python-visual-cpp-14-error-fix.js",
+    "tags": [
+      "Python",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796722092,
+    "title": "Fix React Hydration Failed UI Mismatch Error",
+    "slug": "react-hydration-failed-ui-mismatch-fix",
+    "language": "React",
+    "code": "HYDRATION_MISMATCH",
+    "date": "2026-12-08",
+    "path": "data/posts/2026-12/react-hydration-failed-ui-mismatch-fix.js",
+    "tags": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796722093,
+    "title": "Analyze HKUDS Game-Anything Trending Repo",
+    "slug": "analyze-hkuds-game-anything-trending-repo",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-08",
+    "path": "data/posts/2026-12/analyze-hkuds-game-anything-trending-repo.js",
+    "tags": [
+      "Python",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1796622072,
     "title": "Fix Windows Cannot Open HEIC Photos and MOV Videos",
     "slug": "fix-windows-cannot-open-heic-mov-files",
