@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1796860037,
+    "title": "Fix Windows Update Error 0x800f081f or 0x80240034",
+    "slug": "fix-windows-update-error-0x800f081f-0x80240034",
+    "language": "Windows",
+    "code": "0x800F081F",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/fix-windows-update-error-0x800f081f-0x80240034.js",
+    "tags": [
+      "Windows",
+      "PowerShell",
+      "CMD",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796860038,
+    "title": "Fix CMD \"Access is denied\" Using takeown and icacls",
+    "slug": "fix-cmd-access-is-denied-takeown-icacls",
+    "language": "CMD",
+    "code": "ACCESS_DENIED",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/fix-cmd-access-is-denied-takeown-icacls.js",
+    "tags": [
+      "CMD",
+      "Windows",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796860039,
+    "title": "Claude for Algorithmic Trading: awesome-claude-trading",
+    "slug": "awesome-claude-trading-curated-resources",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/awesome-claude-trading-curated-resources.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1796806977,
     "title": "Fix Docker Container Cant Reach Host Localhost",
     "slug": "docker-compose-host-docker-internal-fix",
@@ -826,53 +870,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python",
-      "Hardware"
-    ]
-  },
-  {
-    "id": 1795710683,
-    "title": "Fix Frozen Windows Taskbar & Start Menu",
-    "slug": "fix-frozen-windows-taskbar-start-menu",
-    "language": "Windows",
-    "code": "TASKBAR_FREEZE",
-    "date": "2026-11-26",
-    "path": "data/posts/2026-11/fix-frozen-windows-taskbar-start-menu.js",
-    "tags": [
-      "Windows",
-      "CMD",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795710684,
-    "title": "Repair Corrupted Windows System Files via CMD",
-    "slug": "repair-corrupted-windows-system-files-cmd",
-    "language": "Windows",
-    "code": "SYSTEM_FILE_CORRUPT",
-    "date": "2026-11-26",
-    "path": "data/posts/2026-11/repair-corrupted-windows-system-files-cmd.js",
-    "tags": [
-      "Windows",
-      "CMD",
-      "PowerShell",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795710685,
-    "title": "GitHub Trend: xbox series game on PC (victory-fork)",
-    "slug": "github-trend-fxceless-victory-fork",
-    "language": "C++",
-    "code": "Trend",
-    "date": "2026-11-26",
-    "path": "data/posts/2026-11/github-trend-fxceless-victory-fork.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming",
-      "Windows",
       "Hardware"
     ]
   }
