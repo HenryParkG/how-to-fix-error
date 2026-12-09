@@ -1,5 +1,50 @@
 var postsLatest = [
   {
+    "id": 1796806977,
+    "title": "Fix Docker Container Cant Reach Host Localhost",
+    "slug": "docker-compose-host-docker-internal-fix",
+    "language": "Docker",
+    "code": "ECONNREFUSED",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/docker-compose-host-docker-internal-fix.js",
+    "tags": [
+      "Docker",
+      "Network",
+      "Linux",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796806978,
+    "title": "Fix Windows Caps Lock Stuck or Inverted",
+    "slug": "windows-caps-lock-stuck-inverted-fix",
+    "language": "Windows",
+    "code": "CAPS_LOCK_INVERTED",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/windows-caps-lock-stuck-inverted-fix.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796806979,
+    "title": "MiniMax-AI/MFlashKV Trending Open Source Tool",
+    "slug": "minimax-ai-mflashkv-trending-github",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/minimax-ai-mflashkv-trending-github.js",
+    "tags": [
+      "Python",
+      "Docker",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1796722091,
     "title": "Fix Python MS Visual C++ 14.0 Error",
     "slug": "python-visual-cpp-14-error-fix",
@@ -829,56 +874,6 @@ var postsLatest = [
       "Gaming",
       "Windows",
       "Hardware"
-    ]
-  },
-  {
-    "id": 1795673366,
-    "title": "npm EACCES/EPERM: Fix Permissions & File Lock Errors",
-    "slug": "npm-eacces-eperm-fix-permissions-file-lock",
-    "language": "Node.js",
-    "code": "EACCES, EPERM",
-    "date": "2026-11-26",
-    "path": "data/posts/2026-11/npm-eacces-eperm-fix-permissions-file-lock.js",
-    "tags": [
-      "Node.js",
-      "macOS",
-      "Linux",
-      "Windows",
-      "CMD",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795673367,
-    "title": "Docker \"No Space Left\": Clean Images, Cache & WSL2",
-    "slug": "docker-no-space-left-clean-wsl2",
-    "language": "Docker",
-    "code": "No space left on device",
-    "date": "2026-11-26",
-    "path": "data/posts/2026-11/docker-no-space-left-clean-wsl2.js",
-    "tags": [
-      "Docker",
-      "Linux",
-      "Windows",
-      "PowerShell",
-      "CMD",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795673368,
-    "title": "GTA VI PC Tracker: Live Updates & Emulation Efforts (portwatch-vi)",
-    "slug": "gta-vi-pc-tracker-portwatch-vi",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-26",
-    "path": "data/posts/2026-11/gta-vi-pc-tracker-portwatch-vi.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming",
-      "Python"
     ]
   }
 ];

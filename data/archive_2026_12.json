@@ -1,5 +1,50 @@
 [
   {
+    "id": 1796806977,
+    "title": "Fix Docker Container Cant Reach Host Localhost",
+    "slug": "docker-compose-host-docker-internal-fix",
+    "language": "Docker",
+    "code": "ECONNREFUSED",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/docker-compose-host-docker-internal-fix.js",
+    "tags": [
+      "Docker",
+      "Network",
+      "Linux",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796806978,
+    "title": "Fix Windows Caps Lock Stuck or Inverted",
+    "slug": "windows-caps-lock-stuck-inverted-fix",
+    "language": "Windows",
+    "code": "CAPS_LOCK_INVERTED",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/windows-caps-lock-stuck-inverted-fix.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796806979,
+    "title": "MiniMax-AI/MFlashKV Trending Open Source Tool",
+    "slug": "minimax-ai-mflashkv-trending-github",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-09",
+    "path": "data/posts/2026-12/minimax-ai-mflashkv-trending-github.js",
+    "tags": [
+      "Python",
+      "Docker",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1796722091,
     "title": "Fix Python MS Visual C++ 14.0 Error",
     "slug": "python-visual-cpp-14-error-fix",

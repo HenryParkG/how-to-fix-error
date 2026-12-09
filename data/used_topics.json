@@ -77,5 +77,7 @@
   "Windows cannot open iPhone .HEIC photos or .MOV videos natively (Free codec & conversion fix)",
   "Git \"You are in 'detached HEAD' state\" how to safely recover commits without losing work",
   "Python \"error: Microsoft Visual C++ 14.0 or greater is required\" when installing pip packages on Windows",
-  "React \"Hydration failed because the initial UI does not match what was rendered on the server\""
+  "React \"Hydration failed because the initial UI does not match what was rendered on the server\"",
+  "Docker Compose container failing to reach host localhost service (host.docker.internal fix)",
+  "Windows Caps Lock stuck or indicator light inverted fix"
 ]
