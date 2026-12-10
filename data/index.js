@@ -1,5 +1,47 @@
 var postsIndex = [
     {
+        "id": 1796904296,
+        "title": "Fix Audio Crackling and DPC Latency on Windows 11/10",
+        "slug": "fix-audio-crackling-dpc-latency-windows",
+        "language": "Windows",
+        "code": "DPC_LATENCY_SPIKE",
+        "date": "2026-12-10",
+        "path": "data/posts/2026-12/fix-audio-crackling-dpc-latency-windows.js",
+        "tags": [
+            "Windows",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796904297,
+        "title": "Fix macOS External Drive Read-Only NTFS Error",
+        "slug": "fix-macos-external-drive-read-only-ntfs",
+        "language": "macOS",
+        "code": "NTFS_READ_ONLY",
+        "date": "2026-12-10",
+        "path": "data/posts/2026-12/fix-macos-external-drive-read-only-ntfs.js",
+        "tags": [
+            "macOS",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1796904298,
+        "title": "Analyze GitHub Trend: tiann/iDroid (Open iOS App)",
+        "slug": "analyze-github-trending-tian-idroid",
+        "language": "Python",
+        "code": "Trend",
+        "date": "2026-12-10",
+        "path": "data/posts/2026-12/analyze-github-trending-tian-idroid.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Python"
+        ]
+    },
+    {
         "id": 1796860037,
         "title": "Fix Windows Update Error 0x800f081f or 0x80240034",
         "slug": "fix-windows-update-error-0x800f081f-0x80240034",

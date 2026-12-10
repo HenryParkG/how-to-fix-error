@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1796904296,
+    "title": "Fix Audio Crackling and DPC Latency on Windows 11/10",
+    "slug": "fix-audio-crackling-dpc-latency-windows",
+    "language": "Windows",
+    "code": "DPC_LATENCY_SPIKE",
+    "date": "2026-12-10",
+    "path": "data/posts/2026-12/fix-audio-crackling-dpc-latency-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796904297,
+    "title": "Fix macOS External Drive Read-Only NTFS Error",
+    "slug": "fix-macos-external-drive-read-only-ntfs",
+    "language": "macOS",
+    "code": "NTFS_READ_ONLY",
+    "date": "2026-12-10",
+    "path": "data/posts/2026-12/fix-macos-external-drive-read-only-ntfs.js",
+    "tags": [
+      "macOS",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796904298,
+    "title": "Analyze GitHub Trend: tiann/iDroid (Open iOS App)",
+    "slug": "analyze-github-trending-tian-idroid",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-10",
+    "path": "data/posts/2026-12/analyze-github-trending-tian-idroid.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1796860037,
     "title": "Fix Windows Update Error 0x800f081f or 0x80240034",
     "slug": "fix-windows-update-error-0x800f081f-0x80240034",
@@ -828,49 +870,6 @@ var postsLatest = [
       "macOS",
       "Hardware",
       "OS & CLI"
-    ]
-  },
-  {
-    "id": 1795758920,
-    "title": "Fix Bluetooth Mouse or Keyboard Disconnecting on Windows",
-    "slug": "fix-bluetooth-mouse-keyboard-disconnecting-lag-windows",
-    "language": "Windows",
-    "code": "BT_POWER_MGMT_LAG",
-    "date": "2026-11-27",
-    "path": "data/posts/2026-11/fix-bluetooth-mouse-keyboard-disconnecting-lag-windows.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795758921,
-    "title": "Fix macOS xcrun: error: invalid active developer path",
-    "slug": "fix-macos-xcrun-error-invalid-active-developer-path",
-    "language": "macOS",
-    "code": "XCRUN_INVALID_PATH",
-    "date": "2026-11-27",
-    "path": "data/posts/2026-11/fix-macos-xcrun-error-invalid-active-developer-path.js",
-    "tags": [
-      "macOS",
-      "Git",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795758922,
-    "title": "Belobug VIctory-Belobug-AMD: Open-Source AMD Optimization",
-    "slug": "belobug-victory-belobug-amd-overview",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-27",
-    "path": "data/posts/2026-11/belobug-victory-belobug-amd-overview.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "Hardware"
     ]
   }
 ];
