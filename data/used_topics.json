@@ -83,5 +83,7 @@
   "Windows Update error 0x800f081f or 0x80240034 failing to install cumulative updates",
   "Fix CMD \"Access is denied\" using administrator prompt, takeown, and icacls permissions",
   "Audio crackling, popping, or DPC latency stutter during playback on Windows 11/10",
-  "macOS external hard drive formatted in NTFS is read-only (mount & exFAT solutions)"
+  "macOS external hard drive formatted in NTFS is read-only (mount & exFAT solutions)",
+  "Ubuntu apt update \"NO_PUBKEY\" or expired GPG repository signature error fix",
+  "Browser \"ERR_CACHE_MISS\" and \"400 Bad Request - Request Header Or Cookie Too Large\" fix"
 ]

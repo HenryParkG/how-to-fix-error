@@ -1,5 +1,46 @@
 var postsLatest = [
   {
+    "id": 1796993530,
+    "title": "Fix Ubuntu apt NO_PUBKEY and Expired GPG Errors",
+    "slug": "fix-ubuntu-apt-no-pubkey-expired-gpg-error",
+    "language": "Linux",
+    "code": "NO_PUBKEY",
+    "date": "2026-12-11",
+    "path": "data/posts/2026-12/fix-ubuntu-apt-no-pubkey-expired-gpg-error.js",
+    "tags": [
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796993531,
+    "title": "Fix Browser ERR_CACHE_MISS and 400 Cookie Too Large",
+    "slug": "fix-browser-err-cache-miss-and-400-cookie-too-large",
+    "language": "Browser",
+    "code": "ERR_CACHE_MISS",
+    "date": "2026-12-11",
+    "path": "data/posts/2026-12/fix-browser-err-cache-miss-and-400-cookie-too-large.js",
+    "tags": [
+      "Browser",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1796993532,
+    "title": "51bodila/all-uncensored-ai: One-Command Local AI Setup",
+    "slug": "all-uncensored-ai-local-ollama-automation",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-11",
+    "path": "data/posts/2026-12/all-uncensored-ai-local-ollama-automation.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1796904296,
     "title": "Fix Audio Crackling and DPC Latency on Windows 11/10",
     "slug": "fix-audio-crackling-dpc-latency-windows",
@@ -825,51 +866,6 @@ var postsLatest = [
       "Hardware",
       "Gaming",
       "Windows"
-    ]
-  },
-  {
-    "id": 1795795016,
-    "title": "Linux systemd Service Fails to Start: Debugging Guide",
-    "slug": "linux-systemd-service-failing-to-start-debug",
-    "language": "Linux",
-    "code": "SERVICE_FAILED",
-    "date": "2026-11-27",
-    "path": "data/posts/2026-11/linux-systemd-service-failing-to-start-debug.js",
-    "tags": [
-      "Linux",
-      "OS & CLI",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795795017,
-    "title": "Windows Wi-Fi \"No Internet, Secured\" Fixes",
-    "slug": "windows-wifi-no-internet-secured-fix",
-    "language": "Windows",
-    "code": "NO_INTERNET_SECURED",
-    "date": "2026-11-27",
-    "path": "data/posts/2026-11/windows-wifi-no-internet-secured-fix.js",
-    "tags": [
-      "Windows",
-      "Network",
-      "OS & CLI",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795795018,
-    "title": "nospeaker: Macbook Trackpad Talks with Haptics",
-    "slug": "os6-nospeaker-macbook-trackpad-haptic-audio-trend",
-    "language": "macOS",
-    "code": "Trend",
-    "date": "2026-11-27",
-    "path": "data/posts/2026-11/os6-nospeaker-macbook-trackpad-haptic-audio-trend.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "macOS",
-      "Hardware",
-      "OS & CLI"
     ]
   }
 ];
