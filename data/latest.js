@@ -1,5 +1,50 @@
 var postsLatest = [
   {
+    "id": 1797080435,
+    "title": "Fix Excel File Locked for Editing by Another User",
+    "slug": "fix-excel-file-locked-editing-phantom-owner-file",
+    "language": "Office",
+    "code": "FILE_LOCKED",
+    "date": "2026-12-12",
+    "path": "data/posts/2026-12/fix-excel-file-locked-editing-phantom-owner-file.js",
+    "tags": [
+      "Office",
+      "Windows",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797080436,
+    "title": "Fix Valorant VAN 9003 TPM 2.0 and Secure Boot Error",
+    "slug": "fix-valorant-van-9003-tpm-secure-boot-windows-11",
+    "language": "Gaming",
+    "code": "VAN_9003",
+    "date": "2026-12-12",
+    "path": "data/posts/2026-12/fix-valorant-van-9003-tpm-secure-boot-windows-11.js",
+    "tags": [
+      "Gaming",
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797080437,
+    "title": "Exploring VODKA: D3D12 Xbox Series Layer for Windows",
+    "slug": "skuza-oss-vodka-xbox-series-d3d12-compatibility-layer",
+    "language": "Windows",
+    "code": "Trend",
+    "date": "2026-12-12",
+    "path": "data/posts/2026-12/skuza-oss-vodka-xbox-series-d3d12-compatibility-layer.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Gaming",
+      "Windows"
+    ]
+  },
+  {
     "id": 1796993530,
     "title": "Fix Ubuntu apt NO_PUBKEY and Expired GPG Errors",
     "slug": "fix-ubuntu-apt-no-pubkey-expired-gpg-error",
@@ -822,50 +867,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Gaming"
-    ]
-  },
-  {
-    "id": 1795844039,
-    "title": "Excel 'We found a problem...' Corrupted File Fix",
-    "slug": "excel-corrupted-file-recovery-fix",
-    "language": "Office",
-    "code": "Content Problem",
-    "date": "2026-11-28",
-    "path": "data/posts/2026-11/excel-corrupted-file-recovery-fix.js",
-    "tags": [
-      "Windows",
-      "Office",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795844040,
-    "title": "Steam 'App Running' Fix: Zombie Process & Overlay",
-    "slug": "steam-app-running-stuck-fix",
-    "language": "Gaming",
-    "code": "App Running",
-    "date": "2026-11-28",
-    "path": "data/posts/2026-11/steam-app-running-stuck-fix.js",
-    "tags": [
-      "Windows",
-      "Gaming",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795844041,
-    "title": "VIctory-NVIDIA: Xbox Series X Emulation on RTX Cards",
-    "slug": "victory-nvidia-github-trend",
-    "language": "Hardware",
-    "code": "Trend",
-    "date": "2026-11-28",
-    "path": "data/posts/2026-11/victory-nvidia-github-trend.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Hardware",
-      "Gaming",
-      "Windows"
     ]
   }
 ];

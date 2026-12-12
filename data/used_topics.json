@@ -85,5 +85,7 @@
   "Audio crackling, popping, or DPC latency stutter during playback on Windows 11/10",
   "macOS external hard drive formatted in NTFS is read-only (mount & exFAT solutions)",
   "Ubuntu apt update \"NO_PUBKEY\" or expired GPG repository signature error fix",
-  "Browser \"ERR_CACHE_MISS\" and \"400 Bad Request - Request Header Or Cookie Too Large\" fix"
+  "Browser \"ERR_CACHE_MISS\" and \"400 Bad Request - Request Header Or Cookie Too Large\" fix",
+  "Excel file locked for editing by another user (phantom ~$ temp lock file cleanup)",
+  "Valorant VAN 9003 \"This build of Vanguard requires TPM 2.0 and Secure Boot\" on Windows 11"
 ]
