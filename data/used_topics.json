@@ -87,5 +87,7 @@
   "Ubuntu apt update \"NO_PUBKEY\" or expired GPG repository signature error fix",
   "Browser \"ERR_CACHE_MISS\" and \"400 Bad Request - Request Header Or Cookie Too Large\" fix",
   "Excel file locked for editing by another user (phantom ~$ temp lock file cleanup)",
-  "Valorant VAN 9003 \"This build of Vanguard requires TPM 2.0 and Secure Boot\" on Windows 11"
+  "Valorant VAN 9003 \"This build of Vanguard requires TPM 2.0 and Secure Boot\" on Windows 11",
+  "Android adb devices shows \"unauthorized\" or empty list on Windows (USB Debugging & driver fix)",
+  "Git \"fatal: unable to access ... The requested URL returned error: 403\" credential manager reset on Windows"
 ]

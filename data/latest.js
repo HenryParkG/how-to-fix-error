@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1797159255,
+    "title": "Fix Android ADB Devices Unauthorized on Windows",
+    "slug": "android-adb-unauthorized-windows-fix",
+    "language": "Windows",
+    "code": "device unauthorized",
+    "date": "2026-12-13",
+    "path": "data/posts/2026-12/android-adb-unauthorized-windows-fix.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797159256,
+    "title": "Fix Git 403 Error and Credential Manager on Windows",
+    "slug": "git-403-error-credential-manager-reset-windows",
+    "language": "Git",
+    "code": "HTTP 403",
+    "date": "2026-12-13",
+    "path": "data/posts/2026-12/git-403-error-credential-manager-reset-windows.js",
+    "tags": [
+      "Git",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797159257,
+    "title": "Quant Trading Math: 148 Python Functions & Formulas",
+    "slug": "quant-trading-math-51bodila-python-repository",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-13",
+    "path": "data/posts/2026-12/quant-trading-math-51bodila-python-repository.js",
+    "tags": [
+      "Python",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1797080435,
     "title": "Fix Excel File Locked for Editing by Another User",
     "slug": "fix-excel-file-locked-editing-phantom-owner-file",
@@ -825,48 +867,6 @@ var postsLatest = [
       "GitHub",
       "Linux",
       "Hardware"
-    ]
-  },
-  {
-    "id": 1795877322,
-    "title": "Fix iCloud Windows Photos Stuck or Error 0x80070005",
-    "slug": "icloud-windows-photos-stuck-error-0x80070005",
-    "language": "Windows",
-    "code": "0x80070005",
-    "date": "2026-11-28",
-    "path": "data/posts/2026-11/icloud-windows-photos-stuck-error-0x80070005.js",
-    "tags": [
-      "Windows",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795877323,
-    "title": "Fix Git Octal Escape Sequences for Unicode Filenames",
-    "slug": "git-unicode-filenames-octal-escape-sequences",
-    "language": "Git",
-    "code": "OCTAL_ESCAPE",
-    "date": "2026-11-28",
-    "path": "data/posts/2026-11/git-unicode-filenames-octal-escape-sequences.js",
-    "tags": [
-      "Git",
-      "CLI",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795877324,
-    "title": "ProjectLeonida/mandy: GTA VI Xbox to PC Port Interface",
-    "slug": "projectleonida-mandy-xbox-pc-port-interface",
-    "language": "C++",
-    "code": "Trend",
-    "date": "2026-11-28",
-    "path": "data/posts/2026-11/projectleonida-mandy-xbox-pc-port-interface.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming"
     ]
   }
 ];
