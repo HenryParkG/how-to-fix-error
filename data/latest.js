@@ -1,5 +1,51 @@
 var postsLatest = [
   {
+    "id": 1797248761,
+    "title": "Fix Python externally-managed-environment (PEP 668)",
+    "slug": "python-externally-managed-environment-pep-668",
+    "language": "Python",
+    "code": "EXTERNALLY-MANAGED",
+    "date": "2026-12-14",
+    "path": "data/posts/2026-12/python-externally-managed-environment-pep-668.js",
+    "tags": [
+      "Python",
+      "Linux",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797248762,
+    "title": "Fix React Too many re-renders or infinite useEffect",
+    "slug": "react-too-many-re-renders-infinite-useeffect-loop",
+    "language": "React",
+    "code": "TOO_MANY_RERENDERS",
+    "date": "2026-12-14",
+    "path": "data/posts/2026-12/react-too-many-re-renders-infinite-useeffect-loop.js",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Frontend & Dev",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797248763,
+    "title": "Analyze anshpay/simbox for Linux iOS/macOS Emulation",
+    "slug": "analyze-anshpay-simbox-apple-ecosystem-linux",
+    "language": "Go",
+    "code": "Trend",
+    "date": "2026-12-14",
+    "path": "data/posts/2026-12/analyze-anshpay-simbox-apple-ecosystem-linux.js",
+    "tags": [
+      "Linux",
+      "macOS",
+      "Docker",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1797159255,
     "title": "Fix Android ADB Devices Unauthorized on Windows",
     "slug": "android-adb-unauthorized-windows-fix",
@@ -820,53 +866,6 @@ var postsLatest = [
       "AI",
       "Gaming",
       "Python"
-    ]
-  },
-  {
-    "id": 1795927811,
-    "title": "Python: ModuleNotFoundError Despite Pip Install",
-    "slug": "python-modulenotfounderror-despite-pip-install",
-    "language": "Python",
-    "code": "ModuleNotFoundError",
-    "date": "2026-11-29",
-    "path": "data/posts/2026-11/python-modulenotfounderror-despite-pip-install.js",
-    "tags": [
-      "Python",
-      "Linux",
-      "macOS",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795927812,
-    "title": "Node.js Heap Out Of Memory: Increase Allocation Limit",
-    "slug": "nodejs-heap-out-of-memory-increase-allocation-limit",
-    "language": "Node.js",
-    "code": "FATAL ERROR: Ineffective mark-compacts",
-    "date": "2026-11-29",
-    "path": "data/posts/2026-11/nodejs-heap-out-of-memory-increase-allocation-limit.js",
-    "tags": [
-      "Node.js",
-      "Linux",
-      "macOS",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1795927813,
-    "title": "llm.asm: Pure x86-64 Assembly LLM, OS, and Trainer",
-    "slug": "llm-asm-pure-assembly-llm-os-trainer",
-    "language": "Assembly",
-    "code": "Trend",
-    "date": "2026-11-29",
-    "path": "data/posts/2026-11/llm-asm-pure-assembly-llm-os-trainer.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Linux",
-      "Hardware"
     ]
   }
 ];

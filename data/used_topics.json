@@ -89,5 +89,7 @@
   "Excel file locked for editing by another user (phantom ~$ temp lock file cleanup)",
   "Valorant VAN 9003 \"This build of Vanguard requires TPM 2.0 and Secure Boot\" on Windows 11",
   "Android adb devices shows \"unauthorized\" or empty list on Windows (USB Debugging & driver fix)",
-  "Git \"fatal: unable to access ... The requested URL returned error: 403\" credential manager reset on Windows"
+  "Git \"fatal: unable to access ... The requested URL returned error: 403\" credential manager reset on Windows",
+  "Python \"error: externally-managed-environment\" (PEP 668) on Ubuntu 24.04 & macOS Homebrew",
+  "React \"Error: Too many re-renders\" or infinite useEffect loop debugging"
 ]
