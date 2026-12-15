@@ -91,5 +91,7 @@
   "Android adb devices shows \"unauthorized\" or empty list on Windows (USB Debugging & driver fix)",
   "Git \"fatal: unable to access ... The requested URL returned error: 403\" credential manager reset on Windows",
   "Python \"error: externally-managed-environment\" (PEP 668) on Ubuntu 24.04 & macOS Homebrew",
-  "React \"Error: Too many re-renders\" or infinite useEffect loop debugging"
+  "React \"Error: Too many re-renders\" or infinite useEffect loop debugging",
+  "MySQL/MariaDB \"Access denied for user 'root'@'localhost'\" or port 3306 already in use on Windows",
+  "Windows 11/10 Touchpad and Fn hotkeys stopped working after Windows Update"
 ]
