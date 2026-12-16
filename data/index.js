@@ -1,5 +1,50 @@
 var postsIndex = [
     {
+        "id": 1797417549,
+        "title": "Fix Windows 100% Disk Usage (SysMain, Search & StorAHCI)",
+        "slug": "fix-windows-100-percent-disk-usage-sysmain-storahci",
+        "language": "Windows",
+        "code": "100_DISK_USAGE",
+        "date": "2026-12-16",
+        "path": "data/posts/2026-12/fix-windows-100-percent-disk-usage-sysmain-storahci.js",
+        "tags": [
+            "Windows",
+            "PowerShell",
+            "CMD",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797417550,
+        "title": "Fix \"File or Directory is Corrupted and Unreadable\" USB",
+        "slug": "fix-file-or-directory-is-corrupted-and-unreadable-chkdsk",
+        "language": "CMD",
+        "code": "0x80070570",
+        "date": "2026-12-16",
+        "path": "data/posts/2026-12/fix-file-or-directory-is-corrupted-and-unreadable-chkdsk.js",
+        "tags": [
+            "Windows",
+            "CMD",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797417551,
+        "title": "RitOnchain/awesome-free-ai-apis: Free AI API Directory",
+        "slug": "awesome-free-ai-apis-repository-breakdown",
+        "language": "Python",
+        "code": "Trend",
+        "date": "2026-12-16",
+        "path": "data/posts/2026-12/awesome-free-ai-apis-repository-breakdown.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Python"
+        ]
+    },
+    {
         "id": 1797356534,
         "title": "Fix MySQL Port 3306 in Use and Access Denied Root on Windows",
         "slug": "fix-mysql-mariadb-port-3306-in-use-access-denied-windows",
