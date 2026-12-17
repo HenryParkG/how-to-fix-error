@@ -97,5 +97,7 @@
   "Windows 100% disk usage in Task Manager (SysMain, Windows Search & StorAHCI fix)",
   "Repair external hard drive or USB \"The file or directory is corrupted and unreadable\" using chkdsk /f /r",
   "Windows USB Device Manager Error Code 43 (\"Device Descriptor Request Failed\") fix",
-  "macOS \"System Data\" storage ballooning (Time Machine local snapshots & cache cleanup)"
+  "macOS \"System Data\" storage ballooning (Time Machine local snapshots & cache cleanup)",
+  "Linux \"Too many open files\" error (ulimit -n & /etc/security/limits.conf tuning)",
+  "Windows Ethernet \"Unidentified network\" or \"Ethernet doesn't have a valid IP configuration\" (169.254 APIPA fix)"
 ]

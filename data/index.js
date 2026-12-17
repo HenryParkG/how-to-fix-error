@@ -1,5 +1,49 @@
 var postsIndex = [
     {
+        "id": 1797509210,
+        "title": "Fix Linux Too Many Open Files Error with ulimit and limits.conf",
+        "slug": "fix-linux-too-many-open-files-ulimit-limits-conf",
+        "language": "Linux",
+        "code": "EMFILE",
+        "date": "2026-12-17",
+        "path": "data/posts/2026-12/fix-linux-too-many-open-files-ulimit-limits-conf.js",
+        "tags": [
+            "Linux",
+            "Docker",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797509211,
+        "title": "Fix Windows Ethernet Unidentified Network and 169.254 APIPA",
+        "slug": "fix-windows-ethernet-unidentified-network-apipa-169-254",
+        "language": "Windows",
+        "code": "APIPA_169_254",
+        "date": "2026-12-17",
+        "path": "data/posts/2026-12/fix-windows-ethernet-unidentified-network-apipa-169-254.js",
+        "tags": [
+            "Windows",
+            "Network",
+            "PowerShell",
+            "CMD",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797509212,
+        "title": "ACE Music V1 Flash: Local Real-Time Text-to-Song Generation",
+        "slug": "ace-music-v1-flash-local-realtime-text-to-song",
+        "language": "Python",
+        "code": "Trend",
+        "date": "2026-12-17",
+        "path": "data/posts/2026-12/ace-music-v1-flash-local-realtime-text-to-song.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Python"
+        ]
+    },
+    {
         "id": 1797479760,
         "title": "Fix USB Device Descriptor Request Failed (Code 43)",
         "slug": "fix-usb-device-descriptor-request-failed-code-43",
