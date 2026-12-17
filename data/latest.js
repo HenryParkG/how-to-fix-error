@@ -1,5 +1,48 @@
 var postsLatest = [
   {
+    "id": 1797479760,
+    "title": "Fix USB Device Descriptor Request Failed (Code 43)",
+    "slug": "fix-usb-device-descriptor-request-failed-code-43",
+    "language": "Windows",
+    "code": "CODE_43",
+    "date": "2026-12-17",
+    "path": "data/posts/2026-12/fix-usb-device-descriptor-request-failed-code-43.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797479761,
+    "title": "Fix macOS System Data Storage Ballooning and Snapshots",
+    "slug": "fix-macos-system-data-storage-ballooning-tm-snapshots",
+    "language": "macOS",
+    "code": "SYSTEM_DATA_FULL",
+    "date": "2026-12-17",
+    "path": "data/posts/2026-12/fix-macos-system-data-storage-ballooning-tm-snapshots.js",
+    "tags": [
+      "macOS",
+      "CMD",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797479762,
+    "title": "OpenSky: Open-Source AI Desktop Control with Voice & LLMs",
+    "slug": "opensky-open-source-desktop-ai-operator-alternative",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-17",
+    "path": "data/posts/2026-12/opensky-open-source-desktop-ai-operator-alternative.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1797417549,
     "title": "Fix Windows 100% Disk Usage (SysMain, Search & StorAHCI)",
     "slug": "fix-windows-100-percent-disk-usage-sysmain-storahci",
@@ -821,50 +864,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python"
-    ]
-  },
-  {
-    "id": 1796061536,
-    "title": "Fix: Microphone Not Picking Up Voice or Muted in Windows Apps",
-    "slug": "windows-microphone-not-working-fix",
-    "language": "Windows",
-    "code": "Microphone Muted",
-    "date": "2026-11-30",
-    "path": "data/posts/2026-11/windows-microphone-not-working-fix.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Gaming",
-      "Network",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796061537,
-    "title": "Fixing Linux systemd unit status=203/EXEC or Unit not found",
-    "slug": "linux-systemd-203-exec-unit-not-found",
-    "language": "Linux",
-    "code": "203/EXEC, Unit not found",
-    "date": "2026-11-30",
-    "path": "data/posts/2026-11/linux-systemd-203-exec-unit-not-found.js",
-    "tags": [
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796061538,
-    "title": "GitHub Trend: f-ck_data_brokers - Automated Data Opt-Out",
-    "slug": "github-trend-fck-data-brokers-privacy",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-11-30",
-    "path": "data/posts/2026-11/github-trend-fck-data-brokers-privacy.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "Network"
     ]
   }
 ];

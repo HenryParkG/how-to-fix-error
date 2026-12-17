@@ -1,5 +1,48 @@
 var postsIndex = [
     {
+        "id": 1797479760,
+        "title": "Fix USB Device Descriptor Request Failed (Code 43)",
+        "slug": "fix-usb-device-descriptor-request-failed-code-43",
+        "language": "Windows",
+        "code": "CODE_43",
+        "date": "2026-12-17",
+        "path": "data/posts/2026-12/fix-usb-device-descriptor-request-failed-code-43.js",
+        "tags": [
+            "Windows",
+            "Hardware",
+            "PowerShell",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797479761,
+        "title": "Fix macOS System Data Storage Ballooning and Snapshots",
+        "slug": "fix-macos-system-data-storage-ballooning-tm-snapshots",
+        "language": "macOS",
+        "code": "SYSTEM_DATA_FULL",
+        "date": "2026-12-17",
+        "path": "data/posts/2026-12/fix-macos-system-data-storage-ballooning-tm-snapshots.js",
+        "tags": [
+            "macOS",
+            "CMD",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797479762,
+        "title": "OpenSky: Open-Source AI Desktop Control with Voice & LLMs",
+        "slug": "opensky-open-source-desktop-ai-operator-alternative",
+        "language": "Python",
+        "code": "Trend",
+        "date": "2026-12-17",
+        "path": "data/posts/2026-12/opensky-open-source-desktop-ai-operator-alternative.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Python"
+        ]
+    },
+    {
         "id": 1797417549,
         "title": "Fix Windows 100% Disk Usage (SysMain, Search & StorAHCI)",
         "slug": "fix-windows-100-percent-disk-usage-sysmain-storahci",

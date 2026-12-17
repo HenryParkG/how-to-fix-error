@@ -95,5 +95,7 @@
   "MySQL/MariaDB \"Access denied for user 'root'@'localhost'\" or port 3306 already in use on Windows",
   "Windows 11/10 Touchpad and Fn hotkeys stopped working after Windows Update",
   "Windows 100% disk usage in Task Manager (SysMain, Windows Search & StorAHCI fix)",
-  "Repair external hard drive or USB \"The file or directory is corrupted and unreadable\" using chkdsk /f /r"
+  "Repair external hard drive or USB \"The file or directory is corrupted and unreadable\" using chkdsk /f /r",
+  "Windows USB Device Manager Error Code 43 (\"Device Descriptor Request Failed\") fix",
+  "macOS \"System Data\" storage ballooning (Time Machine local snapshots & cache cleanup)"
 ]
