@@ -1,5 +1,48 @@
 var postsLatest = [
   {
+    "id": 1797563832,
+    "title": "Fix Excel Waiting for Another Application OLE Action Freeze",
+    "slug": "fix-excel-waiting-for-another-application-ole-action",
+    "language": "Office",
+    "code": "OLE_ACTION_FREEZE",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/fix-excel-waiting-for-another-application-ole-action.js",
+    "tags": [
+      "Office",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797563833,
+    "title": "Fix Discord Screen Share Audio Not Working on Windows 10/11",
+    "slug": "fix-discord-screen-share-no-audio-windows",
+    "language": "Gaming",
+    "code": "AUDIO_STREAM_SILENT",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/fix-discord-screen-share-no-audio-windows.js",
+    "tags": [
+      "Gaming",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797563834,
+    "title": "Inside Blood: Safe Systems Language With Zero Unsafe",
+    "slug": "blood-safe-systems-programming-language-overview",
+    "language": "Rust",
+    "code": "Trend",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/blood-safe-systems-programming-language-overview.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Rust",
+      "Linux"
+    ]
+  },
+  {
     "id": 1797509210,
     "title": "Fix Linux Too Many Open Files Error with ulimit and limits.conf",
     "slug": "fix-linux-too-many-open-files-ulimit-limits-conf",
@@ -825,48 +868,6 @@ var postsLatest = [
       "GitHub",
       "Tech Trend",
       "AWS"
-    ]
-  },
-  {
-    "id": 1796239372,
-    "title": "Fix Steam Disk Write Error and Content File Locked",
-    "slug": "steam-disk-write-error-content-file-locked",
-    "language": "Gaming",
-    "code": "DISK_WRITE_ERROR",
-    "date": "2026-12-02",
-    "path": "data/posts/2026-12/steam-disk-write-error-content-file-locked.js",
-    "tags": [
-      "Windows",
-      "Gaming",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796239373,
-    "title": "Fix iPhone Photo Transfer Device Not Functioning Error",
-    "slug": "iphone-transfer-device-not-functioning",
-    "language": "Windows",
-    "code": "0x8007001F",
-    "date": "2026-12-02",
-    "path": "data/posts/2026-12/iphone-transfer-device-not-functioning.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796239374,
-    "title": "foxhound: Xbox Series GDK Compatibility Layer on Windows",
-    "slug": "foxhound-xbox-series-gdk-compatibility-layer-windows",
-    "language": "C++",
-    "code": "Trend",
-    "date": "2026-12-02",
-    "path": "data/posts/2026-12/foxhound-xbox-series-gdk-compatibility-layer-windows.js",
-    "tags": [
-      "Windows",
-      "Tech Trend",
-      "GitHub"
     ]
   }
 ];

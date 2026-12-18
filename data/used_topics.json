@@ -99,5 +99,7 @@
   "Windows USB Device Manager Error Code 43 (\"Device Descriptor Request Failed\") fix",
   "macOS \"System Data\" storage ballooning (Time Machine local snapshots & cache cleanup)",
   "Linux \"Too many open files\" error (ulimit -n & /etc/security/limits.conf tuning)",
-  "Windows Ethernet \"Unidentified network\" or \"Ethernet doesn't have a valid IP configuration\" (169.254 APIPA fix)"
+  "Windows Ethernet \"Unidentified network\" or \"Ethernet doesn't have a valid IP configuration\" (169.254 APIPA fix)",
+  "Excel \"Microsoft Excel is waiting for another application to complete an OLE action\" freeze fix",
+  "Discord screen share or stream has no audio on Windows 10/11 fix"
 ]
