@@ -1,5 +1,52 @@
 [
   {
+    "id": 1797594555,
+    "title": "Fix Android USB Only Charging and Not Showing MTP Storage",
+    "slug": "fix-android-usb-only-charging-no-mtp-storage",
+    "language": "Hardware",
+    "code": "MTP_NOT_DETECTED",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/fix-android-usb-only-charging-no-mtp-storage.js",
+    "tags": [
+      "Hardware",
+      "Windows",
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797594556,
+    "title": "Fix Git Error Failed to Push Some Refs Non-Fast-Forward",
+    "slug": "fix-git-error-failed-to-push-some-refs-non-fast-forward",
+    "language": "Git",
+    "code": "NON_FAST_FORWARD",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/fix-git-error-failed-to-push-some-refs-non-fast-forward.js",
+    "tags": [
+      "Git",
+      "CMD",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797594557,
+    "title": "DeskDive: Lightweight Rust Alternative to OpenAI Skydive",
+    "slug": "deskdive-rust-alternative-openai-skydive-mcp",
+    "language": "Rust",
+    "code": "Trend",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/deskdive-rust-alternative-openai-skydive-mcp.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Rust",
+      "Linux",
+      "Windows",
+      "macOS"
+    ]
+  },
+  {
     "id": 1797563832,
     "title": "Fix Excel Waiting for Another Application OLE Action Freeze",
     "slug": "fix-excel-waiting-for-another-application-ole-action",

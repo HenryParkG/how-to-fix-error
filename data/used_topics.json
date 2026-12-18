@@ -101,5 +101,7 @@
   "Linux \"Too many open files\" error (ulimit -n & /etc/security/limits.conf tuning)",
   "Windows Ethernet \"Unidentified network\" or \"Ethernet doesn't have a valid IP configuration\" (169.254 APIPA fix)",
   "Excel \"Microsoft Excel is waiting for another application to complete an OLE action\" freeze fix",
-  "Discord screen share or stream has no audio on Windows 10/11 fix"
+  "Discord screen share or stream has no audio on Windows 10/11 fix",
+  "Android phone connected via USB charges only and does not show MTP file transfer",
+  "Git \"error: failed to push some refs\" non-fast-forward pull rebase fix"
 ]

@@ -1,5 +1,52 @@
 var postsLatest = [
   {
+    "id": 1797594555,
+    "title": "Fix Android USB Only Charging and Not Showing MTP Storage",
+    "slug": "fix-android-usb-only-charging-no-mtp-storage",
+    "language": "Hardware",
+    "code": "MTP_NOT_DETECTED",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/fix-android-usb-only-charging-no-mtp-storage.js",
+    "tags": [
+      "Hardware",
+      "Windows",
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797594556,
+    "title": "Fix Git Error Failed to Push Some Refs Non-Fast-Forward",
+    "slug": "fix-git-error-failed-to-push-some-refs-non-fast-forward",
+    "language": "Git",
+    "code": "NON_FAST_FORWARD",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/fix-git-error-failed-to-push-some-refs-non-fast-forward.js",
+    "tags": [
+      "Git",
+      "CMD",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797594557,
+    "title": "DeskDive: Lightweight Rust Alternative to OpenAI Skydive",
+    "slug": "deskdive-rust-alternative-openai-skydive-mcp",
+    "language": "Rust",
+    "code": "Trend",
+    "date": "2026-12-18",
+    "path": "data/posts/2026-12/deskdive-rust-alternative-openai-skydive-mcp.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Rust",
+      "Linux",
+      "Windows",
+      "macOS"
+    ]
+  },
+  {
     "id": 1797563832,
     "title": "Fix Excel Waiting for Another Application OLE Action Freeze",
     "slug": "fix-excel-waiting-for-another-application-ole-action",
@@ -821,53 +868,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Windows"
-    ]
-  },
-  {
-    "id": 1796338813,
-    "title": "Fix Git Permission Denied Publickey SSH Error",
-    "slug": "git-permission-denied-publickey-ssh-error",
-    "language": "Git",
-    "code": "Permission denied (publickey)",
-    "date": "2026-12-03",
-    "path": "data/posts/2026-12/git-permission-denied-publickey-ssh-error.js",
-    "tags": [
-      "Git",
-      "Windows",
-      "macOS",
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796338814,
-    "title": "Fix Browser CORS Policy Fetch Blocked Error",
-    "slug": "fix-browser-cors-policy-fetch-blocked-error",
-    "language": "Browser",
-    "code": "Access-Control-Allow-Origin",
-    "date": "2026-12-03",
-    "path": "data/posts/2026-12/fix-browser-cors-policy-fetch-blocked-error.js",
-    "tags": [
-      "Browser",
-      "Node.js",
-      "React",
-      "TypeScript",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796338815,
-    "title": "Analyze wrong-nebula/forma: Pure-Rust Headless Blender",
-    "slug": "analyze-forma-pure-rust-headless-blender-ai-agents",
-    "language": "Rust",
-    "code": "Trend",
-    "date": "2026-12-03",
-    "path": "data/posts/2026-12/analyze-forma-pure-rust-headless-blender-ai-agents.js",
-    "tags": [
-      "Rust",
-      "GitHub",
-      "Tech Trend",
-      "AWS"
     ]
   }
 ];
