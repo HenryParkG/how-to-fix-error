@@ -1,5 +1,51 @@
 var postsLatest = [
   {
+    "id": 1797678901,
+    "title": "Fix MySQL 8 caching_sha2_password Authentication Error",
+    "slug": "mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password",
+    "language": "SQL",
+    "code": "ER_NOT_SUPPORTED_AUTH_MODE",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password.js",
+    "tags": [
+      "SQL",
+      "Node.js",
+      "Docker",
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797678902,
+    "title": "Fix Mouse Double-Clicking or Cursor Stuttering in Windows",
+    "slug": "fix-mouse-double-clicking-cursor-freezing-stuttering-windows",
+    "language": "Windows",
+    "code": "INPUT_STUTTER",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/fix-mouse-double-clicking-cursor-freezing-stuttering-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797678903,
+    "title": "jonathanmuller/NoModem: LTE Stack and SoftSIM on ESP32-S3",
+    "slug": "jonathanmuller-nomodem-esp32-s3-software-lte-stack",
+    "language": "Rust",
+    "code": "Trend",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/jonathanmuller-nomodem-esp32-s3-software-lte-stack.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Hardware",
+      "Network"
+    ]
+  },
+  {
     "id": 1797649810,
     "title": "Fix PyTorch CUDA Out of Memory Allocation Errors",
     "slug": "fix-pytorch-cuda-out-of-memory",
@@ -825,51 +871,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python"
-    ]
-  },
-  {
-    "id": 1796447773,
-    "title": "Fix Windows Update Errors 0x80070005 and 0x80070002",
-    "slug": "fix-windows-update-error-0x80070005-0x80070002",
-    "language": "Windows",
-    "code": "0x80070005",
-    "date": "2026-12-05",
-    "path": "data/posts/2026-12/fix-windows-update-error-0x80070005-0x80070002.js",
-    "tags": [
-      "Windows",
-      "PowerShell",
-      "CMD",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796447774,
-    "title": "Fix Broken Korean and UTF-8 Text in CMD and PowerShell",
-    "slug": "fix-broken-korean-utf8-cmd-powershell",
-    "language": "PowerShell",
-    "code": "CHCP_UTF8",
-    "date": "2026-12-05",
-    "path": "data/posts/2026-12/fix-broken-korean-utf8-cmd-powershell.js",
-    "tags": [
-      "Windows",
-      "PowerShell",
-      "CMD",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796447775,
-    "title": "Lyra: Training a 326M LLM from Scratch on an RTX 3060 Ti",
-    "slug": "lyra-326m-transformer-rtx-3060-ti",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-05",
-    "path": "data/posts/2026-12/lyra-326m-transformer-rtx-3060-ti.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "Hardware"
     ]
   }
 ];

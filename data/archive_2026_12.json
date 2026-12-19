@@ -1,5 +1,51 @@
 [
   {
+    "id": 1797678901,
+    "title": "Fix MySQL 8 caching_sha2_password Authentication Error",
+    "slug": "mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password",
+    "language": "SQL",
+    "code": "ER_NOT_SUPPORTED_AUTH_MODE",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password.js",
+    "tags": [
+      "SQL",
+      "Node.js",
+      "Docker",
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797678902,
+    "title": "Fix Mouse Double-Clicking or Cursor Stuttering in Windows",
+    "slug": "fix-mouse-double-clicking-cursor-freezing-stuttering-windows",
+    "language": "Windows",
+    "code": "INPUT_STUTTER",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/fix-mouse-double-clicking-cursor-freezing-stuttering-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797678903,
+    "title": "jonathanmuller/NoModem: LTE Stack and SoftSIM on ESP32-S3",
+    "slug": "jonathanmuller-nomodem-esp32-s3-software-lte-stack",
+    "language": "Rust",
+    "code": "Trend",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/jonathanmuller-nomodem-esp32-s3-software-lte-stack.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Hardware",
+      "Network"
+    ]
+  },
+  {
     "id": 1797649810,
     "title": "Fix PyTorch CUDA Out of Memory Allocation Errors",
     "slug": "fix-pytorch-cuda-out-of-memory",
