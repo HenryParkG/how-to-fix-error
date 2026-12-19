@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1797649810,
+    "title": "Fix PyTorch CUDA Out of Memory Allocation Errors",
+    "slug": "fix-pytorch-cuda-out-of-memory",
+    "language": "Python",
+    "code": "CUDA_OOM",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/fix-pytorch-cuda-out-of-memory.js",
+    "tags": [
+      "Python",
+      "Linux",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797649811,
+    "title": "Fix React useState Mutation Not Triggering Re-render",
+    "slug": "fix-react-state-mutation-re-render",
+    "language": "React",
+    "code": "STATE_NO_RERENDER",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/fix-react-state-mutation-re-render.js",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797649812,
+    "title": "Anthropic Rattle: Agentic Testing & Orchestration Tool",
+    "slug": "anthropic-rattle-agentic-developer-tool",
+    "language": "TypeScript",
+    "code": "Trend",
+    "date": "2026-12-19",
+    "path": "data/posts/2026-12/anthropic-rattle-agentic-developer-tool.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "TypeScript",
+      "Node.js"
+    ]
+  },
+  {
     "id": 1797594555,
     "title": "Fix Android USB Only Charging and Not Showing MTP Storage",
     "slug": "fix-android-usb-only-charging-no-mtp-storage",
@@ -826,48 +870,6 @@ var postsLatest = [
       "GitHub",
       "Python",
       "Hardware"
-    ]
-  },
-  {
-    "id": 1796386069,
-    "title": "Fix Docker exec format error Running ARM64 on x86_64",
-    "slug": "docker-exec-format-error-arm64-x86-platform",
-    "language": "Docker",
-    "code": "EXEC_FORMAT_ERROR",
-    "date": "2026-12-04",
-    "path": "data/posts/2026-12/docker-exec-format-error-arm64-x86-platform.js",
-    "tags": [
-      "Docker",
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796386070,
-    "title": "Fix Mechanical Keyboard Double Typing Chatter on Windows",
-    "slug": "fix-keyboard-double-typing-chatter-windows",
-    "language": "Windows",
-    "code": "KEY_CHATTER",
-    "date": "2026-12-04",
-    "path": "data/posts/2026-12/fix-keyboard-double-typing-chatter-windows.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796386071,
-    "title": "WSM: Run macOS Applications on Windows Desktop",
-    "slug": "wsm-run-macos-apps-on-windows-desktop",
-    "language": "Windows",
-    "code": "Trend",
-    "date": "2026-12-04",
-    "path": "data/posts/2026-12/wsm-run-macos-apps-on-windows-desktop.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Windows"
     ]
   }
 ];

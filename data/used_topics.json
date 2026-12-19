@@ -103,5 +103,7 @@
   "Excel \"Microsoft Excel is waiting for another application to complete an OLE action\" freeze fix",
   "Discord screen share or stream has no audio on Windows 10/11 fix",
   "Android phone connected via USB charges only and does not show MTP file transfer",
-  "Git \"error: failed to push some refs\" non-fast-forward pull rebase fix"
+  "Git \"error: failed to push some refs\" non-fast-forward pull rebase fix",
+  "PyTorch \"CUDA out of memory. Tried to allocate...\" batch size, AMP & empty_cache fixes",
+  "React useState direct array or object mutation failing to trigger component re-render"
 ]

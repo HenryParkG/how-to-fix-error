@@ -1,5 +1,49 @@
 var postsIndex = [
     {
+        "id": 1797649810,
+        "title": "Fix PyTorch CUDA Out of Memory Allocation Errors",
+        "slug": "fix-pytorch-cuda-out-of-memory",
+        "language": "Python",
+        "code": "CUDA_OOM",
+        "date": "2026-12-19",
+        "path": "data/posts/2026-12/fix-pytorch-cuda-out-of-memory.js",
+        "tags": [
+            "Python",
+            "Linux",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797649811,
+        "title": "Fix React useState Mutation Not Triggering Re-render",
+        "slug": "fix-react-state-mutation-re-render",
+        "language": "React",
+        "code": "STATE_NO_RERENDER",
+        "date": "2026-12-19",
+        "path": "data/posts/2026-12/fix-react-state-mutation-re-render.js",
+        "tags": [
+            "React",
+            "TypeScript",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797649812,
+        "title": "Anthropic Rattle: Agentic Testing & Orchestration Tool",
+        "slug": "anthropic-rattle-agentic-developer-tool",
+        "language": "TypeScript",
+        "code": "Trend",
+        "date": "2026-12-19",
+        "path": "data/posts/2026-12/anthropic-rattle-agentic-developer-tool.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "TypeScript",
+            "Node.js"
+        ]
+    },
+    {
         "id": 1797594555,
         "title": "Fix Android USB Only Charging and Not Showing MTP Storage",
         "slug": "fix-android-usb-only-charging-no-mtp-storage",
