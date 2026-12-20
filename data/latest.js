@@ -1,5 +1,48 @@
 var postsLatest = [
   {
+    "id": 1797779091,
+    "title": "Fix Unknown USB Device (Port Reset Failed) on Windows",
+    "slug": "fix-unknown-usb-device-port-reset-failed-windows",
+    "language": "Windows",
+    "code": "PORT_RESET_FAILED",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/fix-unknown-usb-device-port-reset-failed-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797779092,
+    "title": "Fix Mac Spotlight mds_stores High CPU and Battery Drain",
+    "slug": "fix-mac-spotlight-mds-stores-high-cpu",
+    "language": "macOS",
+    "code": "MDS_STORES_HIGH_CPU",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/fix-mac-spotlight-mds-stores-high-cpu.js",
+    "tags": [
+      "macOS",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797779093,
+    "title": "MITNC: The MIT License That Bans Anthropic Claude",
+    "slug": "mitnc-mit-license-no-claude-anthropic",
+    "language": "Git",
+    "code": "Trend",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/mitnc-mit-license-no-claude-anthropic.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Git"
+    ]
+  },
+  {
     "id": 1797735621,
     "title": "Fix High RAM and Non-Paged Pool Leak in Windows",
     "slug": "fix-windows-high-ram-non-paged-pool-leak",
@@ -832,48 +875,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python"
-    ]
-  },
-  {
-    "id": 1796532879,
-    "title": "Fix Linux Permission Denied with chmod and chown",
-    "slug": "fix-linux-permission-denied-chmod-chown",
-    "language": "Linux",
-    "code": "EACCES",
-    "date": "2026-12-06",
-    "path": "data/posts/2026-12/fix-linux-permission-denied-chmod-chown.js",
-    "tags": [
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796532880,
-    "title": "Fix Chrome ERR_TOO_MANY_REDIRECTS Loop Error",
-    "slug": "fix-chrome-err-too-many-redirects",
-    "language": "Browser",
-    "code": "ERR_TOO_MANY_REDIRECTS",
-    "date": "2026-12-06",
-    "path": "data/posts/2026-12/fix-chrome-err-too-many-redirects.js",
-    "tags": [
-      "Browser",
-      "Network",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796532881,
-    "title": "Inside larp: Xbox Series to Windows D3D12 Layer",
-    "slug": "trending-larp-xbox-series-d3d12-translation-layer",
-    "language": "C++",
-    "code": "Trend",
-    "date": "2026-12-06",
-    "path": "data/posts/2026-12/trending-larp-xbox-series-d3d12-translation-layer.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming",
-      "Windows"
     ]
   }
 ];
