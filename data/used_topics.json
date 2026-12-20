@@ -107,5 +107,7 @@
   "PyTorch \"CUDA out of memory. Tried to allocate...\" batch size, AMP & empty_cache fixes",
   "React useState direct array or object mutation failing to trigger component re-render",
   "MySQL 8 \"Client does not support authentication protocol (caching_sha2_password)\" fix",
-  "Mouse double-clicking on single click or cursor freezing and stuttering on Windows"
+  "Mouse double-clicking on single click or cursor freezing and stuttering on Windows",
+  "High RAM or non-paged pool memory leak on Windows (Antimalware Service & ntoskrnl fix)",
+  "Schedule and cancel Windows shutdown or prevent forced restart using CMD (shutdown -s -t & shutdown -a)"
 ]

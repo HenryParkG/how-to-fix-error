@@ -1,5 +1,49 @@
 [
   {
+    "id": 1797735621,
+    "title": "Fix High RAM and Non-Paged Pool Leak in Windows",
+    "slug": "fix-windows-high-ram-non-paged-pool-leak",
+    "language": "Windows",
+    "code": "RAM_LEAK_NTOSKRNL",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/fix-windows-high-ram-non-paged-pool-leak.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797735622,
+    "title": "Schedule and Abort Windows Auto-Shutdown via CMD",
+    "slug": "schedule-and-abort-windows-shutdown-cmd",
+    "language": "CMD",
+    "code": "SCHEDULED_SHUTDOWN",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/schedule-and-abort-windows-shutdown-cmd.js",
+    "tags": [
+      "Windows",
+      "CMD",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797735623,
+    "title": "Humanoit: Open-Source 3D Character Creation Tool",
+    "slug": "humanoit-open-source-3d-character-editor",
+    "language": "Git",
+    "code": "Trend",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/humanoit-open-source-3d-character-editor.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Gaming"
+    ]
+  },
+  {
     "id": 1797678901,
     "title": "Fix MySQL 8 caching_sha2_password Authentication Error",
     "slug": "mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password",

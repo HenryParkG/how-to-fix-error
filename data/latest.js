@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1797735621,
+    "title": "Fix High RAM and Non-Paged Pool Leak in Windows",
+    "slug": "fix-windows-high-ram-non-paged-pool-leak",
+    "language": "Windows",
+    "code": "RAM_LEAK_NTOSKRNL",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/fix-windows-high-ram-non-paged-pool-leak.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797735622,
+    "title": "Schedule and Abort Windows Auto-Shutdown via CMD",
+    "slug": "schedule-and-abort-windows-shutdown-cmd",
+    "language": "CMD",
+    "code": "SCHEDULED_SHUTDOWN",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/schedule-and-abort-windows-shutdown-cmd.js",
+    "tags": [
+      "Windows",
+      "CMD",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797735623,
+    "title": "Humanoit: Open-Source 3D Character Creation Tool",
+    "slug": "humanoit-open-source-3d-character-editor",
+    "language": "Git",
+    "code": "Trend",
+    "date": "2026-12-20",
+    "path": "data/posts/2026-12/humanoit-open-source-3d-character-editor.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Gaming"
+    ]
+  },
+  {
     "id": 1797678901,
     "title": "Fix MySQL 8 caching_sha2_password Authentication Error",
     "slug": "mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password",
@@ -830,47 +874,6 @@ var postsLatest = [
       "GitHub",
       "Gaming",
       "Windows"
-    ]
-  },
-  {
-    "id": 1796482721,
-    "title": "Fix Realtek Audio Manager Missing or Front Jack Not Working",
-    "slug": "fix-realtek-audio-manager-missing-front-panel-jack",
-    "language": "Windows",
-    "code": "AUDIO_JACK_NOT_DETECTED",
-    "date": "2026-12-05",
-    "path": "data/posts/2026-12/fix-realtek-audio-manager-missing-front-panel-jack.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796482722,
-    "title": "Fix macOS Caps Lock Language Toggle Delay and Input Freeze",
-    "slug": "fix-macos-caps-lock-language-toggle-delay-freeze",
-    "language": "macOS",
-    "code": "IME_SWITCH_LAG",
-    "date": "2026-12-05",
-    "path": "data/posts/2026-12/fix-macos-caps-lock-language-toggle-delay-freeze.js",
-    "tags": [
-      "macOS",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796482723,
-    "title": "Inside uncensored-nsfw-ai-zh: Open Generative AI Directory",
-    "slug": "uncensored-nsfw-ai-zh-directory-analysis",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-05",
-    "path": "data/posts/2026-12/uncensored-nsfw-ai-zh-directory-analysis.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
     ]
   }
 ];
