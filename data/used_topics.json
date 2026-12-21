@@ -113,5 +113,7 @@
   "\"Unknown USB Device (Port Reset Failed)\" or USB 3.0 ports dropping power on Windows",
   "Mac Spotlight mds_stores or mds process consuming 100% CPU and draining battery",
   "Keep Linux background tasks alive after closing SSH session (nohup, tmux & screen)",
-  "Chrome \"STATUS_ACCESS_VIOLATION\" or \"Aw, Snap! Out of Memory\" tab crash fix"
+  "Chrome \"STATUS_ACCESS_VIOLATION\" or \"Aw, Snap! Out of Memory\" tab crash fix",
+  "Excel \"Out of memory\" or \"Not enough system resources to display completely\" in large spreadsheets",
+  "Discord microphone not transmitting voice or cutting out (Input sensitivity & Krisp fix)"
 ]

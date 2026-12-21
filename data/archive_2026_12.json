@@ -1,5 +1,48 @@
 [
   {
+    "id": 1797861021,
+    "title": "Fix Excel Out of Memory or Not Enough Resources",
+    "slug": "fix-excel-out-of-memory-system-resources",
+    "language": "Office",
+    "code": "OUT_OF_MEMORY",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/fix-excel-out-of-memory-system-resources.js",
+    "tags": [
+      "Windows",
+      "Office",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797861022,
+    "title": "Fix Discord Microphone Not Transmitting or Cutting Out",
+    "slug": "fix-discord-microphone-not-transmitting-krisp",
+    "language": "Gaming",
+    "code": "MIC_CUTTING_OUT",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/fix-discord-microphone-not-transmitting-krisp.js",
+    "tags": [
+      "Windows",
+      "Gaming",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797861023,
+    "title": "Analyze Trending GitHub Repo Bndrwe/bob 3D Modeling AI",
+    "slug": "analyze-trending-github-repo-bndrwe-bob",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/analyze-trending-github-repo-bndrwe-bob.js",
+    "tags": [
+      "Python",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1797822799,
     "title": "Keep Linux Tasks Running After Closing SSH Sessions",
     "slug": "keep-linux-tasks-running-after-closing-ssh",

@@ -1,5 +1,48 @@
 var postsLatest = [
   {
+    "id": 1797861021,
+    "title": "Fix Excel Out of Memory or Not Enough Resources",
+    "slug": "fix-excel-out-of-memory-system-resources",
+    "language": "Office",
+    "code": "OUT_OF_MEMORY",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/fix-excel-out-of-memory-system-resources.js",
+    "tags": [
+      "Windows",
+      "Office",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797861022,
+    "title": "Fix Discord Microphone Not Transmitting or Cutting Out",
+    "slug": "fix-discord-microphone-not-transmitting-krisp",
+    "language": "Gaming",
+    "code": "MIC_CUTTING_OUT",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/fix-discord-microphone-not-transmitting-krisp.js",
+    "tags": [
+      "Windows",
+      "Gaming",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797861023,
+    "title": "Analyze Trending GitHub Repo Bndrwe/bob 3D Modeling AI",
+    "slug": "analyze-trending-github-repo-bndrwe-bob",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/analyze-trending-github-repo-bndrwe-bob.js",
+    "tags": [
+      "Python",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1797822799,
     "title": "Keep Linux Tasks Running After Closing SSH Sessions",
     "slug": "keep-linux-tasks-running-after-closing-ssh",
@@ -831,47 +874,6 @@ var postsLatest = [
       "Python",
       "Tech Trend",
       "GitHub"
-    ]
-  },
-  {
-    "id": 1796622072,
-    "title": "Fix Windows Cannot Open HEIC Photos and MOV Videos",
-    "slug": "fix-windows-cannot-open-heic-mov-files",
-    "language": "Windows",
-    "code": "CODEC_MISSING",
-    "date": "2026-12-07",
-    "path": "data/posts/2026-12/fix-windows-cannot-open-heic-mov-files.js",
-    "tags": [
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796622073,
-    "title": "Git Detached HEAD State Recovery Without Losing Work",
-    "slug": "git-detached-head-state-recovery-commits",
-    "language": "Git",
-    "code": "DETACHED_HEAD",
-    "date": "2026-12-07",
-    "path": "data/posts/2026-12/git-detached-head-state-recovery-commits.js",
-    "tags": [
-      "Git",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796622074,
-    "title": "Analyze seeARMS/keystone for UniFi Protect AI Search",
-    "slug": "analyze-see-arms-keystone-unifi-protect",
-    "language": "Go",
-    "code": "Trend",
-    "date": "2026-12-07",
-    "path": "data/posts/2026-12/analyze-see-arms-keystone-unifi-protect.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Docker",
-      "Go"
     ]
   }
 ];
