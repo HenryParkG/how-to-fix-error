@@ -1,5 +1,46 @@
 var postsLatest = [
   {
+    "id": 1797822799,
+    "title": "Keep Linux Tasks Running After Closing SSH Sessions",
+    "slug": "keep-linux-tasks-running-after-closing-ssh",
+    "language": "Linux",
+    "code": "SIGHUP",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/keep-linux-tasks-running-after-closing-ssh.js",
+    "tags": [
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797822800,
+    "title": "Fix Chrome STATUS_ACCESS_VIOLATION & Out of Memory Crashes",
+    "slug": "fix-chrome-status-access-violation-out-of-memory",
+    "language": "Browser",
+    "code": "STATUS_ACCESS_VIOLATION",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/fix-chrome-status-access-violation-out-of-memory.js",
+    "tags": [
+      "Browser",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1797822801,
+    "title": "Lossless Scaling 2026: Modern Image & Video Upscaling",
+    "slug": "lossless-scaling-2026-upscaling-guide",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-21",
+    "path": "data/posts/2026-12/lossless-scaling-2026-upscaling-guide.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1797779091,
     "title": "Fix Unknown USB Device (Port Reset Failed) on Windows",
     "slug": "fix-unknown-usb-device-port-reset-failed-windows",
@@ -831,50 +872,6 @@ var postsLatest = [
       "GitHub",
       "Docker",
       "Go"
-    ]
-  },
-  {
-    "id": 1796568964,
-    "title": "Fix Excel Circular References Warning and Locate Errors",
-    "slug": "fix-excel-circular-references-warning",
-    "language": "Office",
-    "code": "CIRCULAR_REF",
-    "date": "2026-12-06",
-    "path": "data/posts/2026-12/fix-excel-circular-references-warning.js",
-    "tags": [
-      "Office",
-      "Windows",
-      "macOS",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796568965,
-    "title": "Fix Steam Missing File Privileges and 0 MB/s Download",
-    "slug": "steam-missing-file-privileges-download-0-mbs",
-    "language": "Gaming",
-    "code": "MISSING_PRIVILEGES",
-    "date": "2026-12-06",
-    "path": "data/posts/2026-12/steam-missing-file-privileges-download-0-mbs.js",
-    "tags": [
-      "Gaming",
-      "Windows",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796568966,
-    "title": "Exploring MCPFS: OpenAI's MCP Filesystem Server",
-    "slug": "openai-mcpfs-mcp-filesystem-tools-guide",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-06",
-    "path": "data/posts/2026-12/openai-mcpfs-mcp-filesystem-tools-guide.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
     ]
   }
 ];

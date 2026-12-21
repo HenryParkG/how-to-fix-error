@@ -111,5 +111,7 @@
   "High RAM or non-paged pool memory leak on Windows (Antimalware Service & ntoskrnl fix)",
   "Schedule and cancel Windows shutdown or prevent forced restart using CMD (shutdown -s -t & shutdown -a)",
   "\"Unknown USB Device (Port Reset Failed)\" or USB 3.0 ports dropping power on Windows",
-  "Mac Spotlight mds_stores or mds process consuming 100% CPU and draining battery"
+  "Mac Spotlight mds_stores or mds process consuming 100% CPU and draining battery",
+  "Keep Linux background tasks alive after closing SSH session (nohup, tmux & screen)",
+  "Chrome \"STATUS_ACCESS_VIOLATION\" or \"Aw, Snap! Out of Memory\" tab crash fix"
 ]
