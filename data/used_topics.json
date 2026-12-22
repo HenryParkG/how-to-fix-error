@@ -115,5 +115,7 @@
   "Keep Linux background tasks alive after closing SSH session (nohup, tmux & screen)",
   "Chrome \"STATUS_ACCESS_VIOLATION\" or \"Aw, Snap! Out of Memory\" tab crash fix",
   "Excel \"Out of memory\" or \"Not enough system resources to display completely\" in large spreadsheets",
-  "Discord microphone not transmitting voice or cutting out (Input sensitivity & Krisp fix)"
+  "Discord microphone not transmitting voice or cutting out (Input sensitivity & Krisp fix)",
+  "KakaoTalk PC high CPU usage, image upload failure, or login network error on Windows",
+  "Git \"Filename too long\" error on Windows (git config --system core.longpaths true)"
 ]

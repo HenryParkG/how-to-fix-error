@@ -1,5 +1,49 @@
 var postsIndex = [
     {
+        "id": 1797915243,
+        "title": "Fix KakaoTalk PC High CPU and Login Network Errors",
+        "slug": "fix-kakaotalk-pc-high-cpu-login-error",
+        "language": "Windows",
+        "code": "KAKAO_NET_ERR",
+        "date": "2026-12-22",
+        "path": "data/posts/2026-12/fix-kakaotalk-pc-high-cpu-login-error.js",
+        "tags": [
+            "Windows",
+            "Network",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797915244,
+        "title": "Fix Git Filename Too Long Error on Windows",
+        "slug": "fix-git-filename-too-long-windows",
+        "language": "Git",
+        "code": "ENAMETOOLONG",
+        "date": "2026-12-22",
+        "path": "data/posts/2026-12/fix-git-filename-too-long-windows.js",
+        "tags": [
+            "Git",
+            "Windows",
+            "CMD",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797915245,
+        "title": "OPPO Pad Mini macOS Release: Native macOS on Tablet",
+        "slug": "oppo-pad-mini-macos-release-trending",
+        "language": "Hardware",
+        "code": "Trend",
+        "date": "2026-12-22",
+        "path": "data/posts/2026-12/oppo-pad-mini-macos-release-trending.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Hardware",
+            "macOS"
+        ]
+    },
+    {
         "id": 1797861021,
         "title": "Fix Excel Out of Memory or Not Enough Resources",
         "slug": "fix-excel-out-of-memory-system-resources",
