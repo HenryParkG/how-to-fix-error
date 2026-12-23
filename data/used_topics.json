@@ -119,5 +119,7 @@
   "KakaoTalk PC high CPU usage, image upload failure, or login network error on Windows",
   "Git \"Filename too long\" error on Windows (git config --system core.longpaths true)",
   "PyTorch \"torch.cuda.is_available()\" returns False despite having an NVIDIA GPU",
-  "Next.js \"Error: Functions cannot be passed directly to Client Components\" ('use client' boundary)"
+  "Next.js \"Error: Functions cannot be passed directly to Client Components\" ('use client' boundary)",
+  "MySQL \"Too many connections (Error 1040)\" diagnosing connection leaks and max_connections",
+  "Mouse scroll wheel scrolling backwards or jumping erratically on Windows 10/11"
 ]

@@ -1,5 +1,49 @@
 [
   {
+    "id": 1798030454,
+    "title": "Fix MySQL Too many connections Error 1040",
+    "slug": "mysql-too-many-connections-error-1040",
+    "language": "SQL",
+    "code": "1040",
+    "date": "2026-12-23",
+    "path": "data/posts/2026-12/mysql-too-many-connections-error-1040.js",
+    "tags": [
+      "SQL",
+      "Linux",
+      "Docker",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798030455,
+    "title": "Fix Mouse Scroll Wheel Scrolling Backwards Windows",
+    "slug": "mouse-scroll-wheel-scrolling-backwards-windows",
+    "language": "Hardware",
+    "code": "SCROLL_JUMP",
+    "date": "2026-12-23",
+    "path": "data/posts/2026-12/mouse-scroll-wheel-scrolling-backwards-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798030456,
+    "title": "Anime AI Image and Video Generator Trend Analysis",
+    "slug": "anime-ai-image-video-generator-trend-analysis",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-23",
+    "path": "data/posts/2026-12/anime-ai-image-video-generator-trend-analysis.js",
+    "tags": [
+      "Python",
+      "Docker",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1797999160,
     "title": "Fix PyTorch torch.cuda.is_available() Returns False",
     "slug": "pytorch-cuda-is-available-false",
