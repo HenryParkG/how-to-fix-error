@@ -117,5 +117,7 @@
   "Excel \"Out of memory\" or \"Not enough system resources to display completely\" in large spreadsheets",
   "Discord microphone not transmitting voice or cutting out (Input sensitivity & Krisp fix)",
   "KakaoTalk PC high CPU usage, image upload failure, or login network error on Windows",
-  "Git \"Filename too long\" error on Windows (git config --system core.longpaths true)"
+  "Git \"Filename too long\" error on Windows (git config --system core.longpaths true)",
+  "PyTorch \"torch.cuda.is_available()\" returns False despite having an NVIDIA GPU",
+  "Next.js \"Error: Functions cannot be passed directly to Client Components\" ('use client' boundary)"
 ]

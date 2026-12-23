@@ -1,5 +1,52 @@
 var postsIndex = [
     {
+        "id": 1797999160,
+        "title": "Fix PyTorch torch.cuda.is_available() Returns False",
+        "slug": "pytorch-cuda-is-available-false",
+        "language": "Python",
+        "code": "CUDA_UNAVAILABLE",
+        "date": "2026-12-23",
+        "path": "data/posts/2026-12/pytorch-cuda-is-available-false.js",
+        "tags": [
+            "Python",
+            "Linux",
+            "Windows",
+            "Docker",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797999161,
+        "title": "Fix Next.js Functions Passed to Client Components",
+        "slug": "nextjs-functions-cannot-be-passed-to-client-components",
+        "language": "Next.js",
+        "code": "ERR_FUNC_CLIENT_COMP",
+        "date": "2026-12-23",
+        "path": "data/posts/2026-12/nextjs-functions-cannot-be-passed-to-client-components.js",
+        "tags": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1797999162,
+        "title": "Analyze GitHub Trend: 21ar/open-ui",
+        "slug": "analyze-github-trend-21ar-open-ui",
+        "language": "TypeScript",
+        "code": "Trend",
+        "date": "2026-12-23",
+        "path": "data/posts/2026-12/analyze-github-trend-21ar-open-ui.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "React",
+            "CSS",
+            "TypeScript"
+        ]
+    },
+    {
         "id": 1797915243,
         "title": "Fix KakaoTalk PC High CPU and Login Network Errors",
         "slug": "fix-kakaotalk-pc-high-cpu-login-error",
