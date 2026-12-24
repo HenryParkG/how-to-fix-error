@@ -121,5 +121,7 @@
   "PyTorch \"torch.cuda.is_available()\" returns False despite having an NVIDIA GPU",
   "Next.js \"Error: Functions cannot be passed directly to Client Components\" ('use client' boundary)",
   "MySQL \"Too many connections (Error 1040)\" diagnosing connection leaks and max_connections",
-  "Mouse scroll wheel scrolling backwards or jumping erratically on Windows 10/11"
+  "Mouse scroll wheel scrolling backwards or jumping erratically on Windows 10/11",
+  "Windows \"We can't sign into your account\" temporary user profile error fix",
+  "Force delete undeletable files or \"Could not find this item\" folders in Windows CMD (rd /s /q \\\\?\\path)"
 ]

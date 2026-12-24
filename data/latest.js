@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1798085791,
+    "title": "Fix \"We can't sign into your account\" Windows Error",
+    "slug": "fix-we-cant-sign-into-your-account-temporary-profile",
+    "language": "Windows",
+    "code": "TEMP_PROFILE",
+    "date": "2026-12-24",
+    "path": "data/posts/2026-12/fix-we-cant-sign-into-your-account-temporary-profile.js",
+    "tags": [
+      "Windows",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798085792,
+    "title": "Force Delete Undeletable Files with Extended Paths in CMD",
+    "slug": "force-delete-undeletable-files-extended-paths-cmd",
+    "language": "CMD",
+    "code": "ERROR_FILE_NOT_FOUND",
+    "date": "2026-12-24",
+    "path": "data/posts/2026-12/force-delete-undeletable-files-extended-paths-cmd.js",
+    "tags": [
+      "Windows",
+      "CMD",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798085793,
+    "title": "Inside 3uFPSync: Standalone FairPlay Credential Sync",
+    "slug": "3ufpsync-fairplay-credentials-delisted-apps",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-24",
+    "path": "data/posts/2026-12/3ufpsync-fairplay-credentials-delisted-apps.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1798030454,
     "title": "Fix MySQL Too many connections Error 1040",
     "slug": "mysql-too-many-connections-error-1040",
@@ -831,48 +873,6 @@ var postsLatest = [
     "code": "Trend",
     "date": "2026-12-11",
     "path": "data/posts/2026-12/all-uncensored-ai-local-ollama-automation.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
-    ]
-  },
-  {
-    "id": 1796904296,
-    "title": "Fix Audio Crackling and DPC Latency on Windows 11/10",
-    "slug": "fix-audio-crackling-dpc-latency-windows",
-    "language": "Windows",
-    "code": "DPC_LATENCY_SPIKE",
-    "date": "2026-12-10",
-    "path": "data/posts/2026-12/fix-audio-crackling-dpc-latency-windows.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796904297,
-    "title": "Fix macOS External Drive Read-Only NTFS Error",
-    "slug": "fix-macos-external-drive-read-only-ntfs",
-    "language": "macOS",
-    "code": "NTFS_READ_ONLY",
-    "date": "2026-12-10",
-    "path": "data/posts/2026-12/fix-macos-external-drive-read-only-ntfs.js",
-    "tags": [
-      "macOS",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796904298,
-    "title": "Analyze GitHub Trend: tiann/iDroid (Open iOS App)",
-    "slug": "analyze-github-trending-tian-idroid",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-10",
-    "path": "data/posts/2026-12/analyze-github-trending-tian-idroid.js",
     "tags": [
       "Tech Trend",
       "GitHub",
