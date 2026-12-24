@@ -123,5 +123,7 @@
   "MySQL \"Too many connections (Error 1040)\" diagnosing connection leaks and max_connections",
   "Mouse scroll wheel scrolling backwards or jumping erratically on Windows 10/11",
   "Windows \"We can't sign into your account\" temporary user profile error fix",
-  "Force delete undeletable files or \"Could not find this item\" folders in Windows CMD (rd /s /q \\\\?\\path)"
+  "Force delete undeletable files or \"Could not find this item\" folders in Windows CMD (rd /s /q \\\\?\\path)",
+  "External HDD or SSD showing as RAW filesystem or prompting \"You need to format the disk\"",
+  "macOS Terminal: identify and terminate busy TCP port listener via lsof -i and kill -9"
 ]

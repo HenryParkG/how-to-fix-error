@@ -1,5 +1,50 @@
 var postsIndex = [
     {
+        "id": 1798117274,
+        "title": "Fix External Drive Showing RAW or Format Disk Prompt",
+        "slug": "fix-external-drive-raw-filesystem-format-disk",
+        "language": "Windows",
+        "code": "RAW_FILESYSTEM",
+        "date": "2026-12-24",
+        "path": "data/posts/2026-12/fix-external-drive-raw-filesystem-format-disk.js",
+        "tags": [
+            "Windows",
+            "Hardware",
+            "CMD",
+            "PowerShell",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798117275,
+        "title": "Kill Busy TCP Port Listener on macOS Using lsof and kill",
+        "slug": "macos-kill-busy-tcp-port-lsof-kill-9",
+        "language": "macOS",
+        "code": "EADDRINUSE",
+        "date": "2026-12-24",
+        "path": "data/posts/2026-12/macos-kill-busy-tcp-port-lsof-kill-9.js",
+        "tags": [
+            "macOS",
+            "Network",
+            "Node.js",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798117276,
+        "title": "Inside ZDTaichu5.1-4B: Multimodal Embodied AI",
+        "slug": "zdtaichu-5-1-4b-embodied-multimodal-ai",
+        "language": "Python",
+        "code": "Trend",
+        "date": "2026-12-24",
+        "path": "data/posts/2026-12/zdtaichu-5-1-4b-embodied-multimodal-ai.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Python"
+        ]
+    },
+    {
         "id": 1798085791,
         "title": "Fix \"We can't sign into your account\" Windows Error",
         "slug": "fix-we-cant-sign-into-your-account-temporary-profile",

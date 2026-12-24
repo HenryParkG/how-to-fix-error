@@ -1,5 +1,50 @@
 var postsLatest = [
   {
+    "id": 1798117274,
+    "title": "Fix External Drive Showing RAW or Format Disk Prompt",
+    "slug": "fix-external-drive-raw-filesystem-format-disk",
+    "language": "Windows",
+    "code": "RAW_FILESYSTEM",
+    "date": "2026-12-24",
+    "path": "data/posts/2026-12/fix-external-drive-raw-filesystem-format-disk.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "CMD",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798117275,
+    "title": "Kill Busy TCP Port Listener on macOS Using lsof and kill",
+    "slug": "macos-kill-busy-tcp-port-lsof-kill-9",
+    "language": "macOS",
+    "code": "EADDRINUSE",
+    "date": "2026-12-24",
+    "path": "data/posts/2026-12/macos-kill-busy-tcp-port-lsof-kill-9.js",
+    "tags": [
+      "macOS",
+      "Network",
+      "Node.js",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798117276,
+    "title": "Inside ZDTaichu5.1-4B: Multimodal Embodied AI",
+    "slug": "zdtaichu-5-1-4b-embodied-multimodal-ai",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-24",
+    "path": "data/posts/2026-12/zdtaichu-5-1-4b-embodied-multimodal-ai.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1798085791,
     "title": "Fix \"We can't sign into your account\" Windows Error",
     "slug": "fix-we-cant-sign-into-your-account-temporary-profile",
@@ -836,47 +881,6 @@ var postsLatest = [
       "GitHub",
       "Gaming",
       "Windows"
-    ]
-  },
-  {
-    "id": 1796993530,
-    "title": "Fix Ubuntu apt NO_PUBKEY and Expired GPG Errors",
-    "slug": "fix-ubuntu-apt-no-pubkey-expired-gpg-error",
-    "language": "Linux",
-    "code": "NO_PUBKEY",
-    "date": "2026-12-11",
-    "path": "data/posts/2026-12/fix-ubuntu-apt-no-pubkey-expired-gpg-error.js",
-    "tags": [
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796993531,
-    "title": "Fix Browser ERR_CACHE_MISS and 400 Cookie Too Large",
-    "slug": "fix-browser-err-cache-miss-and-400-cookie-too-large",
-    "language": "Browser",
-    "code": "ERR_CACHE_MISS",
-    "date": "2026-12-11",
-    "path": "data/posts/2026-12/fix-browser-err-cache-miss-and-400-cookie-too-large.js",
-    "tags": [
-      "Browser",
-      "Network",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1796993532,
-    "title": "51bodila/all-uncensored-ai: One-Command Local AI Setup",
-    "slug": "all-uncensored-ai-local-ollama-automation",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-11",
-    "path": "data/posts/2026-12/all-uncensored-ai-local-ollama-automation.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
     ]
   }
 ];
