@@ -127,5 +127,7 @@
   "External HDD or SSD showing as RAW filesystem or prompting \"You need to format the disk\"",
   "macOS Terminal: identify and terminate busy TCP port listener via lsof -i and kill -9",
   "Ubuntu \"E: Unable to locate package\" or unmet dependencies (apt --fix-broken install)",
-  "Browser \"NET::ERR_CERT_AUTHORITY_INVALID\" behind corporate proxy or antivirus HTTPS scanning"
+  "Browser \"NET::ERR_CERT_AUTHORITY_INVALID\" behind corporate proxy or antivirus HTTPS scanning",
+  "Excel VLOOKUP and XLOOKUP returning #N/A due to hidden spaces or text-vs-number types",
+  "Discord stuck on \"Update Failed - Retrying\" infinite startup loop fix"
 ]

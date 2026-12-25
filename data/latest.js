@@ -1,5 +1,50 @@
 var postsLatest = [
   {
+    "id": 1798203133,
+    "title": "Fix Excel VLOOKUP and XLOOKUP #N/A Hidden Spaces & Type Errors",
+    "slug": "excel-vlookup-xlookup-na-hidden-spaces-type-fix",
+    "language": "Office",
+    "code": "#N/A",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/excel-vlookup-xlookup-na-hidden-spaces-type-fix.js",
+    "tags": [
+      "Office",
+      "Windows",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798203134,
+    "title": "Fix Discord Stuck on Update Failed Retrying Loop",
+    "slug": "fix-discord-update-failed-retrying-loop",
+    "language": "Windows",
+    "code": "UPDATE_FAILED",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/fix-discord-update-failed-retrying-loop.js",
+    "tags": [
+      "Windows",
+      "Gaming",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798203135,
+    "title": "yetone/alma: Cross-Platform AI Agent Harness & Client",
+    "slug": "yetone-alma-cross-platform-ai-agent-client",
+    "language": "TypeScript",
+    "code": "Trend",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/yetone-alma-cross-platform-ai-agent-client.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "TypeScript",
+      "Rust"
+    ]
+  },
+  {
     "id": 1798171128,
     "title": "Fix Ubuntu Unable to Locate Package and Unmet Dependencies",
     "slug": "fix-ubuntu-unable-to-locate-package-unmet-dependencies",
@@ -836,48 +881,6 @@ var postsLatest = [
       "Linux",
       "macOS",
       "Docker",
-      "Tech Trend",
-      "GitHub"
-    ]
-  },
-  {
-    "id": 1797159255,
-    "title": "Fix Android ADB Devices Unauthorized on Windows",
-    "slug": "android-adb-unauthorized-windows-fix",
-    "language": "Windows",
-    "code": "device unauthorized",
-    "date": "2026-12-13",
-    "path": "data/posts/2026-12/android-adb-unauthorized-windows-fix.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797159256,
-    "title": "Fix Git 403 Error and Credential Manager on Windows",
-    "slug": "git-403-error-credential-manager-reset-windows",
-    "language": "Git",
-    "code": "HTTP 403",
-    "date": "2026-12-13",
-    "path": "data/posts/2026-12/git-403-error-credential-manager-reset-windows.js",
-    "tags": [
-      "Git",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797159257,
-    "title": "Quant Trading Math: 148 Python Functions & Formulas",
-    "slug": "quant-trading-math-51bodila-python-repository",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-13",
-    "path": "data/posts/2026-12/quant-trading-math-51bodila-python-repository.js",
-    "tags": [
-      "Python",
       "Tech Trend",
       "GitHub"
     ]

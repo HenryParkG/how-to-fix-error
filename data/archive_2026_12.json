@@ -1,5 +1,50 @@
 [
   {
+    "id": 1798203133,
+    "title": "Fix Excel VLOOKUP and XLOOKUP #N/A Hidden Spaces & Type Errors",
+    "slug": "excel-vlookup-xlookup-na-hidden-spaces-type-fix",
+    "language": "Office",
+    "code": "#N/A",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/excel-vlookup-xlookup-na-hidden-spaces-type-fix.js",
+    "tags": [
+      "Office",
+      "Windows",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798203134,
+    "title": "Fix Discord Stuck on Update Failed Retrying Loop",
+    "slug": "fix-discord-update-failed-retrying-loop",
+    "language": "Windows",
+    "code": "UPDATE_FAILED",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/fix-discord-update-failed-retrying-loop.js",
+    "tags": [
+      "Windows",
+      "Gaming",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798203135,
+    "title": "yetone/alma: Cross-Platform AI Agent Harness & Client",
+    "slug": "yetone-alma-cross-platform-ai-agent-client",
+    "language": "TypeScript",
+    "code": "Trend",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/yetone-alma-cross-platform-ai-agent-client.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "TypeScript",
+      "Rust"
+    ]
+  },
+  {
     "id": 1798171128,
     "title": "Fix Ubuntu Unable to Locate Package and Unmet Dependencies",
     "slug": "fix-ubuntu-unable-to-locate-package-unmet-dependencies",
