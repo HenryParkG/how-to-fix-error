@@ -1,5 +1,49 @@
 [
   {
+    "id": 1798171128,
+    "title": "Fix Ubuntu Unable to Locate Package and Unmet Dependencies",
+    "slug": "fix-ubuntu-unable-to-locate-package-unmet-dependencies",
+    "language": "Linux",
+    "code": "E_UNABLE_LOCATE_PKG",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/fix-ubuntu-unable-to-locate-package-unmet-dependencies.js",
+    "tags": [
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798171129,
+    "title": "Fix NET::ERR_CERT_AUTHORITY_INVALID Corporate Proxy Error",
+    "slug": "fix-net-err-cert-authority-invalid-corporate-proxy",
+    "language": "Browser",
+    "code": "NET::ERR_CERT_AUTHORITY_INVALID",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/fix-net-err-cert-authority-invalid-corporate-proxy.js",
+    "tags": [
+      "Browser",
+      "Network",
+      "Windows",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798171130,
+    "title": "Skyfall: Local-First macOS Computer-Use Agent via Gemma",
+    "slug": "skyfall-local-first-macos-computer-use-agent",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/skyfall-local-first-macos-computer-use-agent.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "macOS",
+      "Python"
+    ]
+  },
+  {
     "id": 1798117274,
     "title": "Fix External Drive Showing RAW or Format Disk Prompt",
     "slug": "fix-external-drive-raw-filesystem-format-disk",

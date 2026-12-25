@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1798171128,
+    "title": "Fix Ubuntu Unable to Locate Package and Unmet Dependencies",
+    "slug": "fix-ubuntu-unable-to-locate-package-unmet-dependencies",
+    "language": "Linux",
+    "code": "E_UNABLE_LOCATE_PKG",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/fix-ubuntu-unable-to-locate-package-unmet-dependencies.js",
+    "tags": [
+      "Linux",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798171129,
+    "title": "Fix NET::ERR_CERT_AUTHORITY_INVALID Corporate Proxy Error",
+    "slug": "fix-net-err-cert-authority-invalid-corporate-proxy",
+    "language": "Browser",
+    "code": "NET::ERR_CERT_AUTHORITY_INVALID",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/fix-net-err-cert-authority-invalid-corporate-proxy.js",
+    "tags": [
+      "Browser",
+      "Network",
+      "Windows",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798171130,
+    "title": "Skyfall: Local-First macOS Computer-Use Agent via Gemma",
+    "slug": "skyfall-local-first-macos-computer-use-agent",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-25",
+    "path": "data/posts/2026-12/skyfall-local-first-macos-computer-use-agent.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "macOS",
+      "Python"
+    ]
+  },
+  {
     "id": 1798117274,
     "title": "Fix External Drive Showing RAW or Format Disk Prompt",
     "slug": "fix-external-drive-raw-filesystem-format-disk",
@@ -836,51 +880,6 @@ var postsLatest = [
       "Python",
       "Tech Trend",
       "GitHub"
-    ]
-  },
-  {
-    "id": 1797080435,
-    "title": "Fix Excel File Locked for Editing by Another User",
-    "slug": "fix-excel-file-locked-editing-phantom-owner-file",
-    "language": "Office",
-    "code": "FILE_LOCKED",
-    "date": "2026-12-12",
-    "path": "data/posts/2026-12/fix-excel-file-locked-editing-phantom-owner-file.js",
-    "tags": [
-      "Office",
-      "Windows",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797080436,
-    "title": "Fix Valorant VAN 9003 TPM 2.0 and Secure Boot Error",
-    "slug": "fix-valorant-van-9003-tpm-secure-boot-windows-11",
-    "language": "Gaming",
-    "code": "VAN_9003",
-    "date": "2026-12-12",
-    "path": "data/posts/2026-12/fix-valorant-van-9003-tpm-secure-boot-windows-11.js",
-    "tags": [
-      "Gaming",
-      "Windows",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797080437,
-    "title": "Exploring VODKA: D3D12 Xbox Series Layer for Windows",
-    "slug": "skuza-oss-vodka-xbox-series-d3d12-compatibility-layer",
-    "language": "Windows",
-    "code": "Trend",
-    "date": "2026-12-12",
-    "path": "data/posts/2026-12/skuza-oss-vodka-xbox-series-d3d12-compatibility-layer.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming",
-      "Windows"
     ]
   }
 ];

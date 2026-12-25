@@ -125,5 +125,7 @@
   "Windows \"We can't sign into your account\" temporary user profile error fix",
   "Force delete undeletable files or \"Could not find this item\" folders in Windows CMD (rd /s /q \\\\?\\path)",
   "External HDD or SSD showing as RAW filesystem or prompting \"You need to format the disk\"",
-  "macOS Terminal: identify and terminate busy TCP port listener via lsof -i and kill -9"
+  "macOS Terminal: identify and terminate busy TCP port listener via lsof -i and kill -9",
+  "Ubuntu \"E: Unable to locate package\" or unmet dependencies (apt --fix-broken install)",
+  "Browser \"NET::ERR_CERT_AUTHORITY_INVALID\" behind corporate proxy or antivirus HTTPS scanning"
 ]
