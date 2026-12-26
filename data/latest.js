@@ -1,5 +1,48 @@
 var postsLatest = [
   {
+    "id": 1798257125,
+    "title": "Fix Slack or Notion Stuck on Blank White or Black Screen",
+    "slug": "fix-slack-notion-blank-white-black-screen",
+    "language": "Windows",
+    "code": "BLANK_SCREEN",
+    "date": "2026-12-26",
+    "path": "data/posts/2026-12/fix-slack-notion-blank-white-black-screen.js",
+    "tags": [
+      "Windows",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798257126,
+    "title": "Fix GitHub Push Rejected GH001 Large Files Detected",
+    "slug": "fix-github-push-rejected-gh001-large-files",
+    "language": "Git",
+    "code": "GH001",
+    "date": "2026-12-26",
+    "path": "data/posts/2026-12/fix-github-push-rejected-gh001-large-files.js",
+    "tags": [
+      "Git",
+      "GitHub",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798257127,
+    "title": "Explore fursonek/smooth: Rust Desktop Suite for Windows 11",
+    "slug": "explore-fursonek-smooth-rust-windows-11",
+    "language": "Rust",
+    "code": "Trend",
+    "date": "2026-12-26",
+    "path": "data/posts/2026-12/explore-fursonek-smooth-rust-windows-11.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Rust",
+      "Windows"
+    ]
+  },
+  {
     "id": 1798203133,
     "title": "Fix Excel VLOOKUP and XLOOKUP #N/A Hidden Spaces & Type Errors",
     "slug": "excel-vlookup-xlookup-na-hidden-spaces-type-fix",
@@ -837,52 +880,6 @@ var postsLatest = [
       "GitHub",
       "Python",
       "macOS"
-    ]
-  },
-  {
-    "id": 1797248761,
-    "title": "Fix Python externally-managed-environment (PEP 668)",
-    "slug": "python-externally-managed-environment-pep-668",
-    "language": "Python",
-    "code": "EXTERNALLY-MANAGED",
-    "date": "2026-12-14",
-    "path": "data/posts/2026-12/python-externally-managed-environment-pep-668.js",
-    "tags": [
-      "Python",
-      "Linux",
-      "macOS",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797248762,
-    "title": "Fix React Too many re-renders or infinite useEffect",
-    "slug": "react-too-many-re-renders-infinite-useeffect-loop",
-    "language": "React",
-    "code": "TOO_MANY_RERENDERS",
-    "date": "2026-12-14",
-    "path": "data/posts/2026-12/react-too-many-re-renders-infinite-useeffect-loop.js",
-    "tags": [
-      "React",
-      "TypeScript",
-      "Frontend & Dev",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797248763,
-    "title": "Analyze anshpay/simbox for Linux iOS/macOS Emulation",
-    "slug": "analyze-anshpay-simbox-apple-ecosystem-linux",
-    "language": "Go",
-    "code": "Trend",
-    "date": "2026-12-14",
-    "path": "data/posts/2026-12/analyze-anshpay-simbox-apple-ecosystem-linux.js",
-    "tags": [
-      "Linux",
-      "macOS",
-      "Docker",
-      "Tech Trend",
-      "GitHub"
     ]
   }
 ];
