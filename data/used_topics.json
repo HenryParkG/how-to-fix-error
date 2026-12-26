@@ -131,5 +131,7 @@
   "Excel VLOOKUP and XLOOKUP returning #N/A due to hidden spaces or text-vs-number types",
   "Discord stuck on \"Update Failed - Retrying\" infinite startup loop fix",
   "Slack or Notion desktop app stuck on blank white or black screen (Cache clear & GPU acceleration)",
-  "GitHub push rejected \"GH001: Large files detected (>100MB)\" (git filter-repo & Git LFS fix)"
+  "GitHub push rejected \"GH001: Large files detected (>100MB)\" (git filter-repo & Git LFS fix)",
+  "PyTorch or TensorFlow \"RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED\" fix",
+  "Next.js Image component \"missing required width property\" or unconfigured remotePatterns"
 ]

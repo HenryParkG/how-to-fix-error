@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1798286963,
+    "title": "Fix cuDNN Error CUDNN_STATUS_EXECUTION_FAILED in PyTorch",
+    "slug": "fix-cudnn-status-execution-failed-pytorch",
+    "language": "Python",
+    "code": "CUDNN_STATUS_EXECUTION_FAILED",
+    "date": "2026-12-26",
+    "path": "data/posts/2026-12/fix-cudnn-status-execution-failed-pytorch.js",
+    "tags": [
+      "Python",
+      "Linux",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798286964,
+    "title": "Fix Next.js Image Missing Width and remotePatterns Error",
+    "slug": "fix-nextjs-image-missing-width-remotepatterns",
+    "language": "Next.js",
+    "code": "NEXT_IMAGE_INVALID_SRC",
+    "date": "2026-12-26",
+    "path": "data/posts/2026-12/fix-nextjs-image-missing-width-remotepatterns.js",
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798286965,
+    "title": "Bloodshot: The Code-First Film Studio Engine",
+    "slug": "anomalyco-bloodshot-code-first-film-studio",
+    "language": "Linux",
+    "code": "Trend",
+    "date": "2026-12-26",
+    "path": "data/posts/2026-12/anomalyco-bloodshot-code-first-film-studio.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Linux"
+    ]
+  },
+  {
     "id": 1798257125,
     "title": "Fix Slack or Notion Stuck on Blank White or Black Screen",
     "slug": "fix-slack-notion-blank-white-black-screen",
@@ -834,52 +878,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python"
-    ]
-  },
-  {
-    "id": 1797356534,
-    "title": "Fix MySQL Port 3306 in Use and Access Denied Root on Windows",
-    "slug": "fix-mysql-mariadb-port-3306-in-use-access-denied-windows",
-    "language": "SQL",
-    "code": "ERROR 1045 (28000)",
-    "date": "2026-12-15",
-    "path": "data/posts/2026-12/fix-mysql-mariadb-port-3306-in-use-access-denied-windows.js",
-    "tags": [
-      "SQL",
-      "Windows",
-      "PowerShell",
-      "CMD",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797356535,
-    "title": "Fix Touchpad and Fn Hotkeys Not Working After Windows Update",
-    "slug": "fix-windows-touchpad-fn-hotkeys-after-update",
-    "language": "Windows",
-    "code": "CODE_43_OR_HID_FAIL",
-    "date": "2026-12-15",
-    "path": "data/posts/2026-12/fix-windows-touchpad-fn-hotkeys-after-update.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797356536,
-    "title": "Freefall: Open-Source Voice and Screen Agent for macOS",
-    "slug": "walidboulanouar-freefall-voice-screen-agent-macos",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-15",
-    "path": "data/posts/2026-12/walidboulanouar-freefall-voice-screen-agent-macos.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python",
-      "macOS"
     ]
   }
 ];
