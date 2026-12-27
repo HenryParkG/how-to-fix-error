@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1798342482,
+    "title": "Fix PostgreSQL Localhost Connection Failed on Windows",
+    "slug": "fix-postgresql-localhost-connection-failed-windows",
+    "language": "Windows",
+    "code": "ECONNREFUSED_10061",
+    "date": "2026-12-27",
+    "path": "data/posts/2026-12/fix-postgresql-localhost-connection-failed-windows.js",
+    "tags": [
+      "Windows",
+      "SQL",
+      "PowerShell",
+      "CMD",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798342483,
+    "title": "Fix Windows Second Monitor Not Detected HDMI or DP",
+    "slug": "fix-windows-second-monitor-not-detected",
+    "language": "Windows",
+    "code": "DISPLAY_NOT_DETECTED",
+    "date": "2026-12-27",
+    "path": "data/posts/2026-12/fix-windows-second-monitor-not-detected.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798342484,
+    "title": "Inside blood-browser: Single-File Headless Browser",
+    "slug": "blood-browser-single-file-headless-browser",
+    "language": "Browser",
+    "code": "Trend",
+    "date": "2026-12-27",
+    "path": "data/posts/2026-12/blood-browser-single-file-headless-browser.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Browser"
+    ]
+  },
+  {
     "id": 1798286963,
     "title": "Fix cuDNN Error CUDNN_STATUS_EXECUTION_FAILED in PyTorch",
     "slug": "fix-cudnn-status-execution-failed-pytorch",
@@ -829,51 +873,6 @@ var postsLatest = [
     "code": "Trend",
     "date": "2026-12-17",
     "path": "data/posts/2026-12/opensky-open-source-desktop-ai-operator-alternative.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
-    ]
-  },
-  {
-    "id": 1797417549,
-    "title": "Fix Windows 100% Disk Usage (SysMain, Search & StorAHCI)",
-    "slug": "fix-windows-100-percent-disk-usage-sysmain-storahci",
-    "language": "Windows",
-    "code": "100_DISK_USAGE",
-    "date": "2026-12-16",
-    "path": "data/posts/2026-12/fix-windows-100-percent-disk-usage-sysmain-storahci.js",
-    "tags": [
-      "Windows",
-      "PowerShell",
-      "CMD",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797417550,
-    "title": "Fix \"File or Directory is Corrupted and Unreadable\" USB",
-    "slug": "fix-file-or-directory-is-corrupted-and-unreadable-chkdsk",
-    "language": "CMD",
-    "code": "0x80070570",
-    "date": "2026-12-16",
-    "path": "data/posts/2026-12/fix-file-or-directory-is-corrupted-and-unreadable-chkdsk.js",
-    "tags": [
-      "Windows",
-      "CMD",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797417551,
-    "title": "RitOnchain/awesome-free-ai-apis: Free AI API Directory",
-    "slug": "awesome-free-ai-apis-repository-breakdown",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-16",
-    "path": "data/posts/2026-12/awesome-free-ai-apis-repository-breakdown.js",
     "tags": [
       "Tech Trend",
       "GitHub",

@@ -1,5 +1,49 @@
 var postsIndex = [
     {
+        "id": 1798342482,
+        "title": "Fix PostgreSQL Localhost Connection Failed on Windows",
+        "slug": "fix-postgresql-localhost-connection-failed-windows",
+        "language": "Windows",
+        "code": "ECONNREFUSED_10061",
+        "date": "2026-12-27",
+        "path": "data/posts/2026-12/fix-postgresql-localhost-connection-failed-windows.js",
+        "tags": [
+            "Windows",
+            "SQL",
+            "PowerShell",
+            "CMD",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798342483,
+        "title": "Fix Windows Second Monitor Not Detected HDMI or DP",
+        "slug": "fix-windows-second-monitor-not-detected",
+        "language": "Windows",
+        "code": "DISPLAY_NOT_DETECTED",
+        "date": "2026-12-27",
+        "path": "data/posts/2026-12/fix-windows-second-monitor-not-detected.js",
+        "tags": [
+            "Windows",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798342484,
+        "title": "Inside blood-browser: Single-File Headless Browser",
+        "slug": "blood-browser-single-file-headless-browser",
+        "language": "Browser",
+        "code": "Trend",
+        "date": "2026-12-27",
+        "path": "data/posts/2026-12/blood-browser-single-file-headless-browser.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Browser"
+        ]
+    },
+    {
         "id": 1798286963,
         "title": "Fix cuDNN Error CUDNN_STATUS_EXECUTION_FAILED in PyTorch",
         "slug": "fix-cudnn-status-execution-failed-pytorch",
