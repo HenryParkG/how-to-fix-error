@@ -1,5 +1,47 @@
 var postsIndex = [
     {
+        "id": 1798374477,
+        "title": "Fix Windows BSOD CRITICAL_PROCESS_DIED and Boot Device Errors",
+        "slug": "fix-windows-bsod-critical-process-died-inaccessible-boot-device",
+        "language": "Windows",
+        "code": "0x000000EF",
+        "date": "2026-12-27",
+        "path": "data/posts/2026-12/fix-windows-bsod-critical-process-died-inaccessible-boot-device.js",
+        "tags": [
+            "Windows",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798374478,
+        "title": "Fix CMD Syntax Error in Batch File Loops and Quotes",
+        "slug": "cmd-syntax-command-incorrect-batch-loops-quotes",
+        "language": "CMD",
+        "code": "SYNTAX_ERROR",
+        "date": "2026-12-27",
+        "path": "data/posts/2026-12/cmd-syntax-command-incorrect-batch-loops-quotes.js",
+        "tags": [
+            "CMD",
+            "Windows",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798374479,
+        "title": "ai-image-video-generators-no-filter: Model Benchmarking",
+        "slug": "ai-image-video-generators-no-filter-overview",
+        "language": "Git",
+        "code": "Trend",
+        "date": "2026-12-27",
+        "path": "data/posts/2026-12/ai-image-video-generators-no-filter-overview.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Python"
+        ]
+    },
+    {
         "id": 1798342482,
         "title": "Fix PostgreSQL Localhost Connection Failed on Windows",
         "slug": "fix-postgresql-localhost-connection-failed-windows",
