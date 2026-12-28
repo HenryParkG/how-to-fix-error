@@ -1,5 +1,46 @@
 var postsLatest = [
   {
+    "id": 1798430731,
+    "title": "External Drive Spins Up But No Drive Letter in Disk Management",
+    "slug": "external-drive-no-letter-diskmgmt",
+    "language": "Windows",
+    "code": "NO_DRIVE_LETTER",
+    "date": "2026-12-28",
+    "path": "data/posts/2026-12/external-drive-no-letter-diskmgmt.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798430732,
+    "title": "macOS Finder Sluggish or Desktop Icons Missing (killall Finder)",
+    "slug": "macos-finder-sluggish-desktop-icons-fix",
+    "language": "macOS",
+    "code": "FINDER_FREEZE",
+    "date": "2026-12-28",
+    "path": "data/posts/2026-12/macos-finder-sluggish-desktop-icons-fix.js",
+    "tags": [
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798430733,
+    "title": "User-fpj/-NSFW-AI-Image-Video-Generator Trending Analysis",
+    "slug": "user-fpj-nsfw-ai-image-video-generator-trend",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-28",
+    "path": "data/posts/2026-12/user-fpj-nsfw-ai-image-video-generator-trend.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python"
+    ]
+  },
+  {
     "id": 1798374477,
     "title": "Fix Windows BSOD CRITICAL_PROCESS_DIED and Boot Device Errors",
     "slug": "fix-windows-bsod-critical-process-died-inaccessible-boot-device",
@@ -832,50 +873,6 @@ var postsLatest = [
       "GitHub",
       "Rust",
       "Linux"
-    ]
-  },
-  {
-    "id": 1797509210,
-    "title": "Fix Linux Too Many Open Files Error with ulimit and limits.conf",
-    "slug": "fix-linux-too-many-open-files-ulimit-limits-conf",
-    "language": "Linux",
-    "code": "EMFILE",
-    "date": "2026-12-17",
-    "path": "data/posts/2026-12/fix-linux-too-many-open-files-ulimit-limits-conf.js",
-    "tags": [
-      "Linux",
-      "Docker",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797509211,
-    "title": "Fix Windows Ethernet Unidentified Network and 169.254 APIPA",
-    "slug": "fix-windows-ethernet-unidentified-network-apipa-169-254",
-    "language": "Windows",
-    "code": "APIPA_169_254",
-    "date": "2026-12-17",
-    "path": "data/posts/2026-12/fix-windows-ethernet-unidentified-network-apipa-169-254.js",
-    "tags": [
-      "Windows",
-      "Network",
-      "PowerShell",
-      "CMD",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797509212,
-    "title": "ACE Music V1 Flash: Local Real-Time Text-to-Song Generation",
-    "slug": "ace-music-v1-flash-local-realtime-text-to-song",
-    "language": "Python",
-    "code": "Trend",
-    "date": "2026-12-17",
-    "path": "data/posts/2026-12/ace-music-v1-flash-local-realtime-text-to-song.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Python"
     ]
   }
 ];

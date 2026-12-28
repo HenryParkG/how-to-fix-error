@@ -137,5 +137,7 @@
   "PostgreSQL \"psql: error: connection to server at 'localhost' failed\" service not running on Windows",
   "Windows second monitor not detected via HDMI, DisplayPort, or USB-C fix",
   "Windows BSOD CRITICAL_PROCESS_DIED or INACCESSIBLE_BOOT_DEVICE troubleshooting",
-  "CMD \"The syntax of the command is incorrect\" in Windows batch (.bat) file loops and quotes"
+  "CMD \"The syntax of the command is incorrect\" in Windows batch (.bat) file loops and quotes",
+  "External hard drive spins up with LED on but doesn't show drive letter in Explorer (diskmgmt.msc)",
+  "macOS Finder sluggish, frozen, or Desktop icons disappeared (killall Finder fix)"
 ]
