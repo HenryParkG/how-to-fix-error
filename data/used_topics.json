@@ -139,5 +139,7 @@
   "Windows BSOD CRITICAL_PROCESS_DIED or INACCESSIBLE_BOOT_DEVICE troubleshooting",
   "CMD \"The syntax of the command is incorrect\" in Windows batch (.bat) file loops and quotes",
   "External hard drive spins up with LED on but doesn't show drive letter in Explorer (diskmgmt.msc)",
-  "macOS Finder sluggish, frozen, or Desktop icons disappeared (killall Finder fix)"
+  "macOS Finder sluggish, frozen, or Desktop icons disappeared (killall Finder fix)",
+  "Linux tar extraction errors and preserving permissions in compressed backups",
+  "Chrome \"ERR_BLOCKED_BY_CLIENT\" or adblocker breaking web application requests"
 ]

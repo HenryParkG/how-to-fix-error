@@ -1,5 +1,47 @@
 var postsLatest = [
   {
+    "id": 1798470559,
+    "title": "Fix Linux Tar Extraction Errors & Permissions",
+    "slug": "linux-tar-extraction-errors-and-permissions",
+    "language": "Linux",
+    "code": "PERMISSION_DENIED",
+    "date": "2026-12-28",
+    "path": "data/posts/2026-12/linux-tar-extraction-errors-and-permissions.js",
+    "tags": [
+      "Linux",
+      "CLI",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798470560,
+    "title": "Fix Chrome ERR_BLOCKED_BY_CLIENT Error",
+    "slug": "chrome-err-blocked-by-client-adblocker-fix",
+    "language": "Browser",
+    "code": "ERR_BLOCKED_BY_CLIENT",
+    "date": "2026-12-28",
+    "path": "data/posts/2026-12/chrome-err-blocked-by-client-adblocker-fix.js",
+    "tags": [
+      "Browser",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798470561,
+    "title": "LiteLoaderCC: Lightweight Claude Code Plugin Framework",
+    "slug": "liteloadercc-lightweight-claude-code-plugin-framework",
+    "language": "Node.js",
+    "code": "Trend",
+    "date": "2026-12-28",
+    "path": "data/posts/2026-12/liteloadercc-lightweight-claude-code-plugin-framework.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Node.js"
+    ]
+  },
+  {
     "id": 1798430731,
     "title": "External Drive Spins Up But No Drive Letter in Disk Management",
     "slug": "external-drive-no-letter-diskmgmt",
@@ -830,49 +872,6 @@ var postsLatest = [
       "Linux",
       "Windows",
       "macOS"
-    ]
-  },
-  {
-    "id": 1797563832,
-    "title": "Fix Excel Waiting for Another Application OLE Action Freeze",
-    "slug": "fix-excel-waiting-for-another-application-ole-action",
-    "language": "Office",
-    "code": "OLE_ACTION_FREEZE",
-    "date": "2026-12-18",
-    "path": "data/posts/2026-12/fix-excel-waiting-for-another-application-ole-action.js",
-    "tags": [
-      "Office",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797563833,
-    "title": "Fix Discord Screen Share Audio Not Working on Windows 10/11",
-    "slug": "fix-discord-screen-share-no-audio-windows",
-    "language": "Gaming",
-    "code": "AUDIO_STREAM_SILENT",
-    "date": "2026-12-18",
-    "path": "data/posts/2026-12/fix-discord-screen-share-no-audio-windows.js",
-    "tags": [
-      "Gaming",
-      "Windows",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797563834,
-    "title": "Inside Blood: Safe Systems Language With Zero Unsafe",
-    "slug": "blood-safe-systems-programming-language-overview",
-    "language": "Rust",
-    "code": "Trend",
-    "date": "2026-12-18",
-    "path": "data/posts/2026-12/blood-safe-systems-programming-language-overview.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Rust",
-      "Linux"
     ]
   }
 ];

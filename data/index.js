@@ -1,5 +1,47 @@
 var postsIndex = [
     {
+        "id": 1798470559,
+        "title": "Fix Linux Tar Extraction Errors & Permissions",
+        "slug": "linux-tar-extraction-errors-and-permissions",
+        "language": "Linux",
+        "code": "PERMISSION_DENIED",
+        "date": "2026-12-28",
+        "path": "data/posts/2026-12/linux-tar-extraction-errors-and-permissions.js",
+        "tags": [
+            "Linux",
+            "CLI",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798470560,
+        "title": "Fix Chrome ERR_BLOCKED_BY_CLIENT Error",
+        "slug": "chrome-err-blocked-by-client-adblocker-fix",
+        "language": "Browser",
+        "code": "ERR_BLOCKED_BY_CLIENT",
+        "date": "2026-12-28",
+        "path": "data/posts/2026-12/chrome-err-blocked-by-client-adblocker-fix.js",
+        "tags": [
+            "Browser",
+            "Network",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798470561,
+        "title": "LiteLoaderCC: Lightweight Claude Code Plugin Framework",
+        "slug": "liteloadercc-lightweight-claude-code-plugin-framework",
+        "language": "Node.js",
+        "code": "Trend",
+        "date": "2026-12-28",
+        "path": "data/posts/2026-12/liteloadercc-lightweight-claude-code-plugin-framework.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Node.js"
+        ]
+    },
+    {
         "id": 1798430731,
         "title": "External Drive Spins Up But No Drive Letter in Disk Management",
         "slug": "external-drive-no-letter-diskmgmt",
