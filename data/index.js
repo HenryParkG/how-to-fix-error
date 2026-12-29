@@ -1,5 +1,49 @@
 var postsIndex = [
     {
+        "id": 1798553714,
+        "title": "Fix Zoom Quit Unexpectedly and Blocked Mic or Camera",
+        "slug": "fix-zoom-quit-unexpectedly-blocked-camera-mic",
+        "language": "macOS",
+        "code": "ZOOM_CRASH_OR_PERM",
+        "date": "2026-12-29",
+        "path": "data/posts/2026-12/fix-zoom-quit-unexpectedly-blocked-camera-mic.js",
+        "tags": [
+            "macOS",
+            "Windows",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798553715,
+        "title": "Fix Broken Git Rebase and Recover Lost Commits with Reflog",
+        "slug": "fix-git-rebase-conflict-recovery-reflog",
+        "language": "Git",
+        "code": "REBASE_HEAD_DETACHED",
+        "date": "2026-12-29",
+        "path": "data/posts/2026-12/fix-git-rebase-conflict-recovery-reflog.js",
+        "tags": [
+            "Git",
+            "Linux",
+            "macOS",
+            "Windows",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798553716,
+        "title": "PocketNT: Run Windows Apps on Android Without a VM",
+        "slug": "pocketnt-run-windows-apps-android-user-mode-kernel",
+        "language": "C++",
+        "code": "Trend",
+        "date": "2026-12-29",
+        "path": "data/posts/2026-12/pocketnt-run-windows-apps-android-user-mode-kernel.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Linux"
+        ]
+    },
+    {
         "id": 1798521621,
         "title": "Fix Excel Pivot Table Date Grouping and Data Refresh Issue",
         "slug": "fix-excel-pivot-table-date-grouping-refresh",

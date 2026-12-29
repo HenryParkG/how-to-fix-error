@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1798553714,
+    "title": "Fix Zoom Quit Unexpectedly and Blocked Mic or Camera",
+    "slug": "fix-zoom-quit-unexpectedly-blocked-camera-mic",
+    "language": "macOS",
+    "code": "ZOOM_CRASH_OR_PERM",
+    "date": "2026-12-29",
+    "path": "data/posts/2026-12/fix-zoom-quit-unexpectedly-blocked-camera-mic.js",
+    "tags": [
+      "macOS",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798553715,
+    "title": "Fix Broken Git Rebase and Recover Lost Commits with Reflog",
+    "slug": "fix-git-rebase-conflict-recovery-reflog",
+    "language": "Git",
+    "code": "REBASE_HEAD_DETACHED",
+    "date": "2026-12-29",
+    "path": "data/posts/2026-12/fix-git-rebase-conflict-recovery-reflog.js",
+    "tags": [
+      "Git",
+      "Linux",
+      "macOS",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798553716,
+    "title": "PocketNT: Run Windows Apps on Android Without a VM",
+    "slug": "pocketnt-run-windows-apps-android-user-mode-kernel",
+    "language": "C++",
+    "code": "Trend",
+    "date": "2026-12-29",
+    "path": "data/posts/2026-12/pocketnt-run-windows-apps-android-user-mode-kernel.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Linux"
+    ]
+  },
+  {
     "id": 1798521621,
     "title": "Fix Excel Pivot Table Date Grouping and Data Refresh Issue",
     "slug": "fix-excel-pivot-table-date-grouping-refresh",
@@ -827,50 +871,6 @@ var postsLatest = [
       "GitHub",
       "Hardware",
       "Network"
-    ]
-  },
-  {
-    "id": 1797649810,
-    "title": "Fix PyTorch CUDA Out of Memory Allocation Errors",
-    "slug": "fix-pytorch-cuda-out-of-memory",
-    "language": "Python",
-    "code": "CUDA_OOM",
-    "date": "2026-12-19",
-    "path": "data/posts/2026-12/fix-pytorch-cuda-out-of-memory.js",
-    "tags": [
-      "Python",
-      "Linux",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797649811,
-    "title": "Fix React useState Mutation Not Triggering Re-render",
-    "slug": "fix-react-state-mutation-re-render",
-    "language": "React",
-    "code": "STATE_NO_RERENDER",
-    "date": "2026-12-19",
-    "path": "data/posts/2026-12/fix-react-state-mutation-re-render.js",
-    "tags": [
-      "React",
-      "TypeScript",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797649812,
-    "title": "Anthropic Rattle: Agentic Testing & Orchestration Tool",
-    "slug": "anthropic-rattle-agentic-developer-tool",
-    "language": "TypeScript",
-    "code": "Trend",
-    "date": "2026-12-19",
-    "path": "data/posts/2026-12/anthropic-rattle-agentic-developer-tool.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "TypeScript",
-      "Node.js"
     ]
   }
 ];

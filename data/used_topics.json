@@ -143,5 +143,7 @@
   "Linux tar extraction errors and preserving permissions in compressed backups",
   "Chrome \"ERR_BLOCKED_BY_CLIENT\" or adblocker breaking web application requests",
   "Excel Pivot Table not updating source data or failing to group dates properly",
-  "PC game stuttering and Alt-Tab black screen delay (Fullscreen Optimizations & MPO disable)"
+  "PC game stuttering and Alt-Tab black screen delay (Fullscreen Optimizations & MPO disable)",
+  "Zoom microphone/camera blocked or \"Zoom quit unexpectedly\" crash troubleshooting",
+  "Git interactive rebase conflict gone wrong: safely aborting and recovering with git reflog"
 ]
