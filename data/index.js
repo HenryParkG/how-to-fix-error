@@ -1,5 +1,51 @@
 var postsIndex = [
     {
+        "id": 1798521621,
+        "title": "Fix Excel Pivot Table Date Grouping and Data Refresh Issue",
+        "slug": "fix-excel-pivot-table-date-grouping-refresh",
+        "language": "Office",
+        "code": "CANNOT_GROUP_SELECTION",
+        "date": "2026-12-29",
+        "path": "data/posts/2026-12/fix-excel-pivot-table-date-grouping-refresh.js",
+        "tags": [
+            "Office",
+            "Windows",
+            "macOS",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798521622,
+        "title": "Fix Game Stutter and Alt-Tab Black Screen Delay in Windows",
+        "slug": "fix-game-stutter-alt-tab-black-screen-mpo",
+        "language": "Gaming",
+        "code": "MPO_DISPLAY_STUTTER",
+        "date": "2026-12-29",
+        "path": "data/posts/2026-12/fix-game-stutter-alt-tab-black-screen-mpo.js",
+        "tags": [
+            "Gaming",
+            "Windows",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798521623,
+        "title": "Inside Canada One: Open-Source Settlement Utilities for Canada",
+        "slug": "trending-github-canada-one-settlement-apps",
+        "language": "TypeScript",
+        "code": "Trend",
+        "date": "2026-12-29",
+        "path": "data/posts/2026-12/trending-github-canada-one-settlement-apps.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "TypeScript",
+            "React",
+            "Next.js"
+        ]
+    },
+    {
         "id": 1798470559,
         "title": "Fix Linux Tar Extraction Errors & Permissions",
         "slug": "linux-tar-extraction-errors-and-permissions",
