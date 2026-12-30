@@ -145,5 +145,7 @@
   "Excel Pivot Table not updating source data or failing to group dates properly",
   "PC game stuttering and Alt-Tab black screen delay (Fullscreen Optimizations & MPO disable)",
   "Zoom microphone/camera blocked or \"Zoom quit unexpectedly\" crash troubleshooting",
-  "Git interactive rebase conflict gone wrong: safely aborting and recovering with git reflog"
+  "Git interactive rebase conflict gone wrong: safely aborting and recovering with git reflog",
+  "Matplotlib and Seaborn Korean characters rendering as empty squares (□□□) fix",
+  "TypeScript \"TS2307: Cannot find module or its corresponding type declarations\" fix"
 ]

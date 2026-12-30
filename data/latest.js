@@ -1,5 +1,52 @@
 var postsLatest = [
   {
+    "id": 1798637466,
+    "title": "Fix Matplotlib Korean Fonts Showing as Squares (□□□)",
+    "slug": "matplotlib-seaborn-korean-font-squares-fix",
+    "language": "Python",
+    "code": "GLYPH_NOT_FOUND",
+    "date": "2026-12-30",
+    "path": "data/posts/2026-12/matplotlib-seaborn-korean-font-squares-fix.js",
+    "tags": [
+      "Python",
+      "Linux",
+      "Windows",
+      "macOS",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798637467,
+    "title": "Fix TypeScript TS2307 Cannot Find Module or Declarations",
+    "slug": "typescript-ts2307-cannot-find-module-fix",
+    "language": "TypeScript",
+    "code": "TS2307",
+    "date": "2026-12-30",
+    "path": "data/posts/2026-12/typescript-ts2307-cannot-find-module-fix.js",
+    "tags": [
+      "TypeScript",
+      "Node.js",
+      "React",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798637468,
+    "title": "Exploring zhinea/tinydroid: 50MB VM-Less Android Emulator",
+    "slug": "zhinea-tinydroid-ultralight-android-emulator",
+    "language": "Linux",
+    "code": "Trend",
+    "date": "2026-12-30",
+    "path": "data/posts/2026-12/zhinea-tinydroid-ultralight-android-emulator.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Linux",
+      "Windows",
+      "Browser"
+    ]
+  },
+  {
     "id": 1798553714,
     "title": "Fix Zoom Quit Unexpectedly and Blocked Mic or Camera",
     "slug": "fix-zoom-quit-unexpectedly-blocked-camera-mic",
@@ -825,52 +872,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Gaming"
-    ]
-  },
-  {
-    "id": 1797678901,
-    "title": "Fix MySQL 8 caching_sha2_password Authentication Error",
-    "slug": "mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password",
-    "language": "SQL",
-    "code": "ER_NOT_SUPPORTED_AUTH_MODE",
-    "date": "2026-12-19",
-    "path": "data/posts/2026-12/mysql-8-client-does-not-support-authentication-protocol-caching-sha2-password.js",
-    "tags": [
-      "SQL",
-      "Node.js",
-      "Docker",
-      "Linux",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797678902,
-    "title": "Fix Mouse Double-Clicking or Cursor Stuttering in Windows",
-    "slug": "fix-mouse-double-clicking-cursor-freezing-stuttering-windows",
-    "language": "Windows",
-    "code": "INPUT_STUTTER",
-    "date": "2026-12-19",
-    "path": "data/posts/2026-12/fix-mouse-double-clicking-cursor-freezing-stuttering-windows.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "Gaming",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797678903,
-    "title": "jonathanmuller/NoModem: LTE Stack and SoftSIM on ESP32-S3",
-    "slug": "jonathanmuller-nomodem-esp32-s3-software-lte-stack",
-    "language": "Rust",
-    "code": "Trend",
-    "date": "2026-12-19",
-    "path": "data/posts/2026-12/jonathanmuller-nomodem-esp32-s3-software-lte-stack.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Hardware",
-      "Network"
     ]
   }
 ];
