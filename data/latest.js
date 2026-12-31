@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1798691134,
+    "title": "Fix PostgreSQL Connection Slots Exhausted Error",
+    "slug": "postgresql-connection-slots-exhausted-fix",
+    "language": "SQL",
+    "code": "FATAL: remaining connection slots are reserved",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/postgresql-connection-slots-exhausted-fix.js",
+    "tags": [
+      "SQL",
+      "Linux",
+      "Docker",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798691135,
+    "title": "Fix Monitor Refresh Rate Stuck at 60Hz on Windows",
+    "slug": "monitor-refresh-rate-stuck-at-60hz-windows",
+    "language": "Windows",
+    "code": "REFRESH_RATE_LOCKED",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/monitor-refresh-rate-stuck-at-60hz-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798691136,
+    "title": "Analyze Trending Repo: NarYuki/Droidmony",
+    "slug": "analyze-naryuki-droidmony-github-trend",
+    "language": "Java",
+    "code": "Trend",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/analyze-naryuki-droidmony-github-trend.js",
+    "tags": [
+      "Java",
+      "Hardware",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1798637466,
     "title": "Fix Matplotlib Korean Fonts Showing as Squares (□□□)",
     "slug": "matplotlib-seaborn-korean-font-squares-fix",
@@ -828,50 +872,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Git"
-    ]
-  },
-  {
-    "id": 1797735621,
-    "title": "Fix High RAM and Non-Paged Pool Leak in Windows",
-    "slug": "fix-windows-high-ram-non-paged-pool-leak",
-    "language": "Windows",
-    "code": "RAM_LEAK_NTOSKRNL",
-    "date": "2026-12-20",
-    "path": "data/posts/2026-12/fix-windows-high-ram-non-paged-pool-leak.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797735622,
-    "title": "Schedule and Abort Windows Auto-Shutdown via CMD",
-    "slug": "schedule-and-abort-windows-shutdown-cmd",
-    "language": "CMD",
-    "code": "SCHEDULED_SHUTDOWN",
-    "date": "2026-12-20",
-    "path": "data/posts/2026-12/schedule-and-abort-windows-shutdown-cmd.js",
-    "tags": [
-      "Windows",
-      "CMD",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797735623,
-    "title": "Humanoit: Open-Source 3D Character Creation Tool",
-    "slug": "humanoit-open-source-3d-character-editor",
-    "language": "Git",
-    "code": "Trend",
-    "date": "2026-12-20",
-    "path": "data/posts/2026-12/humanoit-open-source-3d-character-editor.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Gaming"
     ]
   }
 ];

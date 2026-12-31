@@ -1,5 +1,49 @@
 [
   {
+    "id": 1798691134,
+    "title": "Fix PostgreSQL Connection Slots Exhausted Error",
+    "slug": "postgresql-connection-slots-exhausted-fix",
+    "language": "SQL",
+    "code": "FATAL: remaining connection slots are reserved",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/postgresql-connection-slots-exhausted-fix.js",
+    "tags": [
+      "SQL",
+      "Linux",
+      "Docker",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798691135,
+    "title": "Fix Monitor Refresh Rate Stuck at 60Hz on Windows",
+    "slug": "monitor-refresh-rate-stuck-at-60hz-windows",
+    "language": "Windows",
+    "code": "REFRESH_RATE_LOCKED",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/monitor-refresh-rate-stuck-at-60hz-windows.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798691136,
+    "title": "Analyze Trending Repo: NarYuki/Droidmony",
+    "slug": "analyze-naryuki-droidmony-github-trend",
+    "language": "Java",
+    "code": "Trend",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/analyze-naryuki-droidmony-github-trend.js",
+    "tags": [
+      "Java",
+      "Hardware",
+      "Tech Trend",
+      "GitHub"
+    ]
+  },
+  {
     "id": 1798637466,
     "title": "Fix Matplotlib Korean Fonts Showing as Squares (□□□)",
     "slug": "matplotlib-seaborn-korean-font-squares-fix",

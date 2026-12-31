@@ -147,5 +147,7 @@
   "Zoom microphone/camera blocked or \"Zoom quit unexpectedly\" crash troubleshooting",
   "Git interactive rebase conflict gone wrong: safely aborting and recovering with git reflog",
   "Matplotlib and Seaborn Korean characters rendering as empty squares (□□□) fix",
-  "TypeScript \"TS2307: Cannot find module or its corresponding type declarations\" fix"
+  "TypeScript \"TS2307: Cannot find module or its corresponding type declarations\" fix",
+  "PostgreSQL \"FATAL: remaining connection slots are reserved for non-replication superuser\"",
+  "Monitor refresh rate stuck at 60Hz instead of 144Hz or 240Hz on Windows 11/10"
 ]
