@@ -149,5 +149,7 @@
   "Matplotlib and Seaborn Korean characters rendering as empty squares (□□□) fix",
   "TypeScript \"TS2307: Cannot find module or its corresponding type declarations\" fix",
   "PostgreSQL \"FATAL: remaining connection slots are reserved for non-replication superuser\"",
-  "Monitor refresh rate stuck at 60Hz instead of 144Hz or 240Hz on Windows 11/10"
+  "Monitor refresh rate stuck at 60Hz instead of 144Hz or 240Hz on Windows 11/10",
+  "Windows BSOD MEMORY_MANAGEMENT or IRQL_NOT_LESS_OR_EQUAL crash diagnosis",
+  "Windows environment variables set with setx truncated at 1024 characters or not refreshing in CMD"
 ]

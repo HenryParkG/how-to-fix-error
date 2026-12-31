@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1798724632,
+    "title": "Fix Windows BSOD MEMORY_MANAGEMENT & IRQL Crashes",
+    "slug": "fix-windows-bsod-memory-management-irql-not-less-or-equal",
+    "language": "Windows",
+    "code": "0x0000001A / 0x0000000A",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/fix-windows-bsod-memory-management-irql-not-less-or-equal.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798724633,
+    "title": "Fix Windows setx 1024 Limit and Missing CMD Refresh",
+    "slug": "fix-windows-setx-1024-character-truncation-cmd-refresh",
+    "language": "Windows",
+    "code": "WARNING_TRUNCATED_AT_1024",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/fix-windows-setx-1024-character-truncation-cmd-refresh.js",
+    "tags": [
+      "Windows",
+      "CMD",
+      "PowerShell",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798724634,
+    "title": "Wet-Pixels: Dynamic 3D Lighting & Weather for Pixel Art",
+    "slug": "deadinternetstudios-wet-pixels-pixel-art-lighting-godot",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2026-12-31",
+    "path": "data/posts/2026-12/deadinternetstudios-wet-pixels-pixel-art-lighting-godot.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python",
+      "Gaming"
+    ]
+  },
+  {
     "id": 1798691134,
     "title": "Fix PostgreSQL Connection Slots Exhausted Error",
     "slug": "postgresql-connection-slots-exhausted-fix",
@@ -829,49 +873,6 @@ var postsLatest = [
       "Tech Trend",
       "GitHub",
       "Python"
-    ]
-  },
-  {
-    "id": 1797779091,
-    "title": "Fix Unknown USB Device (Port Reset Failed) on Windows",
-    "slug": "fix-unknown-usb-device-port-reset-failed-windows",
-    "language": "Windows",
-    "code": "PORT_RESET_FAILED",
-    "date": "2026-12-20",
-    "path": "data/posts/2026-12/fix-unknown-usb-device-port-reset-failed-windows.js",
-    "tags": [
-      "Windows",
-      "Hardware",
-      "PowerShell",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797779092,
-    "title": "Fix Mac Spotlight mds_stores High CPU and Battery Drain",
-    "slug": "fix-mac-spotlight-mds-stores-high-cpu",
-    "language": "macOS",
-    "code": "MDS_STORES_HIGH_CPU",
-    "date": "2026-12-20",
-    "path": "data/posts/2026-12/fix-mac-spotlight-mds-stores-high-cpu.js",
-    "tags": [
-      "macOS",
-      "Hardware",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797779093,
-    "title": "MITNC: The MIT License That Bans Anthropic Claude",
-    "slug": "mitnc-mit-license-no-claude-anthropic",
-    "language": "Git",
-    "code": "Trend",
-    "date": "2026-12-20",
-    "path": "data/posts/2026-12/mitnc-mit-license-no-claude-anthropic.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Git"
     ]
   }
 ];

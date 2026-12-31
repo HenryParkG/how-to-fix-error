@@ -1,5 +1,49 @@
 var postsIndex = [
     {
+        "id": 1798724632,
+        "title": "Fix Windows BSOD MEMORY_MANAGEMENT & IRQL Crashes",
+        "slug": "fix-windows-bsod-memory-management-irql-not-less-or-equal",
+        "language": "Windows",
+        "code": "0x0000001A / 0x0000000A",
+        "date": "2026-12-31",
+        "path": "data/posts/2026-12/fix-windows-bsod-memory-management-irql-not-less-or-equal.js",
+        "tags": [
+            "Windows",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798724633,
+        "title": "Fix Windows setx 1024 Limit and Missing CMD Refresh",
+        "slug": "fix-windows-setx-1024-character-truncation-cmd-refresh",
+        "language": "Windows",
+        "code": "WARNING_TRUNCATED_AT_1024",
+        "date": "2026-12-31",
+        "path": "data/posts/2026-12/fix-windows-setx-1024-character-truncation-cmd-refresh.js",
+        "tags": [
+            "Windows",
+            "CMD",
+            "PowerShell",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798724634,
+        "title": "Wet-Pixels: Dynamic 3D Lighting & Weather for Pixel Art",
+        "slug": "deadinternetstudios-wet-pixels-pixel-art-lighting-godot",
+        "language": "Python",
+        "code": "Trend",
+        "date": "2026-12-31",
+        "path": "data/posts/2026-12/deadinternetstudios-wet-pixels-pixel-art-lighting-godot.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Python",
+            "Gaming"
+        ]
+    },
+    {
         "id": 1798691134,
         "title": "Fix PostgreSQL Connection Slots Exhausted Error",
         "slug": "postgresql-connection-slots-exhausted-fix",
