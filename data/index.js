@@ -1,5 +1,47 @@
 var postsIndex = [
     {
+        "id": 1798778469,
+        "title": "Fix USB Drive 'The Disk Is Write Protected' Error",
+        "slug": "fix-usb-drive-the-disk-is-write-protected-error",
+        "language": "Windows",
+        "code": "WRITE_PROTECTED",
+        "date": "2027-01-01",
+        "path": "data/posts/2027-01/fix-usb-drive-the-disk-is-write-protected-error.js",
+        "tags": [
+            "Windows",
+            "CMD",
+            "Hardware",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798778470,
+        "title": "Fix macOS Frozen Touch Bar, Control Strip, or Dock",
+        "slug": "fix-macos-frozen-touch-bar-dock",
+        "language": "macOS",
+        "code": "TOUCHBAR_FREEZE",
+        "date": "2027-01-01",
+        "path": "data/posts/2027-01/fix-macos-frozen-touch-bar-dock.js",
+        "tags": [
+            "macOS",
+            "Error Fix"
+        ]
+    },
+    {
+        "id": 1798778471,
+        "title": "Explore gln: Fast Developer Tool for Link Management",
+        "slug": "explore-gln-fast-link-management-tool",
+        "language": "Rust",
+        "code": "Trend",
+        "date": "2027-01-01",
+        "path": "data/posts/2027-01/explore-gln-fast-link-management-tool.js",
+        "tags": [
+            "Tech Trend",
+            "GitHub",
+            "Rust"
+        ]
+    },
+    {
         "id": 1798724632,
         "title": "Fix Windows BSOD MEMORY_MANAGEMENT & IRQL Crashes",
         "slug": "fix-windows-bsod-memory-management-irql-not-less-or-equal",
