@@ -153,5 +153,7 @@
   "Windows BSOD MEMORY_MANAGEMENT or IRQL_NOT_LESS_OR_EQUAL crash diagnosis",
   "Windows environment variables set with setx truncated at 1024 characters or not refreshing in CMD",
   "USB flash drive shows \"The disk is write protected\" when copying or formatting (diskpart readonly clear)",
-  "macOS Touch Bar, Control Strip, or Dock frozen (killall Dock & ControlStrip fix)"
+  "macOS Touch Bar, Control Strip, or Dock frozen (killall Dock & ControlStrip fix)",
+  "Linux cron job not executing (missing PATH environment, permissions & syslog debugging)",
+  "Windows VPN connected but cannot access internet or local LAN (Split tunneling & DNS leak fix)"
 ]
