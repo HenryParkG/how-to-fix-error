@@ -1,5 +1,50 @@
 var postsLatest = [
   {
+    "id": 1798894455,
+    "title": "Fix Windows Phone Link Failing to Pair or Sync SMS",
+    "slug": "fix-windows-phone-link-sync-sms-pairing-error",
+    "language": "Windows",
+    "code": "PHONE_LINK_SYNC_FAIL",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/fix-windows-phone-link-sync-sms-pairing-error.js",
+    "tags": [
+      "Windows",
+      "Network",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798894456,
+    "title": "Fix Git fatal Unable to create index.lock File exists",
+    "slug": "git-fatal-unable-to-create-index-lock-file-exists",
+    "language": "Git",
+    "code": "INDEX_LOCK_EXISTS",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/git-fatal-unable-to-create-index-lock-file-exists.js",
+    "tags": [
+      "Git",
+      "Linux",
+      "PowerShell",
+      "CMD",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798894457,
+    "title": "Inside Bleed: In-Browser Canvas for People & Agents",
+    "slug": "bleed-in-browser-canvas-design-tool-agents",
+    "language": "TypeScript",
+    "code": "Trend",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/bleed-in-browser-canvas-design-tool-agents.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "TypeScript",
+      "Browser"
+    ]
+  },
+  {
     "id": 1798862776,
     "title": "Fix Stubborn Word Horizontal Line Under Header or Text",
     "slug": "fix-word-stubborn-horizontal-line-border",
@@ -826,53 +871,6 @@ var postsLatest = [
       "Docker",
       "Tech Trend",
       "GitHub"
-    ]
-  },
-  {
-    "id": 1797999160,
-    "title": "Fix PyTorch torch.cuda.is_available() Returns False",
-    "slug": "pytorch-cuda-is-available-false",
-    "language": "Python",
-    "code": "CUDA_UNAVAILABLE",
-    "date": "2026-12-23",
-    "path": "data/posts/2026-12/pytorch-cuda-is-available-false.js",
-    "tags": [
-      "Python",
-      "Linux",
-      "Windows",
-      "Docker",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797999161,
-    "title": "Fix Next.js Functions Passed to Client Components",
-    "slug": "nextjs-functions-cannot-be-passed-to-client-components",
-    "language": "Next.js",
-    "code": "ERR_FUNC_CLIENT_COMP",
-    "date": "2026-12-23",
-    "path": "data/posts/2026-12/nextjs-functions-cannot-be-passed-to-client-components.js",
-    "tags": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797999162,
-    "title": "Analyze GitHub Trend: 21ar/open-ui",
-    "slug": "analyze-github-trend-21ar-open-ui",
-    "language": "TypeScript",
-    "code": "Trend",
-    "date": "2026-12-23",
-    "path": "data/posts/2026-12/analyze-github-trend-21ar-open-ui.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "React",
-      "CSS",
-      "TypeScript"
     ]
   }
 ];

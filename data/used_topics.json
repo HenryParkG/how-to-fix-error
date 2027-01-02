@@ -157,5 +157,7 @@
   "Linux cron job not executing (missing PATH environment, permissions & syslog debugging)",
   "Windows VPN connected but cannot access internet or local LAN (Split tunneling & DNS leak fix)",
   "Word stubborn horizontal line under header or paragraph border that cannot be deleted",
-  "NVIDIA Control Panel missing or \"NVIDIA Display settings are not available\" error"
+  "NVIDIA Control Panel missing or \"NVIDIA Display settings are not available\" error",
+  "Windows Phone Link (Link to Windows) failing to pair or sync SMS notifications",
+  "Git \"fatal: Unable to create '.git/index.lock': File exists\" stale lock fix"
 ]
