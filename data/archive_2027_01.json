@@ -1,5 +1,49 @@
 [
   {
+    "id": 1798862776,
+    "title": "Fix Stubborn Word Horizontal Line Under Header or Text",
+    "slug": "fix-word-stubborn-horizontal-line-border",
+    "language": "Office",
+    "code": "WORD_STUBBORN_BORDER",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/fix-word-stubborn-horizontal-line-border.js",
+    "tags": [
+      "Office",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798862777,
+    "title": "Fix NVIDIA Display Settings Are Not Available or Missing",
+    "slug": "fix-nvidia-display-settings-not-available",
+    "language": "Windows",
+    "code": "NV_DISPLAY_UNAVAILABLE",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/fix-nvidia-display-settings-not-available.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798862778,
+    "title": "Trapman: Endless Honeypot Maze for AI Attack Agents",
+    "slug": "trapman-endless-honeypot-maze-ai-agents",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/trapman-endless-honeypot-maze-ai-agents.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python",
+      "Network"
+    ]
+  },
+  {
     "id": 1798812821,
     "title": "Fix Linux Cron Job Not Running: PATH & Permission Guide",
     "slug": "linux-cron-job-not-executing-fix",

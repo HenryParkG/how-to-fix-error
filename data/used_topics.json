@@ -155,5 +155,7 @@
   "USB flash drive shows \"The disk is write protected\" when copying or formatting (diskpart readonly clear)",
   "macOS Touch Bar, Control Strip, or Dock frozen (killall Dock & ControlStrip fix)",
   "Linux cron job not executing (missing PATH environment, permissions & syslog debugging)",
-  "Windows VPN connected but cannot access internet or local LAN (Split tunneling & DNS leak fix)"
+  "Windows VPN connected but cannot access internet or local LAN (Split tunneling & DNS leak fix)",
+  "Word stubborn horizontal line under header or paragraph border that cannot be deleted",
+  "NVIDIA Control Panel missing or \"NVIDIA Display settings are not available\" error"
 ]

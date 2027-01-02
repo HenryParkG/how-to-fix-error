@@ -1,5 +1,49 @@
 var postsLatest = [
   {
+    "id": 1798862776,
+    "title": "Fix Stubborn Word Horizontal Line Under Header or Text",
+    "slug": "fix-word-stubborn-horizontal-line-border",
+    "language": "Office",
+    "code": "WORD_STUBBORN_BORDER",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/fix-word-stubborn-horizontal-line-border.js",
+    "tags": [
+      "Office",
+      "Windows",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798862777,
+    "title": "Fix NVIDIA Display Settings Are Not Available or Missing",
+    "slug": "fix-nvidia-display-settings-not-available",
+    "language": "Windows",
+    "code": "NV_DISPLAY_UNAVAILABLE",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/fix-nvidia-display-settings-not-available.js",
+    "tags": [
+      "Windows",
+      "Hardware",
+      "Gaming",
+      "Error Fix"
+    ]
+  },
+  {
+    "id": 1798862778,
+    "title": "Trapman: Endless Honeypot Maze for AI Attack Agents",
+    "slug": "trapman-endless-honeypot-maze-ai-agents",
+    "language": "Python",
+    "code": "Trend",
+    "date": "2027-01-02",
+    "path": "data/posts/2027-01/trapman-endless-honeypot-maze-ai-agents.js",
+    "tags": [
+      "Tech Trend",
+      "GitHub",
+      "Python",
+      "Network"
+    ]
+  },
+  {
     "id": 1798812821,
     "title": "Fix Linux Cron Job Not Running: PATH & Permission Guide",
     "slug": "linux-cron-job-not-executing-fix",
@@ -829,50 +873,6 @@ var postsLatest = [
       "React",
       "CSS",
       "TypeScript"
-    ]
-  },
-  {
-    "id": 1797915243,
-    "title": "Fix KakaoTalk PC High CPU and Login Network Errors",
-    "slug": "fix-kakaotalk-pc-high-cpu-login-error",
-    "language": "Windows",
-    "code": "KAKAO_NET_ERR",
-    "date": "2026-12-22",
-    "path": "data/posts/2026-12/fix-kakaotalk-pc-high-cpu-login-error.js",
-    "tags": [
-      "Windows",
-      "Network",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797915244,
-    "title": "Fix Git Filename Too Long Error on Windows",
-    "slug": "fix-git-filename-too-long-windows",
-    "language": "Git",
-    "code": "ENAMETOOLONG",
-    "date": "2026-12-22",
-    "path": "data/posts/2026-12/fix-git-filename-too-long-windows.js",
-    "tags": [
-      "Git",
-      "Windows",
-      "CMD",
-      "Error Fix"
-    ]
-  },
-  {
-    "id": 1797915245,
-    "title": "OPPO Pad Mini macOS Release: Native macOS on Tablet",
-    "slug": "oppo-pad-mini-macos-release-trending",
-    "language": "Hardware",
-    "code": "Trend",
-    "date": "2026-12-22",
-    "path": "data/posts/2026-12/oppo-pad-mini-macos-release-trending.js",
-    "tags": [
-      "Tech Trend",
-      "GitHub",
-      "Hardware",
-      "macOS"
     ]
   }
 ];
